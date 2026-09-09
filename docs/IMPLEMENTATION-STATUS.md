@@ -66,3 +66,15 @@
 - `pnpm e2e -- tests/e2e/specs/guide.spec.ts`：10 项通过（35.9 秒）。
 - 实际浏览器检查：英文首页、官方视频播放、390px 中英文价格文章与表格。视频自动化测试仅验证按需加载与布局，实际外部播放另外通过浏览器验证。
 - 英文预览入口为 `http://localhost:3001/`；`/zh` 是用户显式选择的中文版本。
+
+## 正式部署配置（2026-09-10）
+
+- 私有仓库：https://github.com/watreesir/iphoneduo-guide
+- 正式站点：https://iphoneduo.io
+- Vercel 项目：https://vercel.com/watreesirs-projects/iphoneduo-guide
+- GitHub `main` 已连接 Vercel 自动部署。
+- Spaceship 保留原名称服务器，添加 `@` 与 `www` 两条 A 记录到 Vercel 给出的 `76.76.21.21`，TTL 30 分钟。
+- `www` 在 Vercel 中设为 308 跳转到主域名，保留路径。
+- 初次公网验收发现静态页面没有拿到构建时域名变量，导致 noindex 与空 sitemap。已在 Vercel Production Environment Variables 显式配置 `NEXT_PUBLIC_BASE_URL=https://iphoneduo.io`，随后重新构建验证。
+- 模板的每日积分 GitHub Actions 已归档，避免资讯站运行无关任务。
+- 此节覆盖早期“尚未部署、尚未绑定域名”的历史状态。Search Console 与统计尚未配置，联系邮箱仍待定。
