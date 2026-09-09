@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
+import { GuideAnalytics } from '@/components/guide/analytics';
 import { Header } from '@/components/guide/header';
 import { Footer } from '@/components/guide/footer';
 import { guideSource } from '@/lib/guide/source';
@@ -31,6 +32,9 @@ export default async function LocaleLayout({
     }));
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : 'en'} data-scroll-behavior="smooth">
+      <head>
+        <GuideAnalytics />
+      </head>
       <body>
         <a className="skip-link" href="#main">
           {locale === 'zh' ? '跳到正文' : 'Skip to content'}

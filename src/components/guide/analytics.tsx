@@ -1,0 +1,19 @@
+import Script from 'next/script';
+import { canIndex } from '@/lib/guide/site';
+
+export function GuideAnalytics() {
+  if (!canIndex) return null;
+
+  return (
+    <>
+      <Script id="plausible-init" strategy="beforeInteractive">
+        {`window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};window.plausible.init=window.plausible.init||function(i){window.plausible.o=i||{}};window.plausible.init();`}
+      </Script>
+      <Script
+        id="plausible-tracker"
+        src="https://plausible.io/js/pa-ooq1uqJTMPxR4sOFBnQGe.js"
+        strategy="afterInteractive"
+      />
+    </>
+  );
+}
