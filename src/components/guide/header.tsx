@@ -20,7 +20,7 @@ export function Header({
   const input = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<'search' | 'menu'>('search');
   const [query, setQuery] = useState('');
-  const path = pathname.replace(/^\/zh(?=\/|$)/, '') || '/';
+  const path = pathname.replace(/^\/(?:en|zh)(?=\/|$)/, '') || '/';
   function open(nextMode: 'search' | 'menu') {
     setMode(nextMode);
     setQuery('');
