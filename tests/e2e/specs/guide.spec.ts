@@ -9,6 +9,8 @@ const paths = [
   '/buying-guide',
   '/news',
   '/events/2026-launch',
+  '/experience',
+  '/size-comparison',
   '/news/iphone-duo-announced',
   '/about',
   '/editorial-policy',
@@ -173,4 +175,65 @@ test('video loads only on demand, keeps 16:9 framing and has an external fallbac
       )
     ).toBeVisible();
   }
+});
+
+test('price page uses one price source in the direct answer and FAQ JSON-LD', async ({
+  page,
+}) => {
+  await page.goto('/price');
+  const answer = page.locator('.direct-answer');
+  await expect(answer).toContainText('HK$17,499');
+  await expect(answer).toContainText('RMB 15,999');
+  await expect(answer).toContainText('US$1,999');
+  const faq = page.locator('#guide-faq');
+  await expect(faq).toBeVisible();
+  await page.locator('.article-faq .faq-list summary').first().click();
+  await expect(
+    page.locator('.article-faq .faq-list details').first()
+  ).toHaveAttribute('open', '');
+  await expect(
+    page.locator('.article-faq .faq-list details').first()
+  ).toContainText('HK$17,499');
+  const jsonLd = await page
+    .locator('script[type="application/ld+json"]')
+    .allTextContents();
+  const parsed = jsonLd.map((text) => JSON.parse(text));
+  const faqPage = parsed.find((node) => node['@type'] === 'FAQPage');
+  expect(faqPage?.mainEntity?.[0]?.name).toContain(
+    'How much is the iPhone Duo'
+  );
+  expect(faqPage?.mainEntity?.[0]?.acceptedAnswer?.text).toContain('HK$17,499');
+  expect(faqPage?.mainEntity?.[0]?.acceptedAnswer?.text).toContain(
+    'RMB 15,999'
+  );
+});
+
+test('experience page keeps /experience and states it is not real iOS', async ({
+  page,
+}) => {
+  await page.goto('/experience');
+  await expect(page).toHaveURL(/\/experience$/);
+  await expect(page.locator('h1')).toContainText('3D Simulator');
+  await expect(page.locator('.studio-note')).toContainText('not iOS');
+  await expect(page.locator('#guide-faq')).toBeVisible();
+  const jsonLd = await page
+    .locator('script[type="application/ld+json"]')
+    .allTextContents();
+  const parsed = jsonLd.map((text) => JSON.parse(text));
+  expect(parsed.some((node) => node['@type'] === 'FAQPage')).toBe(true);
+  expect(parsed.some((node) => node['@type'] === 'HowTo')).toBe(true);
+  expect(parsed.some((node) => node['@type'] === 'WebApplication')).toBe(true);
+  const app = parsed.find((node) => node['@type'] === 'WebApplication');
+  expect(app?.aggregateRating).toBeUndefined();
+});
+
+test('layout includes Organization and WebSite JSON-LD without trailing slash drift', async ({
+  request,
+}) => {
+  const html = await (await request.get('/')).text();
+  expect(html).toContain('"@type":"Organization"');
+  expect(html).toContain('"@type":"WebSite"');
+  expect(html).toContain('iPhone Duo Guide');
+  expect(html).toContain('rel="canonical" href="https://iphoneduo.io"');
+  expect(html).not.toContain('rel="canonical" href="https://iphoneduo.io/"');
 });
