@@ -2,7 +2,16 @@ import { getText } from '@/lib/guide/locales/server';
 import Link from 'next/link';
 import { Experience } from '@/components/experience/experience';
 import { sources } from '@/lib/guide/product';
-import { localPath, pageMetadata, type Language } from '@/lib/guide/site';
+import {
+  localPath,
+  pageMetadata,
+  pageUrl,
+  type Language,
+} from '@/lib/guide/site';
+import { getExperienceFaqs, getExperienceHowTo } from '@/lib/guide/faqs';
+import { howToJsonLd, webApplicationJsonLd } from '@/lib/guide/json-ld';
+import { GuideFaq } from '@/components/guide/guide-faq';
+import { JsonLd } from '@/components/guide/json-ld';
 import '@/styles/experience.css';
 
 const guideLinks = {
@@ -68,8 +77,36 @@ export default async function Page({ params }: Props) {
   const t = getText(locale);
 
   const zh = locale === 'zh';
+  const experienceUrl = pageUrl(locale, '/experience');
+  const faqs = getExperienceFaqs(locale, t);
+  const howTo = getExperienceHowTo(locale, t);
+  const simulatorTitle = zh
+    ? 'iPhone Duo 3D 模拟器与在线互动体验'
+    : t('iPhone Duo 3D Simulator & Interactive Demo');
+  const simulatorDescription = zh
+    ? '近距离探索 iPhone Duo 的七种 3D 姿态，拖动折叠与旋转，上传照片或视频制作自己的影片，再打开可操作的手机模拟器。'
+    : t(
+        'Explore seven iPhone Duo 3D views, drag to fold and rotate, and turn your photos or videos into a film. Try the interactive phone simulator too.'
+      );
   return (
     <main id="main" className="experience-page">
+      <JsonLd
+        data={howToJsonLd(
+          experienceUrl,
+          howTo.name,
+          howTo.description,
+          howTo.steps,
+          locale
+        )}
+      />
+      <JsonLd
+        data={webApplicationJsonLd(
+          experienceUrl,
+          zh ? 'Duo Studio — iPhone Duo 3D 模拟器' : 'Duo Studio',
+          simulatorDescription,
+          locale
+        )}
+      />
       <Experience locale={locale} />
       <section
         className="experience-about"
@@ -77,7 +114,10 @@ export default async function Page({ params }: Props) {
         aria-labelledby="experience-about-title"
       >
         <p className="eyebrow">DUO STUDIO</p>
-        <h2 id="experience-about-title">
+        <h1 id="experience-about-title" data-testid="experience-seo-heading">
+          {simulatorTitle}
+        </h1>
+        <h2>
           {zh
             ? '如何使用 iPhone Duo 3D 在线体验'
             : t('How to use the iPhone Duo 3D simulator and demo')}
@@ -149,6 +189,7 @@ export default async function Page({ params }: Props) {
             ? '。本站与 Apple Inc. 无关联，也未经其认可。'
             : t('. This site is not affiliated with or endorsed by Apple Inc.')}
         </p>
+        <GuideFaq locale={locale} items={faqs} pageUrl={experienceUrl} />
         <nav
           aria-label={
             zh ? '继续了解 iPhone Duo' : t('Keep exploring iPhone Duo')

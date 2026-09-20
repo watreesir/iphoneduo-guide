@@ -7,7 +7,9 @@ import { EventVideo } from './event-video';
 import { product, sources } from '@/lib/guide/product';
 import { Plus } from 'lucide-react';
 import { copy } from '@/lib/guide/copy';
-import { localPath, type Language } from '@/lib/guide/site';
+import { localPath, pageUrl, type Language } from '@/lib/guide/site';
+import { faqPageJsonLd } from '@/lib/guide/json-ld';
+import { JsonLd } from './json-ld';
 const topics = {
   en: [
     [
@@ -314,6 +316,13 @@ export function Home({ locale }: { locale: Language }) {
         </div>
       </section>
       <section className="faq-section">
+        <JsonLd
+          data={faqPageJsonLd(
+            pageUrl(locale, '/'),
+            faqs.map(([q, a]) => ({ q, a })),
+            locale
+          )}
+        />
         <div>
           <p className="eyebrow">
             {zh ? '常见问题' : t('A FEW THINGS TO KNOW')}

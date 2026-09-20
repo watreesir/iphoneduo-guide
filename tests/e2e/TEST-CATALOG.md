@@ -12,6 +12,7 @@ the public content site.
 - The 16:9 event video initializes only after playback is requested, with persistent external fallback links.
 - Mobile navigation closes after selection; pages do not overflow the viewport.
 - Table-of-contents links reach headings; FAQ disclosure works.
+- Price and experience pages expose visible FAQ/JSON-LD additively; `/experience` still loads the real Duo Studio iframe, not a CSS stub.
 - Preview robots prohibits indexing and the social image responds successfully.
 
 ## Duo Studio interactive experience

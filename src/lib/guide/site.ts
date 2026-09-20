@@ -15,26 +15,32 @@ export function localPath(locale: string, path = '/') {
   const prefix = locale === 'en' ? '' : `/${locale}`;
   return `${prefix}${path === '/' ? (prefix ? '' : '/') : path}`;
 }
+export function pageUrl(locale: string, path = '/') {
+  const origin = siteUrl.replace(/\/$/, '');
+  const relative = localPath(locale, path);
+  return relative === '/' ? origin : `${origin}${relative}`;
+}
 export function pageMetadata(
   locale: string,
   path: string,
   title: string,
   description: string
 ): Metadata {
+  const canonical = pageUrl(locale, path);
   return {
     title,
     description,
     metadataBase: new URL(siteUrl),
     alternates: {
-      canonical: localPath(locale, path),
+      canonical,
       languages: {
         ...Object.fromEntries(
           availableLanguages(path).map((language) => [
             languageInfo[language].tag,
-            localPath(language, path),
+            pageUrl(language, path),
           ])
         ),
-        'x-default': path,
+        'x-default': pageUrl('en', path),
       },
     },
     robots: { index: canIndex, follow: canIndex },
@@ -43,7 +49,7 @@ export function pageMetadata(
       description,
       type: 'website',
       siteName,
-      url: localPath(locale, path),
+      url: canonical,
       locale: languageInfo[isLanguage(locale) ? locale : 'en'].og,
       images: ['/opengraph-image'],
     },
