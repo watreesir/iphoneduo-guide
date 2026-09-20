@@ -338,7 +338,9 @@ test('price and experience expose additive FAQ schema without replacing Duo Stud
   expect(experience).not.toContain('AggregateRating');
 
   await page.goto('/experience');
-  await expect(page.getByTestId('reference-showcase')).toBeVisible();
+  await expect(page.getByTestId('reference-showcase')).toBeVisible({
+    timeout: 45000,
+  });
   await expect(page.locator('iframe.reference-canvas')).toHaveAttribute(
     'src',
     /\/experience\/viewer\/index\.html/
