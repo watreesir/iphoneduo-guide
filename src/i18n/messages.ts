@@ -9,7 +9,10 @@ import { routing } from './routing';
 export { default as defaultMessages } from '../../messages/en.json';
 
 const importLocale = async (locale: Locale): Promise<Messages> => {
-  return (await import(`../../messages/${locale}.json`)).default as Messages;
+  // The public guide uses its own complete dictionaries; starter messages are not rendered there.
+  const sourceLocale = locale === 'zh' ? 'zh' : 'en';
+  return (await import(`../../messages/${sourceLocale}.json`))
+    .default as Messages;
 };
 
 // Instead of using top-level await, create a function to get default messages

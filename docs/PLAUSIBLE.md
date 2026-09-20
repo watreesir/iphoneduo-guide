@@ -14,4 +14,7 @@
 
 - `pnpm lint`: passes, with four existing starter warnings.
 - `pnpm e2e -- tests/e2e/specs/guide.spec.ts`: 10 passed.
-- Check production installation with Plausible's built-in verifier after deployment.
+- Production build passed with the production guard enabled.
+- Deployed commit: `7de77d9`; Vercel deployment `dpl_4tzy6XsqyiggSPPh2EFEvHjho6WT` is READY.
+- Production HTML contains the site-specific tracker and initialization snippet.
+- Plausible's built-in verifier confirmed “Tracking is active on your site” on 2026-09-10. Dashboard initially showed zero visitors; this is installation validation, not a claim of organic traffic.

@@ -7,7 +7,7 @@ interface ScrollRevealProps {
   children: React.ReactNode;
   className?: string;
   delay?: number;
-  as?: React.ElementType;
+  as?: React.ElementType<any, keyof HTMLElementTagNameMap>;
 }
 
 export function ScrollReveal({

@@ -1,9 +1,13 @@
 'use client';
+import { LanguageMenu } from '@/components/guide/language-menu';
+import { localizeData } from '@/lib/guide/locales/text';
+import { useText } from '@/lib/guide/locales/provider';
+
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Brand } from './brand';
-import { ArrowUpRight, Search, X, Menu } from 'lucide-react';
+import { Search, X, Menu } from 'lucide-react';
 import { copy, navPaths } from '@/lib/guide/copy';
 import { localPath, type Language } from '@/lib/guide/site';
 type SearchItem = { title: string; summary: string; url: string };
@@ -14,13 +18,15 @@ export function Header({
   locale: Language;
   items: SearchItem[];
 }) {
-  const c = copy[locale];
+  const t = useText();
+
+  const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<'search' | 'menu'>('search');
   const [query, setQuery] = useState('');
-  const path = pathname.replace(/^\/(?:en|zh)(?=\/|$)/, '') || '/';
+  const path = pathname.replace(/^\/(?:en|zh|es|ru|ko|ja)(?=\/|$)/, '') || '/';
   function open(nextMode: 'search' | 'menu') {
     setMode(nextMode);
     setQuery('');
@@ -64,12 +70,13 @@ export function Header({
           </Link>
           <nav
             className="desktop-nav"
-            aria-label={locale === 'zh' ? '主导航' : 'Main navigation'}
+            aria-label={locale === 'zh' ? '主导航' : t('Main navigation')}
           >
             {navPaths.map((href, i) => (
               <Link
                 key={href}
                 href={localPath(locale, href)}
+                prefetch={href === '/experience' ? false : undefined}
                 aria-current={path === href ? 'page' : undefined}
               >
                 {c.nav[i]}
@@ -77,14 +84,7 @@ export function Header({
             ))}
           </nav>
           <div className="header-tools">
-            <Link
-              className="language-link"
-              href={localPath(locale === 'en' ? 'zh' : 'en', path)}
-              lang={locale === 'en' ? 'zh' : 'en'}
-              data-testid="language-switch"
-            >
-              {c.language}
-            </Link>
+            <LanguageMenu locale={locale} />
             <button
               className="icon-button"
               type="button"
@@ -155,6 +155,9 @@ export function Header({
                   results.map((item) => (
                     <Link
                       href={item.url}
+                      prefetch={
+                        item.url.endsWith('/experience') ? false : undefined
+                      }
                       key={item.url}
                       onClick={() => dialog.current?.close()}
                       data-testid="search-result"
@@ -163,7 +166,6 @@ export function Header({
                         <strong>{item.title}</strong>
                         <p>{item.summary}</p>
                       </div>
-                      <ArrowUpRight size={18} />
                     </Link>
                   ))
                 ) : (
@@ -177,11 +179,11 @@ export function Header({
                 <Link
                   key={href}
                   href={localPath(locale, href)}
+                  prefetch={href === '/experience' ? false : undefined}
                   onClick={() => dialog.current?.close()}
                   aria-current={path === href ? 'page' : undefined}
                 >
                   {c.nav[i]}
-                  <ArrowUpRight size={21} />
                 </Link>
               ))}
             </nav>

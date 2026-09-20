@@ -1,0 +1,96 @@
+{
+  "description": "本轮补译开始前的英文公开 MDX 哈希；既有译文元数据基线。用于后续检查，非 Git HEAD。",
+  "englishSourceHashes": {
+    "content/guide/make-iphone-duo-animation.mdx": "4bd66523cf939d615e317f8fceef53ef7aca7e9811fe70cd432dce85a027b24b",
+    "content/guide/release-date.mdx": "23d74396067113830f431ad084d1d1bc52d0f304b2e0a50c3dfe75faaee37268",
+    "content/guide/specs.mdx": "282a27ee92537e2a199d98da16f954b598923f6903f84fe5537cba2821bac126",
+    "content/guide/hong-kong-vs-china.mdx": "9ed8d40098dce05363a38ef39ea8d7c92840d5b74db299ad4f2dba273236919e",
+    "content/guide/about.mdx": "2cdadcdffe3e7d97d9d1ca9b37438d7fdba85dec1e43dfaf2b0d9d0f1f30edd0",
+    "content/guide/name.mdx": "41372f22f3985c89073ae54666b1e89f4608c4cd6c55cc6cf098767fab0f94a5",
+    "content/guide/size-comparison.mdx": "556c86379b50063157b9a08a5bcf01b3eb0802ad3b943e0231c64c7a439768f9",
+    "content/guide/buying-guide.mdx": "0e0247a14be9e330980cb5f3a029cd62c2545e3bfc76501bb8b7b7ffbf6f2b0c",
+    "content/guide/editorial-policy.mdx": "8177136bddea6033e5afeec0e28c7d66f39304ef6ac9cb4979492758d3cb76a3",
+    "content/guide/storage.mdx": "657c1ea32eaade310ad8137c6a410889cdc6f7e1a25bb43b905cb13b1d827c4a",
+    "content/guide/price.mdx": "e353880c810bccade863150db457b38396085f458735718649305e24abb57449",
+    "content/guide/privacy.mdx": "d10dbbd23f8d2b275a4bc8bdd18de18e7da08ea075f4eeb95061e67ee8e6f9e2",
+    "content/news/iphone-duo-announced.mdx": "7470ddd1f2dd1e806a78de73b0b7ddc35de8cce8dace18c322e5c5ef5d0b63b7",
+    "content/guide/events/2026-launch.mdx": "068b2c0455c5004de53ed44c9d98c4564f68c9777b4f8b29595bf4493ce5b6ce"
+  },
+  "existingTranslationMetadata": {
+    "content/guide/specs.es.mdx": {
+      "title": "\"Especificaciones del iPhone Duo: pantallas, cámaras y batería\"",
+      "description": "\"Las especificaciones publicadas por Apple: pantalla interior de 7,6 pulgadas, A20 Pro, Touch ID, dimensiones y requisitos de carga.\"",
+      "summary": "\"Las especificaciones publicadas por Apple: pantalla interior de 7,6 pulgadas, A20 Pro, Touch ID, dimensiones y requisitos de carga.\""
+    },
+    "content/guide/specs.ko.mdx": {
+      "title": "\"iPhone Duo 사양: 디스플레이·카메라·배터리·크기\"",
+      "description": "\"Apple이 공개한 iPhone Duo 사양을 정리했습니다. 7.6형 내부 화면, A20 Pro, Touch ID와 충전 조건을 확인하세요.\"",
+      "summary": "\"Apple이 공개한 iPhone Duo 사양을 정리했습니다. 7.6형 내부 화면, A20 Pro, Touch ID와 충전 조건을 확인하세요.\""
+    },
+    "content/guide/price.ko.mdx": {
+      "title": "\"iPhone Duo 가격: 홍콩·중국·미국·영국 비교\"",
+      "description": "\"홍콩 HK$17,499, 중국 본토 15,999위안부터. 용량별 가격, 현지 사전 주문 일정과 공식 구매 링크를 확인하세요.\"",
+      "summary": "\"홍콩 HK$17,499, 중국 본토 15,999위안부터. 용량별 가격, 현지 사전 주문 일정과 공식 구매 링크를 확인하세요.\""
+    },
+    "content/guide/price.es.mdx": {
+      "title": "\"Precio del iPhone Duo en Hong Kong, China, EE. UU. y Reino Unido\"",
+      "description": "\"El iPhone Duo parte de HK$17.499 en Hong Kong y 15.999 RMB en China. Compara capacidades, fechas de reserva y enlaces oficiales.\"",
+      "summary": "\"El iPhone Duo parte de HK$17.499 en Hong Kong y 15.999 RMB en China. Compara capacidades, fechas de reserva y enlaces oficiales.\""
+    },
+    "content/guide/buying-guide.es.mdx": {
+      "title": "\"¿Comprar el iPhone Duo? Qué comprobar antes de reservar\"",
+      "description": "\"Guía de compra basada en el hardware anunciado: eSIM, pantallas, capacidad, compatibilidad futura con Pencil y coste total.\"",
+      "summary": "\"Guía de compra basada en el hardware anunciado: eSIM, pantallas, capacidad, compatibilidad futura con Pencil y coste total.\""
+    },
+    "content/guide/buying-guide.ko.mdx": {
+      "title": "\"iPhone Duo 살까? 사전 주문 전 확인할 구매 가이드\"",
+      "description": "\"공개된 사양을 바탕으로 eSIM, 화면 크기, 저장 용량, Pencil 지원 시기와 총비용을 점검합니다.\"",
+      "summary": "\"공개된 사양을 바탕으로 eSIM, 화면 크기, 저장 용량, Pencil 지원 시기와 총비용을 점검합니다.\""
+    },
+    "content/guide/price.zh.mdx": {
+      "title": "\"iPhone Duo 价格：国行、港版与各容量售价对比\"",
+      "description": "\"iPhone Duo 港版 17,499 港元、国行 15,999 元人民币起。查看各容量售价、美版与英版对比、当地预购时间及官方购买入口。\"",
+      "summary": "\"iPhone Duo 港版 17,499 港元、国行 15,999 元人民币起。查看各容量售价、美版与英版对比、当地预购时间及官方购买入口。\""
+    },
+    "content/guide/buying-guide.ru.mdx": {
+      "title": "\"Стоит ли покупать iPhone Duo: что проверить до предзаказа\"",
+      "description": "\"Руководство по выбору на основе анонса: eSIM, размер экранов, память, сроки поддержки Pencil и полная стоимость.\"",
+      "summary": "\"Руководство по выбору на основе анонса: eSIM, размер экранов, память, сроки поддержки Pencil и полная стоимость.\""
+    },
+    "content/guide/buying-guide.ja.mdx": {
+      "title": "\"iPhone Duoは買うべき？予約前に確認したいこと\"",
+      "description": "\"発表済みの仕様に基づく購入ガイド。eSIM、画面サイズ、容量、Pencil対応時期、総費用を確認します。\"",
+      "summary": "\"発表済みの仕様に基づく購入ガイド。eSIM、画面サイズ、容量、Pencil対応時期、総費用を確認します。\""
+    },
+    "content/guide/specs.zh.mdx": {
+      "title": "\"iPhone Duo 官方参数：屏幕、相机、续航与机身尺寸\"",
+      "description": "\"整理苹果正式公布的 iPhone Duo 规格，包括 7.6 英寸内屏、A20 Pro、Touch ID、充电条件和机身尺寸。\"",
+      "summary": "\"整理苹果正式公布的 iPhone Duo 规格，包括 7.6 英寸内屏、A20 Pro、Touch ID、充电条件和机身尺寸。\""
+    },
+    "content/guide/buying-guide.zh.mdx": {
+      "title": "\"iPhone Duo 值得买吗？10 月预购前的检查清单\"",
+      "description": "\"结合已公布硬件与上市安排，检查运营商 eSIM 支持、便携性、容量、手写笔上线时间和实际购买成本。\"",
+      "summary": "\"结合已公布硬件与上市安排，检查运营商 eSIM 支持、便携性、容量、手写笔上线时间和实际购买成本。\""
+    },
+    "content/guide/price.ru.mdx": {
+      "title": "\"Цена iPhone Duo в Гонконге, Китае, США и Великобритании\"",
+      "description": "\"iPhone Duo стоит от HK$17 499 в Гонконге и 15 999 юаней в Китае. Цены по объёму памяти, даты предзаказа и официальные ссылки.\"",
+      "summary": "\"iPhone Duo стоит от HK$17 499 в Гонконге и 15 999 юаней в Китае. Цены по объёму памяти, даты предзаказа и официальные ссылки.\""
+    },
+    "content/guide/specs.ja.mdx": {
+      "title": "\"iPhone Duoの仕様：画面・カメラ・バッテリー・サイズ\"",
+      "description": "\"Apple公開の仕様を整理。7.6インチ内側ディスプレイ、A20 Pro、Touch ID、サイズ、充電条件を確認できます。\"",
+      "summary": "\"Apple公開の仕様を整理。7.6インチ内側ディスプレイ、A20 Pro、Touch ID、サイズ、充電条件を確認できます。\""
+    },
+    "content/guide/specs.ru.mdx": {
+      "title": "\"Характеристики iPhone Duo: экраны, камеры, батарея и размеры\"",
+      "description": "\"Опубликованные Apple характеристики: внутренний экран 7,6 дюйма, A20 Pro, Touch ID, размеры и требования к зарядке.\"",
+      "summary": "\"Опубликованные Apple характеристики: внутренний экран 7,6 дюйма, A20 Pro, Touch ID, размеры и требования к зарядке.\""
+    },
+    "content/guide/price.ja.mdx": {
+      "title": "\"iPhone Duoの価格：香港・中国・米国・英国を比較\"",
+      "description": "\"香港はHK$17,499、中国本土は15,999人民元から。容量別価格、現地の予約開始日時、公式購入ページを確認できます。\"",
+      "summary": "\"香港はHK$17,499、中国本土は15,999人民元から。容量別価格、現地の予約開始日時、公式購入ページを確認できます。\""
+    }
+  }
+}

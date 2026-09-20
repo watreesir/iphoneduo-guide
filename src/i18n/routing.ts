@@ -1,7 +1,8 @@
 import { defineRouting } from 'next-intl/routing';
 
 export const DEFAULT_LOCALE = 'en';
-export const LOCALES = ['en', 'zh'];
+import { languages } from '@/lib/guide/locales/config';
+export const LOCALES: string[] = [...languages];
 
 // The name of the cookie that is used to determine the locale
 export const LOCALE_COOKIE_NAME = 'NEXT_LOCALE';
@@ -20,6 +21,8 @@ export const routing = defineRouting({
   // Auto detect locale
   // https://next-intl.dev/docs/routing/middleware#locale-detection
   localeDetection: false,
+  // HTML metadata and sitemap own the reviewed, production-domain alternates.
+  alternateLinks: false,
   // Once a locale is detected, it will be remembered for
   // future requests by being stored in the NEXT_LOCALE cookie.
   localeCookie: {

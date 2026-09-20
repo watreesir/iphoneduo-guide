@@ -1,0 +1,1310 @@
+[
+  {
+    "path": "/scenes/iPhoneDuo_US_L_avif.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/scenes/iPhoneDuo_US_L_avif.lsd",
+    "bytes": 58992,
+    "sha256": "2f98998d831a177a3d176c20ab9956eed006e6ca2a250502698d6301e09e7b9c"
+  },
+  {
+    "path": "/scenes/iPhoneDuo_US_S_avif.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/scenes/iPhoneDuo_US_S_avif.lsd",
+    "bytes": 58992,
+    "sha256": "7d820478c1e0944d0106400eb6145627a1c89eca4095c413dc4fbb7b8b1dc622"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-shader-assets.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-shader-assets.lsd",
+    "bytes": 4604,
+    "sha256": "677c79bae7da9a5025a75e536a71a225125e661fe08fb2ee4f57b7c5cc553ca1"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/kxxQjSEvlwNTSCA.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/kxxQjSEvlwNTSCA.lsd",
+    "bytes": 523,
+    "sha256": "a2f18ee74b56632dccaca5e4c978ad2d0e8dbe48f48273c12ffa7f89ad9f5b01"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ENOOHgwiucFCbVu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ENOOHgwiucFCbVu.avif",
+    "bytes": 474,
+    "sha256": "f2a3f5f60a3ac6dd62eb50242b4366fb4945de9b4425226a8a6d842a62b12ee4"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/EiQJJOWWiRyvPQA.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/EiQJJOWWiRyvPQA.lsd",
+    "bytes": 370791,
+    "sha256": "52e69cabe40fee3151d204c595025a06f03a4e49f34b68008060660ea46021ec"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zABjNtoFSeJuDpA.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zABjNtoFSeJuDpA.avif",
+    "bytes": 22459,
+    "sha256": "f63498ea130c4a1a950564cadc5fac9c1369de74db2a74eed5841ed3099ec58c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/kpVIDfwfpkNAdZG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/kpVIDfwfpkNAdZG.avif",
+    "bytes": 7354,
+    "sha256": "b7c650badb68e393202c58d919f5f0ac652ca066c7231a6106e542a65f5313b7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zABjNtoFSeJuDpA.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zABjNtoFSeJuDpA.avif",
+    "bytes": 12071,
+    "sha256": "658bf0ef348b831e0f498b67d974d92dc598b71a36c80fd026a761c992023ed4"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/wYAdoPTzxnhUbKS.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/wYAdoPTzxnhUbKS.avif",
+    "bytes": 3832,
+    "sha256": "029440357e7577c40efb0e5cf0fb4eefd2ced0caf3e984b99cf5117e2a567855"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/WHKHHiYQlmPXNEM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/WHKHHiYQlmPXNEM.lsd",
+    "bytes": 2960,
+    "sha256": "0127d140ead052b072d4c6f408a2552b65244e5098570463072e1f4fe975bc52"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/SbZDXYhyukCjGMo.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/SbZDXYhyukCjGMo.avif",
+    "bytes": 38277,
+    "sha256": "5eb7c5d98edee9decbabee82328b12e1a68c0846d9ab64b0db6359e3f42dcd76"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/eAzLhoqVXlSLsWk.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/eAzLhoqVXlSLsWk.lsd",
+    "bytes": 607,
+    "sha256": "350a35dd0152a3fdb731d415c7ad7100cef4d2112fc5f5cfd61c3a8d105bf8c7"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gmyGPCMrGXFTldY.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gmyGPCMrGXFTldY.avif",
+    "bytes": 30560,
+    "sha256": "07f83c49229a1fa6914d78782f0c051e557347f6086e2acbb67210fe6bff7721"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/wbvbvTutGXqesij.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/wbvbvTutGXqesij.lsd",
+    "bytes": 18560,
+    "sha256": "64f03be85a22c333155b867f2aaedbe6de6145aef2cbf2481f4bde16622aafe6"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.gltf",
+    "bytes": 7600,
+    "sha256": "a755b73d1cc17dcba823c389c826646de7d038d54684d024e4c924e96b540987"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/NaxlYYxSEqVECWM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/NaxlYYxSEqVECWM.lsd",
+    "bytes": 1714,
+    "sha256": "b5bbf157baf28f7e1802aba44ad7d9bbf7bf348ebedb4b3ee2a462db530cc17d"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CaLsvRCanBQuNQY.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CaLsvRCanBQuNQY.lsd",
+    "bytes": 408,
+    "sha256": "616dd4aa8ce2732ccd992ca597b841c844bf7b9f5626accee1092521936b4947"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/eAzLhoqVXlSLsWk.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/eAzLhoqVXlSLsWk.lsd",
+    "bytes": 607,
+    "sha256": "350a35dd0152a3fdb731d415c7ad7100cef4d2112fc5f5cfd61c3a8d105bf8c7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.gltf",
+    "bytes": 45402,
+    "sha256": "aa636562209336c5f98e7a9ad9d060e81cf0bbaab3e94e4ed5573e7805765c21"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/QUYwYucFDmDJOZo.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/QUYwYucFDmDJOZo.lsd",
+    "bytes": 6544,
+    "sha256": "751f345945883043a00c5770156ac5d28d4aa4bae984480f4d08151b26334830"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/SfFEyQuyjAgUwjH.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/SfFEyQuyjAgUwjH.exr",
+    "bytes": 199833,
+    "sha256": "4367ff591c0e1d0208cbde4e206a479bab2b8c85585c19e0c54c42a8e36a2a93"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/zvCJxGMnsidyZFI.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/zvCJxGMnsidyZFI.lsd",
+    "bytes": 1330,
+    "sha256": "51e88e8e49c080d30d2eb064d4bc021bba94a0767f0aa1035e8abec85c3380ab"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/hWLllVgYfyjRkBR.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/hWLllVgYfyjRkBR.lsd",
+    "bytes": 7018,
+    "sha256": "6e5aa65e7a1fba3c2e50ff4f003a90b6845d18272e8595b6997a6ee353eb1794"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.gltf",
+    "bytes": 137519,
+    "sha256": "89ac446dfd90f9a50fbd81a4ac815f06996b5860ba8016989750679478e2b681"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/nclPTBWFzqrscdP.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/nclPTBWFzqrscdP.avif",
+    "bytes": 635,
+    "sha256": "783f2d86f6e3c79333cb9b9952d8899ea5170b48330813fc9322437b8d9ccb51"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/RsoFryLoVxinjZt.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/RsoFryLoVxinjZt.avif",
+    "bytes": 13575,
+    "sha256": "41e6d38776c420979d5d050b4f48f27a05c527334cfa8b4397f3d476f01f50f9"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/ynIKyvCPLyfruUQ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/ynIKyvCPLyfruUQ.lsd",
+    "bytes": 1356,
+    "sha256": "6caaa5eab18f09ad8f573c8dfe4012553cebe7eade8ed7bfbc92f182212a5f29"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/cwDtHJuxXgkrfwd.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/cwDtHJuxXgkrfwd.lsd",
+    "bytes": 7414,
+    "sha256": "d9a40ccaf94321730491b108b589dea2768a836cd26924740fc049c354ea683c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/wYAdoPTzxnhUbKS.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/wYAdoPTzxnhUbKS.avif",
+    "bytes": 8948,
+    "sha256": "1725d19c6eb1df0eecde56349cfe427753ec94950dd3002e7421b6cf3475b187"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/NKVmBauvXCVNFVu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/NKVmBauvXCVNFVu.avif",
+    "bytes": 12053,
+    "sha256": "529f6481cf8fd394a907d5535ab71c7fe0b1efe99b081f874d3d902a7848db7b"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/WJvqIdOyQrPEcce.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/WJvqIdOyQrPEcce.lsd",
+    "bytes": 682,
+    "sha256": "a27900be8bf24435c9a44233f82a7a82d2f2193c47e2d735099112223e22a0c4"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/uUOLCAgAaDuwJiB.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/uUOLCAgAaDuwJiB.avif",
+    "bytes": 9837,
+    "sha256": "565149178dbb103a936abf67b15325b18ce3c66a53d96c9a3478f3a8633edb3b"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/kxxQjSEvlwNTSCA.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/kxxQjSEvlwNTSCA.lsd",
+    "bytes": 523,
+    "sha256": "a2f18ee74b56632dccaca5e4c978ad2d0e8dbe48f48273c12ffa7f89ad9f5b01"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.gltf",
+    "bytes": 308101,
+    "sha256": "30cab0c2102ecf050a5e07bdbe2ef36d1edfc522779abfc3434296792843bb4c"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CaLsvRCanBQuNQY.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CaLsvRCanBQuNQY.lsd",
+    "bytes": 408,
+    "sha256": "616dd4aa8ce2732ccd992ca597b841c844bf7b9f5626accee1092521936b4947"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-shader-assets.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-shader-assets.lsd",
+    "bytes": 4604,
+    "sha256": "d13f15e7bf462cad4edaa40709c8c59be9318ee1e0eaddbdddc30f28a4fdddb9"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.gltf",
+    "bytes": 308101,
+    "sha256": "30cab0c2102ecf050a5e07bdbe2ef36d1edfc522779abfc3434296792843bb4c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/RsoFryLoVxinjZt.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/RsoFryLoVxinjZt.avif",
+    "bytes": 28521,
+    "sha256": "4cb5f4bb17db2f173362c03503fd4eee397adfeb3c5e9ce2f6d636410c890bf6"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/DJEsvUqtHjBowCG.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/DJEsvUqtHjBowCG.lsd",
+    "bytes": 41519,
+    "sha256": "75f992d86317e44b454508dc94c2f71a4d374453b55ce0b42ba435d6b29e7616"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gNZYiSNFEysnZIy.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gNZYiSNFEysnZIy.avif",
+    "bytes": 21442,
+    "sha256": "712b4ac90628c760e277aa6cd67d9bead07c46469be6434a4356783ee3612282"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zbwzUUFtRVeHPid.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zbwzUUFtRVeHPid.avif",
+    "bytes": 7636,
+    "sha256": "bf31877d0141b8252f6de3171d5ec57b89de2d078e4f09f99bcdba0ce8397cc7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/cegZRPVOZLfnvlZ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/cegZRPVOZLfnvlZ.lsd",
+    "bytes": 1227621,
+    "sha256": "c0ac329def223da38a3d25e3f5db98162b1c56b7aa0d146c4c5ddafd7ded5033"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-assets.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-assets.lsd",
+    "bytes": 909,
+    "sha256": "f00f22fed6c3ae17a230e3b5567eda17ea53ab1d4848c03c3484b60f4e9146a8"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/cwDtHJuxXgkrfwd.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/cwDtHJuxXgkrfwd.lsd",
+    "bytes": 7414,
+    "sha256": "d9a40ccaf94321730491b108b589dea2768a836cd26924740fc049c354ea683c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/BShFBJApNoLCgMJ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/BShFBJApNoLCgMJ.avif",
+    "bytes": 69637,
+    "sha256": "e1f287ac2fbae4f037b7403ff52710e80bc338ff11c44032fcfb43e7e38383de"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/kpVIDfwfpkNAdZG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/kpVIDfwfpkNAdZG.avif",
+    "bytes": 5210,
+    "sha256": "c1a741bbd2cf2d0bdb2b9fd20afee724cae1c33c388e8451931220b2b55e6276"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/hWLllVgYfyjRkBR.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/hWLllVgYfyjRkBR.lsd",
+    "bytes": 7018,
+    "sha256": "6e5aa65e7a1fba3c2e50ff4f003a90b6845d18272e8595b6997a6ee353eb1794"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.gltf",
+    "bytes": 45402,
+    "sha256": "aa636562209336c5f98e7a9ad9d060e81cf0bbaab3e94e4ed5573e7805765c21"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gNZYiSNFEysnZIy.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gNZYiSNFEysnZIy.avif",
+    "bytes": 12282,
+    "sha256": "e07c028c7d2ff31ec2325ecedb88ab4c357752da8d945c1b4ed312e3b4dbc04f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/aZqkEeTujOoBroI.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/aZqkEeTujOoBroI.avif",
+    "bytes": 612,
+    "sha256": "1277b4ffc59f87cbf4122346a02afa0cee38c08691bc3d9f40ad055ba277e484"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/SbZDXYhyukCjGMo.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/SbZDXYhyukCjGMo.avif",
+    "bytes": 15455,
+    "sha256": "118ecf2e12ad074bebe5f0af3d67a3e6feb476e6b3a0275fb7101cf9d3107c53"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/NKVmBauvXCVNFVu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/NKVmBauvXCVNFVu.avif",
+    "bytes": 12053,
+    "sha256": "ee7dd4d925bf90026f7c66cdd7f6922572556caa281f66b6937b49b8e6aa34c7"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/LcdtiKXPkKOOwjL.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/LcdtiKXPkKOOwjL.avif",
+    "bytes": 38306,
+    "sha256": "80e22e01d5be623e5078c81a662b94a2a83632d6f5ed24f0fffe237f35238685"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/ynIKyvCPLyfruUQ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/ynIKyvCPLyfruUQ.lsd",
+    "bytes": 1356,
+    "sha256": "6caaa5eab18f09ad8f573c8dfe4012553cebe7eade8ed7bfbc92f182212a5f29"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gmyGPCMrGXFTldY.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/gmyGPCMrGXFTldY.avif",
+    "bytes": 14881,
+    "sha256": "ddd437e4f11439cf3cd8587ab10e2d5db010104bf4251d796bcd78abf70eb532"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/wbvbvTutGXqesij.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/wbvbvTutGXqesij.lsd",
+    "bytes": 18560,
+    "sha256": "64f03be85a22c333155b867f2aaedbe6de6145aef2cbf2481f4bde16622aafe6"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QNpouDPhjifWoVJ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QNpouDPhjifWoVJ.lsd",
+    "bytes": 370977,
+    "sha256": "0203767f55ff649fbbf082b3753a7025130e8da4eb933edb20d08947ddc4a797"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/BShFBJApNoLCgMJ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/BShFBJApNoLCgMJ.avif",
+    "bytes": 11233,
+    "sha256": "73a90c166d442ca8dda52038c46f47ea1cd3c14483c51202a31e2b3ea887896d"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/ADsFgCxkeKZYiww.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/ADsFgCxkeKZYiww.exr",
+    "bytes": 83235,
+    "sha256": "3397ceab39b777f876a0cb2d164c798003932b7fae1eda667365b4571e9f6e14"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/nclPTBWFzqrscdP.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/nclPTBWFzqrscdP.avif",
+    "bytes": 581,
+    "sha256": "dd4786dc2630bd843cce753aa7cba4b79fa8d9e13513b47f36a8caff79654ae0"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/CJfJgMEqCVioKcr.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/CJfJgMEqCVioKcr.avif",
+    "bytes": 38191,
+    "sha256": "ed89e27b268444cab33cbc8c9c0164a80a452d15cf4832f1805bc6feb8abd914"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.gltf",
+    "bytes": 137519,
+    "sha256": "89ac446dfd90f9a50fbd81a4ac815f06996b5860ba8016989750679478e2b681"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.gltf",
+    "bytes": 7600,
+    "sha256": "a755b73d1cc17dcba823c389c826646de7d038d54684d024e4c924e96b540987"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QNpouDPhjifWoVJ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QNpouDPhjifWoVJ.lsd",
+    "bytes": 370977,
+    "sha256": "0203767f55ff649fbbf082b3753a7025130e8da4eb933edb20d08947ddc4a797"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/tBqWOpkiZARvINN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/tBqWOpkiZARvINN.avif",
+    "bytes": 6694,
+    "sha256": "67d543a5edc9f7ac3d09424be033bfaa3d3ac74b875beae95107277725dabc6e"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/SfFEyQuyjAgUwjH.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/SfFEyQuyjAgUwjH.exr",
+    "bytes": 199833,
+    "sha256": "4367ff591c0e1d0208cbde4e206a479bab2b8c85585c19e0c54c42a8e36a2a93"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/ADsFgCxkeKZYiww.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/ADsFgCxkeKZYiww.exr",
+    "bytes": 83235,
+    "sha256": "3397ceab39b777f876a0cb2d164c798003932b7fae1eda667365b4571e9f6e14"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.gltf",
+    "bytes": 44977,
+    "sha256": "975b2f6826c34bf4d60141b83ba443779648bf065237041cef8064eb13baa605"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/QDNbtGEATzJXidm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/QDNbtGEATzJXidm.avif",
+    "bytes": 9416,
+    "sha256": "1d2f9b1c3241b15834aaa365b1cde47c774a6f304f4e1baacaec85f24e563d67"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/cegZRPVOZLfnvlZ.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/cegZRPVOZLfnvlZ.lsd",
+    "bytes": 1227621,
+    "sha256": "c0ac329def223da38a3d25e3f5db98162b1c56b7aa0d146c4c5ddafd7ded5033"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/dozzbERHAxeMXzM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/dozzbERHAxeMXzM.lsd",
+    "bytes": 658,
+    "sha256": "5476f6ec0cabf436b4d2287cd635d94de9c75949c49a047a0a5a5e115496e914"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/vbswgnYsOowgPdD.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/vbswgnYsOowgPdD.lsd",
+    "bytes": 293,
+    "sha256": "bd05ee640e71ca80a695ca8156d687b080cbb17d258ded7647e6323146ff6da2"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/aZqkEeTujOoBroI.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/aZqkEeTujOoBroI.avif",
+    "bytes": 612,
+    "sha256": "e3455ab2c4386fb3a9d366053921a656501feeba211584eb2fa2975dfba29318"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/DJEsvUqtHjBowCG.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/DJEsvUqtHjBowCG.lsd",
+    "bytes": 41519,
+    "sha256": "75f992d86317e44b454508dc94c2f71a4d374453b55ce0b42ba435d6b29e7616"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zbwzUUFtRVeHPid.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/zbwzUUFtRVeHPid.avif",
+    "bytes": 3737,
+    "sha256": "e3f2c3ef3a76834c5ef642723ff1eb2742bff131c3148ce797b2a1f6596434af"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.gltf",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.gltf",
+    "bytes": 44977,
+    "sha256": "975b2f6826c34bf4d60141b83ba443779648bf065237041cef8064eb13baa605"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ENOOHgwiucFCbVu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ENOOHgwiucFCbVu.avif",
+    "bytes": 473,
+    "sha256": "0f144b3cb0ad676cd4ae4939dfc517d5392df851943d081470db0a9c11028124"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/QDNbtGEATzJXidm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/QDNbtGEATzJXidm.avif",
+    "bytes": 15894,
+    "sha256": "9a0dd511b494ee424f41ea316517e50706a8c9e0e4e24bf0eba666e4b0153a3d"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/vbswgnYsOowgPdD.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/vbswgnYsOowgPdD.lsd",
+    "bytes": 293,
+    "sha256": "bd05ee640e71ca80a695ca8156d687b080cbb17d258ded7647e6323146ff6da2"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-assets.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-assets.lsd",
+    "bytes": 909,
+    "sha256": "5c2b0c02ac1e21c58c72e7d277e9ee5c7a9f0621059795f3225f14c4acef3d12"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/QUYwYucFDmDJOZo.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/QUYwYucFDmDJOZo.lsd",
+    "bytes": 6544,
+    "sha256": "751f345945883043a00c5770156ac5d28d4aa4bae984480f4d08151b26334830"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/GILgGVLzLZfVKcW.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/GILgGVLzLZfVKcW.lsd",
+    "bytes": 616,
+    "sha256": "85700b4c62f1cf1eb86deb6d8e835d28635ddf17a9d046329053b390ec30fc66"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/WHKHHiYQlmPXNEM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/WHKHHiYQlmPXNEM.lsd",
+    "bytes": 2960,
+    "sha256": "274d520abf423877d29bec2370d1253fd9fada77119e0781a0bbc652409fbd02"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/GILgGVLzLZfVKcW.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/GILgGVLzLZfVKcW.lsd",
+    "bytes": 616,
+    "sha256": "85700b4c62f1cf1eb86deb6d8e835d28635ddf17a9d046329053b390ec30fc66"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/WJvqIdOyQrPEcce.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/WJvqIdOyQrPEcce.lsd",
+    "bytes": 682,
+    "sha256": "a27900be8bf24435c9a44233f82a7a82d2f2193c47e2d735099112223e22a0c4"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/EiQJJOWWiRyvPQA.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/EiQJJOWWiRyvPQA.lsd",
+    "bytes": 370791,
+    "sha256": "52e69cabe40fee3151d204c595025a06f03a4e49f34b68008060660ea46021ec"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/tBqWOpkiZARvINN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/tBqWOpkiZARvINN.avif",
+    "bytes": 4985,
+    "sha256": "423753ffde1232f9489b3712b75f84d7159acc2cfd3b0f8442d2bddc0c77d7e2"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/LcdtiKXPkKOOwjL.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/LcdtiKXPkKOOwjL.avif",
+    "bytes": 15490,
+    "sha256": "5e115540c41c542d023163c1b9fc417a8d9d8e19eab40c47b50cebe4d3c934ce"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/dozzbERHAxeMXzM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/dozzbERHAxeMXzM.lsd",
+    "bytes": 658,
+    "sha256": "5476f6ec0cabf436b4d2287cd635d94de9c75949c49a047a0a5a5e115496e914"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/NaxlYYxSEqVECWM.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/NaxlYYxSEqVECWM.lsd",
+    "bytes": 1714,
+    "sha256": "8c812f012e38ba6ef0f6b5e827d0682006af070b7d4f281cea855314be25ebc0"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/zvCJxGMnsidyZFI.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/nlwxXusRyVVeHtf/zvCJxGMnsidyZFI.lsd",
+    "bytes": 1330,
+    "sha256": "51e88e8e49c080d30d2eb064d4bc021bba94a0767f0aa1035e8abec85c3380ab"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/uUOLCAgAaDuwJiB.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/uUOLCAgAaDuwJiB.avif",
+    "bytes": 6961,
+    "sha256": "a5052455535e97a633780818a9e558f868c19b4d8cb350edbe131bc3de74dc71"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/CJfJgMEqCVioKcr.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/jCmNEGEIhIFXhKv/kifhkaVQkSALvmb/CJfJgMEqCVioKcr.avif",
+    "bytes": 15414,
+    "sha256": "8b26c1e691e464172167262bc9b1613812ba3db980d194944d76d5308d66d029"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/YxIsHqRJPJHpuoi.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/YxIsHqRJPJHpuoi.avif",
+    "bytes": 34652,
+    "sha256": "dd7c1d6402099d58822d749ff208bf4d20b934e6f9ade83b70708018bbd2927a"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/mARRttLqqfJHFpf.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/mARRttLqqfJHFpf.avif",
+    "bytes": 5016,
+    "sha256": "abf4ba3876b12af0c0df2759fe68b9294fa9586490211c814e8384619f93b1dc"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/mARRttLqqfJHFpf.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/mARRttLqqfJHFpf.avif",
+    "bytes": 17820,
+    "sha256": "e4e966b024268805e1af4f1e64907b39ed87426843b04ac2c24867c76a7ca93a"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.bin",
+    "bytes": 65148,
+    "sha256": "87280705e4155d515e0d0b693d971a56d911f7846c391d867320d4a80c9ff6b7"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/XLPqmYlxCaqBRzL.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/XLPqmYlxCaqBRzL.avif",
+    "bytes": 11484,
+    "sha256": "e390cf1a6e98ebc4b880e12abd4074e991f3eea86219cf6e65d7ad70317f492e"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/VhQBPqMaTRSvvwW.png",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/VhQBPqMaTRSvvwW.png",
+    "bytes": 4758,
+    "sha256": "b29674199b5a3cb5fa9211aa84c915fe238bcf32943173f9ad9c9f1ad972a7b5"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/KwwxLhAVqcKFMjD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/KwwxLhAVqcKFMjD.avif",
+    "bytes": 603621,
+    "sha256": "4e5ba5847f24a9ce2068a5dc4a5c756ffd945054245ea634b0304ac593880b80"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/jXdgzPmudtTMBoN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/jXdgzPmudtTMBoN.avif",
+    "bytes": 12216,
+    "sha256": "d15ef04978e771440e54459abc5c91e6213b0dda00e73dd68f28918b89b19329"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZBwiilggkpDlIMh.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZBwiilggkpDlIMh.avif",
+    "bytes": 5446,
+    "sha256": "8c540cc9fb0acf4c0d3e473b7c1f540b42beaa00e142cbe9c72dbaeed7f72355"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.bin",
+    "bytes": 3890544,
+    "sha256": "b17c153ec94cae26159308d0908a3c91eb458782890283222aed7d5869981d7a"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_color_ramp_lut-wallpaper.exr",
+    "bytes": 1090,
+    "sha256": "b0132bec220904e524996b11ea5ec216b8ba3ac73634fbd267999f5c7f3870bd"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/zDmUUSPymgTQJSV.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/zDmUUSPymgTQJSV.avif",
+    "bytes": 549,
+    "sha256": "c7f367f2a1e7b10dac65e8291dfdcc6c86220618f13bd059d8d81718b9cc70dd"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_curve_float_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_curve_float_lut-wallpaper.exr",
+    "bytes": 1204,
+    "sha256": "18f65748f20cd352b945db0ae849142bb61eb452871d77203d138dc596f7c719"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rwhRECrikpObxZN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rwhRECrikpObxZN.avif",
+    "bytes": 9325,
+    "sha256": "aec7bbe61763a635d2b6ab27aa0a0480a3b7cdb2d20654386ecc82f208bf2495"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/pUAGWMtqHWCQoFu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/pUAGWMtqHWCQoFu.avif",
+    "bytes": 633,
+    "sha256": "fc35841ea8e527129165c27a8609aee1ede613ba7f91f9ab00c7fe368d3d009f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/stars_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/stars_color_ramp_lut-wallpaper.exr",
+    "bytes": 980,
+    "sha256": "69e4180dfb96fe81aa4b13b8839c5a27359b97ae92a14c3911337990406f6315"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_color_ramp_lut-wallpaper.exr",
+    "bytes": 2676,
+    "sha256": "82176619a21881d5a36450df2101aa80472032fe340d7cdaa570656ca68b3a24"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/CElBXJZyeUGqsyy.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/CElBXJZyeUGqsyy.avif",
+    "bytes": 551,
+    "sha256": "8ae105f76f541b1d23c223426773e130e95153648d6582a016a901b9dfb0e5f3"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/xXfcIBZiEosVtBK.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/xXfcIBZiEosVtBK.lsd",
+    "bytes": 1211,
+    "sha256": "ac66c39b331277515d3eebb06f4def64e2f3e34bee463bb9726212a8591ffb20"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rMyprFfkReQIgtY.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rMyprFfkReQIgtY.avif",
+    "bytes": 651,
+    "sha256": "e515cd48716f8978c0fb7269005f7218ddf6359ac33d609835aea25e3e3d06d9"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/UXLSxvuszYuTrIw.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/UXLSxvuszYuTrIw.avif",
+    "bytes": 4457,
+    "sha256": "a331b7a29e1102cd3c26af45013f45b9cf364dbc872d2cd77d442b903ef7ef69"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vHeRSOZUeAIaYwi.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vHeRSOZUeAIaYwi.avif",
+    "bytes": 602803,
+    "sha256": "b587652375f1d81e4a9d60167c5b2d96aa433c6c38669504a230443301db8e96"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hash-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hash-wallpaper.exr",
+    "bytes": 1026099,
+    "sha256": "1789206e52a74615c4f7c535238ed75c135293ad92fc4416134bf7984c318282"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/QcYncVIkzdbhIbJ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/QcYncVIkzdbhIbJ.avif",
+    "bytes": 820639,
+    "sha256": "18185f440ae443d6b370b2891565b3e1875e45c4ca5cb7c3314f4a0421c96d68"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/uIrVXvnXajgBCsG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/uIrVXvnXajgBCsG.avif",
+    "bytes": 10237,
+    "sha256": "08636f1a746d5e6334fbb182df24f7b71a6f0145f395ca01de8dc25ce31a84b0"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/qvcKNlqDHstxRuD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/qvcKNlqDHstxRuD.avif",
+    "bytes": 533,
+    "sha256": "6f5e7e145cfeac440d77dafbc6d04a19118ca82504a3439907c319d2904f90a9"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/uIrVXvnXajgBCsG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/uIrVXvnXajgBCsG.avif",
+    "bytes": 49133,
+    "sha256": "c2c2ca9528ae91e9fa370ad6bfb1035445d3a952bd4dcaa7a4ca89eb10e15dcb"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/VjCYdKmBbyYRHDT.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/VjCYdKmBbyYRHDT.avif",
+    "bytes": 7674,
+    "sha256": "7c696eec836f3e5d600af9d2d3e8b7149e028677d5aae714326f215d9f1c3021"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_curve_float_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_curve_float_lut-wallpaper.exr",
+    "bytes": 784,
+    "sha256": "f2ca93c4d3e2a83859b4b403e794902789928e18b194e0e83dd26a765bf3c965"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/jXdgzPmudtTMBoN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/jXdgzPmudtTMBoN.avif",
+    "bytes": 4025,
+    "sha256": "5d877fb2866104e31e680bae381f1061f591b7ae4ec4f76006707d2e8c46aad2"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/KJVtXHlYENhFUul.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/KJVtXHlYENhFUul.avif",
+    "bytes": 2268,
+    "sha256": "3c02f235d2e837bd2a106faac9bb4fecaaaac8f7296fdb6c7fa9745794fd034e"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hVMKmSBDCzXmpve.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hVMKmSBDCzXmpve.avif",
+    "bytes": 802,
+    "sha256": "90e9b399945ed7145c32c93408e924778ac291a4195cdbfeabeb0959eb77a407"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZBwiilggkpDlIMh.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZBwiilggkpDlIMh.avif",
+    "bytes": 15126,
+    "sha256": "6991312e5565095ae8fb59fd8f91c8d046cd7e1dcca1afd013b0c95cfb0fb8b8"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rMyprFfkReQIgtY.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rMyprFfkReQIgtY.avif",
+    "bytes": 651,
+    "sha256": "6532efcb0653b3f6e3af3d65d64319ab5fc3b954254f5ea556de6f298125ec02"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/qAIPDzqFGVVDXZp.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/qAIPDzqFGVVDXZp.avif",
+    "bytes": 103660,
+    "sha256": "5f16f1e4b6069fb1a13409ae89a382323b3f0c276c5bc7a7b29238e138023968"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.bin",
+    "bytes": 845684,
+    "sha256": "dd0bbe926d822e16560f7bf7889578ea3d7935fb4b33b2ebd32e5cdfbcc0a615"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.bin",
+    "bytes": 1680,
+    "sha256": "860f8b29ab9fba0587cf4f4f488e53efb194339ad61e19802da895cc1f3fa081"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/lilpyGwXZDwUQHc.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/lilpyGwXZDwUQHc.avif",
+    "bytes": 17906,
+    "sha256": "6117293699a75cf272bd0dc392a04878063a3766ed3f7f25cb45d4976d10acf5"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_3k_cropped-wallpaper_png.avif",
+    "bytes": 26898,
+    "sha256": "a7308aed0d13bf987ef5fe3f48758ac3cfc744616d5dfacaa0d6f42676d17a2e"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/bZzieZxvteRsjTU.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/bZzieZxvteRsjTU.avif",
+    "bytes": 11645,
+    "sha256": "4a046d6a58d8dd644226d9b6e5743dea0f69785376ff97d7e0d51ca4c755a9da"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/VjCYdKmBbyYRHDT.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/VjCYdKmBbyYRHDT.avif",
+    "bytes": 24957,
+    "sha256": "b105389bbd726a8182e6e3a0da75ef5667511dfb73a07448736e285c6a3e42ab"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/dHwNQrnkkKzcHjm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/dHwNQrnkkKzcHjm.avif",
+    "bytes": 464,
+    "sha256": "cbd2081ae5c103722cd1e3846d86056429a8e7976d799a69489dedbf5ed1dc26"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/qAIPDzqFGVVDXZp.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/qAIPDzqFGVVDXZp.avif",
+    "bytes": 50365,
+    "sha256": "efcf3d0b4aacb8dd7c27444e8bd7c9cbf49193a490dd5609204ab56c6fac7e54"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QJmQJtsByZESFNj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QJmQJtsByZESFNj.avif",
+    "bytes": 5084,
+    "sha256": "a6eefc641d24824e8d54ef4785e84a81833a3fcc3acd1219b7e67bfce6e1a40a"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/CElBXJZyeUGqsyy.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/CElBXJZyeUGqsyy.avif",
+    "bytes": 552,
+    "sha256": "166297315dea70d9119b22b774d0af0555d3171b1c1353482a6204f9a3aba07d"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/KJVtXHlYENhFUul.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/KJVtXHlYENhFUul.avif",
+    "bytes": 5522,
+    "sha256": "0bbf57926a153da930c6a4d881fdaa36b2cfc39b7e77497d0a16bc6e6643af36"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_color_ramp_lut-wallpaper.exr",
+    "bytes": 1090,
+    "sha256": "b0132bec220904e524996b11ea5ec216b8ba3ac73634fbd267999f5c7f3870bd"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_inner-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_inner-wallpaper_png.avif",
+    "bytes": 112805,
+    "sha256": "6126acce752abda08a5173dcdf297f8b63ee3d6042696eec876b426ed2a88f0f"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/zDmUUSPymgTQJSV.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/zDmUUSPymgTQJSV.avif",
+    "bytes": 550,
+    "sha256": "8c334786081807b972f11999733c8d11b4ae587515b95531090d541b8d15cdd8"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_outer-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_outer-wallpaper_png.avif",
+    "bytes": 88354,
+    "sha256": "fb12cd3ca692b7a963a7446823e8f983250705e0b80d687f166303301a9810df"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/OgLucBkJWqASoWU.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/OgLucBkJWqASoWU.avif",
+    "bytes": 6798,
+    "sha256": "36abe99ec8caecc6059e4dbb246436d1dc012dfc1b3f4b89892c14bb581eb961"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/qvcKNlqDHstxRuD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/qvcKNlqDHstxRuD.avif",
+    "bytes": 531,
+    "sha256": "83bd75c9eef32fa05d5efb5de14a618f0a14753f8b73b1f5a638a3af368d447d"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_curve_float_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_curve_float_lut-wallpaper.exr",
+    "bytes": 784,
+    "sha256": "f2ca93c4d3e2a83859b4b403e794902789928e18b194e0e83dd26a765bf3c965"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/iMEgPyFsAckIbWj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/iMEgPyFsAckIbWj.avif",
+    "bytes": 19412,
+    "sha256": "fc25e20e206b5f67e0156ec2de039675210b09ccf105719598288187283f5bf0"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/xGLvnKoRAzdJxZm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/xGLvnKoRAzdJxZm.avif",
+    "bytes": 4185,
+    "sha256": "bf9ca8e6158d89b20080f4e265601e2e763df0791682f750eec4313bb25e79a7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/iFSuhcVrhLhMisa.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/iFSuhcVrhLhMisa.avif",
+    "bytes": 141026,
+    "sha256": "26980b57e0e0b9b1af44bdb31aa2cb2f0fc6796e6f71eee71516c76c2e8d16fc"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vHeRSOZUeAIaYwi.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vHeRSOZUeAIaYwi.avif",
+    "bytes": 161070,
+    "sha256": "595511a732631ba422d531032875ba9a76d571424983d38d601bca1139bef945"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZzkkIPRZbzUzsyQ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZzkkIPRZbzUzsyQ.avif",
+    "bytes": 140721,
+    "sha256": "fee8e72a1698248bd8be3bd9240fec8f6c06d53c67f6aab6938e43f846962bd8"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/fXGvurhcBURdqoM.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/fXGvurhcBURdqoM.avif",
+    "bytes": 22795,
+    "sha256": "c4c204e3729d64524e3470cd2afdb7cfadb0971b1f38c51a358af5d120583329"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/kDQkDrkXfjlLyiE.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/kDQkDrkXfjlLyiE.avif",
+    "bytes": 46229,
+    "sha256": "08aa73f556a01337a0e55fadbbb1939084c662b35b1853d3ccb652603c3a9603"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hnXToRySsvemhWO.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hnXToRySsvemhWO.avif",
+    "bytes": 473,
+    "sha256": "e42b855d449c224645e90664d20f2051d4ba858af1df83d22783360121521dc2"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZCLTYwVwnedBbMG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZCLTYwVwnedBbMG.avif",
+    "bytes": 20429,
+    "sha256": "1c30fe0412cb4c6fa4883d9e09460bcee402fde82003eb3dcdb1c242fe196d1e"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-map.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-map.lsd",
+    "bytes": 66,
+    "sha256": "e0645f7a1708cb7f0d1472d06f594b39631aafd217c7765f777f969b97040fdb"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hnXToRySsvemhWO.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hnXToRySsvemhWO.avif",
+    "bytes": 474,
+    "sha256": "4ab8451bb95667e5fa9204a028962002bb102862fe4b5839a0606327b5817bca"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/QcYncVIkzdbhIbJ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/QcYncVIkzdbhIbJ.avif",
+    "bytes": 242550,
+    "sha256": "21149d02a06873b3e7be73b8ca7cea7ffb79b3aea08a9200dfe6041048b2cbe0"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/lilpyGwXZDwUQHc.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/lilpyGwXZDwUQHc.avif",
+    "bytes": 5771,
+    "sha256": "36b8c58d7c185987e5d4725aca59830cf1d066912280d03ff6f760750509976a"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/dHwNQrnkkKzcHjm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/dHwNQrnkkKzcHjm.avif",
+    "bytes": 465,
+    "sha256": "24d1c1acb91fbf5d3ac4def8cc89e2075ccc0c2214f740212745d4c570c4a940"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/YLqXfTaDZGTSrZX.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/YLqXfTaDZGTSrZX.avif",
+    "bytes": 6467,
+    "sha256": "5e36343f2421815bb78e9fa5f2fbca1b4fff0f790a38614fed2aa08910d120d2"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vppMdQgnBOxPNJD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vppMdQgnBOxPNJD.avif",
+    "bytes": 806667,
+    "sha256": "b3dc56896087d004bd17f408d8d9decfd31701b46fbbc291640b0545df072ce6"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/iMEgPyFsAckIbWj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/iMEgPyFsAckIbWj.avif",
+    "bytes": 6032,
+    "sha256": "ad61c3bf10b320cc76cb655162c9209e75765f5dfeec7dd3af2bb637184b8197"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/VhQBPqMaTRSvvwW.png",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/VhQBPqMaTRSvvwW.png",
+    "bytes": 4757,
+    "sha256": "a7a075273f53355a6a95af440095d8aff88eb4ead6c1ee3f60d9f8a20266b103"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/scene-wallpaper.bin",
+    "bytes": 845684,
+    "sha256": "dd0bbe926d822e16560f7bf7889578ea3d7935fb4b33b2ebd32e5cdfbcc0a615"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/pUAGWMtqHWCQoFu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/pUAGWMtqHWCQoFu.avif",
+    "bytes": 627,
+    "sha256": "d90bf5d8814321a51f3b9a4129df830f873ce87c3c08f4c371e91c5e655608d2"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_curve_float_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_curve_float_lut-wallpaper.exr",
+    "bytes": 1204,
+    "sha256": "18f65748f20cd352b945db0ae849142bb61eb452871d77203d138dc596f7c719"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/stars_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/stars_color_ramp_lut-wallpaper.exr",
+    "bytes": 980,
+    "sha256": "69e4180dfb96fe81aa4b13b8839c5a27359b97ae92a14c3911337990406f6315"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/sfpLTMUCoToMbsj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/sfpLTMUCoToMbsj.avif",
+    "bytes": 5879,
+    "sha256": "e4e826bd3a4b21475953e1d54d32e1b9a376b0b61a604f3c6f2f13b8ce771364"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/xXfcIBZiEosVtBK.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/xXfcIBZiEosVtBK.lsd",
+    "bytes": 1211,
+    "sha256": "ac66c39b331277515d3eebb06f4def64e2f3e34bee463bb9726212a8591ffb20"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/XLPqmYlxCaqBRzL.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/XLPqmYlxCaqBRzL.avif",
+    "bytes": 4458,
+    "sha256": "635811d5b8a22bc69f03404e3687cfdb3780a945e7e4385f51e3ea74bca291e4"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/aPBhICIQRrndUTh.bin",
+    "bytes": 65148,
+    "sha256": "87280705e4155d515e0d0b693d971a56d911f7846c391d867320d4a80c9ff6b7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/PUoYxMsbUoAARyh.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/PUoYxMsbUoAARyh.avif",
+    "bytes": 6549,
+    "sha256": "81906fdd3d097f2c2c5f9563a277f8ad0ef8ab075f68994feaf0eb6268db9b73"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.bin",
+    "bytes": 1680,
+    "sha256": "860f8b29ab9fba0587cf4f4f488e53efb194339ad61e19802da895cc1f3fa081"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_color_ramp_lut-wallpaper.exr",
+    "bytes": 2676,
+    "sha256": "82176619a21881d5a36450df2101aa80472032fe340d7cdaa570656ca68b3a24"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/UXLSxvuszYuTrIw.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/UXLSxvuszYuTrIw.avif",
+    "bytes": 5114,
+    "sha256": "d06ca5938ab046fc93e62920b1bbb033742fe53e8a198d26ce92857fa38c1722"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_color_ramp_lut-wallpaper.exr",
+    "bytes": 2739,
+    "sha256": "d0189e722c03e66ea87c03abac0b5dc2a2432ae3905ef3de4b1c124491be9a43"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/fXGvurhcBURdqoM.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/fXGvurhcBURdqoM.avif",
+    "bytes": 6335,
+    "sha256": "af52ba57c8ac742e3308701158f9fd666021ebdd02e7afd4457fb89f73c535ca"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QJmQJtsByZESFNj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/QJmQJtsByZESFNj.avif",
+    "bytes": 7604,
+    "sha256": "f56593f6b3350f468ff828f3d193db4a3685c85f213365ef590cd81393acc2de"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/RJuXRRPQgytOYJu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/RJuXRRPQgytOYJu.avif",
+    "bytes": 14896,
+    "sha256": "5facd86d9f853e3c21fc29bc8d0942ab4646ef438dd6638e7e47c4e957913102"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/iFSuhcVrhLhMisa.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/iFSuhcVrhLhMisa.avif",
+    "bytes": 479973,
+    "sha256": "c447c99ca844b559ab90213c086f8268d469c01eb29be4c944ca3b299614f1f8"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/YxIsHqRJPJHpuoi.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/YxIsHqRJPJHpuoi.avif",
+    "bytes": 10771,
+    "sha256": "ff22b2f3aa582491135645f72c7dffd9e16257286a66811e6f1cad1943dc855d"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_3k_cropped-wallpaper_png.avif",
+    "bytes": 406821,
+    "sha256": "608a89717c9a8fbfc6b4b2a12dcabe2e75e150fd5915afb6d51665069e668828"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_outer-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_outer-wallpaper_png.avif",
+    "bytes": 162124,
+    "sha256": "b88e9b667a656eae2355f6d275cbccfc65b543c43008517d0f00d8042b570927"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_3k_cropped-wallpaper_png.avif",
+    "bytes": 26898,
+    "sha256": "a78e206581dd22282d576e380830e973edad10272ff368d473fa44acba4dd553"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/KwwxLhAVqcKFMjD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/KwwxLhAVqcKFMjD.avif",
+    "bytes": 166958,
+    "sha256": "98d7d874dd641ccd13fa9fb01bd71dfc29f805b2ff9642638e9a90479f9350d7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_3k_cropped-wallpaper_png.avif",
+    "bytes": 15570,
+    "sha256": "8610fd7181cba9828946d6eded13093d8a49bf57d1ed2ddfe7ac5c56568be73f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_inner-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/lockscreen_ui_inner-wallpaper_png.avif",
+    "bytes": 65085,
+    "sha256": "0b59af8a8dba381a9a89d69662b865790bba677a016f504829f12ac0cdfbaef7"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/OgLucBkJWqASoWU.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/OgLucBkJWqASoWU.avif",
+    "bytes": 4961,
+    "sha256": "82fffa04c164e03d2e94d65f22cd8aec9e23188d2df562f5f06eaf3d6f504f01"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZzkkIPRZbzUzsyQ.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZzkkIPRZbzUzsyQ.avif",
+    "bytes": 50259,
+    "sha256": "6aa916385d2a2d56ad673ca43be70b25509d6676571325cced04dfb1d159eafe"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hash-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hash-wallpaper.exr",
+    "bytes": 1026099,
+    "sha256": "1789206e52a74615c4f7c535238ed75c135293ad92fc4416134bf7984c318282"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_close_3k_cropped-wallpaper_png.avif",
+    "bytes": 406821,
+    "sha256": "1541cb820dee969ba172aa37ee37b3e54b340056d8752c4fe17827957322def3"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_color_ramp_lut-wallpaper.exr",
+    "bytes": 2055,
+    "sha256": "1772a0cb7a57528d9709fd50c0cee362c68697f9b3a487f8c063aca1d373d16c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_3k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_3k_cropped-wallpaper_png.avif",
+    "bytes": 62875,
+    "sha256": "ef211d3bd46e864f749c354e3de8f611d825a455e6460f745f6b83135e85cfee"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/kDQkDrkXfjlLyiE.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/kDQkDrkXfjlLyiE.avif",
+    "bytes": 9664,
+    "sha256": "836a95881685692dd33ea6386d1b40dd9345f4d86dc14e4bcdcfdf6e3c4ea00c"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/sfpLTMUCoToMbsj.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/sfpLTMUCoToMbsj.avif",
+    "bytes": 2471,
+    "sha256": "5fe3221f75631359a525ed233e4cd01434630412b4d47f2960eeb3675a6801b6"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hVMKmSBDCzXmpve.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/hVMKmSBDCzXmpve.avif",
+    "bytes": 1385,
+    "sha256": "75065e662d470360cfad9fcb54958b1781b451b5786f35b711973d808264b8ab"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_5k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_5k_cropped-wallpaper_png.avif",
+    "bytes": 103178,
+    "sha256": "eb1d9f918ff56a6191324c28a70b428029705d068824c58d47503573ceb7dad5"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZCLTYwVwnedBbMG.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/ZCLTYwVwnedBbMG.avif",
+    "bytes": 7416,
+    "sha256": "0af68a7ea4ce3ee9f33c679b8321300d2ac5291016f5a3ec354983821832bd19"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/lxfmQjvBiFmqVSB.bin",
+    "bytes": 1680,
+    "sha256": "860f8b29ab9fba0587cf4f4f488e53efb194339ad61e19802da895cc1f3fa081"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/xGLvnKoRAzdJxZm.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/xGLvnKoRAzdJxZm.avif",
+    "bytes": 13587,
+    "sha256": "a932f8d7cd9814dbfd3682f72543a5c7ed19aa603dd1b1a35f0e0c5594613e9f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/RJuXRRPQgytOYJu.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/RJuXRRPQgytOYJu.avif",
+    "bytes": 4791,
+    "sha256": "406b07418b93fb6ef42ed84a26a308a0a0ac932445e299a501fc918356cb10f5"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rwhRECrikpObxZN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/rwhRECrikpObxZN.avif",
+    "bytes": 44560,
+    "sha256": "f1c4841c071788c3fc9138d5ca4fa663ab4f104c35f8105ce7c0b3aeee995730"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/GMAazgLdkTZukxH.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/GMAazgLdkTZukxH.avif",
+    "bytes": 30787,
+    "sha256": "5fcd0e10af47e40082ca5de342c038519deb404e3b7251a46b848c013ba29bbd"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/dune_far_color_ramp_lut-wallpaper.exr",
+    "bytes": 2055,
+    "sha256": "1772a0cb7a57528d9709fd50c0cee362c68697f9b3a487f8c063aca1d373d16c"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_color_ramp_lut-wallpaper.exr",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/sky_color_ramp_lut-wallpaper.exr",
+    "bytes": 2739,
+    "sha256": "d0189e722c03e66ea87c03abac0b5dc2a2432ae3905ef3de4b1c124491be9a43"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-map.lsd",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/wallpaper-ui-plates-map.lsd",
+    "bytes": 66,
+    "sha256": "e0645f7a1708cb7f0d1472d06f594b39631aafd217c7765f777f969b97040fdb"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/PUoYxMsbUoAARyh.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/PUoYxMsbUoAARyh.avif",
+    "bytes": 31184,
+    "sha256": "f5e9005dcdc2f30f3ed47a4dff50b5d9f2688c8240f8dec9a2af364da23edb7f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/NwxOqEZUyhSjCYN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/NwxOqEZUyhSjCYN.avif",
+    "bytes": 4647,
+    "sha256": "fd7a0970ff5e3f25518dffc0ea254bad30ccc6ca7d8c2cd6b605227844fba98e"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/YLqXfTaDZGTSrZX.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/YLqXfTaDZGTSrZX.avif",
+    "bytes": 12705,
+    "sha256": "c2351d70ba314b61f85f7a71cb7c1117eeb9c29788a935564c7ca9c1857b07ba"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/NwxOqEZUyhSjCYN.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/NwxOqEZUyhSjCYN.avif",
+    "bytes": 11435,
+    "sha256": "e87f2699dd0babc330c3df0a4cf0eb1de4b1bf038b6964e4ef0cabf0f6b5669f"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/tJqCxWnWEQvHeHP/HIBNFTIRMmbKPzu.bin",
+    "bytes": 1680,
+    "sha256": "860f8b29ab9fba0587cf4f4f488e53efb194339ad61e19802da895cc1f3fa081"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_5k_cropped-wallpaper_png.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/CRqwzvoYesuhNwK/hills_5k_cropped-wallpaper_png.avif",
+    "bytes": 103178,
+    "sha256": "f3c255aad20c406b8a088c3ee04042c533a8a68aada1e6df431ffe5b74488cc3"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.bin",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/vroIlOhiWPzmavg.bin",
+    "bytes": 3890544,
+    "sha256": "b17c153ec94cae26159308d0908a3c91eb458782890283222aed7d5869981d7a"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/GMAazgLdkTZukxH.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/GMAazgLdkTZukxH.avif",
+    "bytes": 10405,
+    "sha256": "5a2722e101e3430f8892e9e633a63cf6b5d95bc2fb277f1a22d9b34914390b13"
+  },
+  {
+    "path": "/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/bZzieZxvteRsjTU.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/dIFKSKvliUSYOBw/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/megyEIopJyvbcOt/kifhkaVQkSALvmb/bZzieZxvteRsjTU.avif",
+    "bytes": 28455,
+    "sha256": "3bb5bed4e6330150ce58ba0bd818d5c8ea94000d4fed9c518367d82c147e7e9a"
+  },
+  {
+    "path": "/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vppMdQgnBOxPNJD.avif",
+    "source": "https://www.apple.com/v/iphone-duo/a/static/uploads/drBxhOeemEXBmTT/MszYeqEKDgnBqxc/gVFBvbhWgzeMQqC/CPsrYKEncFxmcrI/kifhkaVQkSALvmb/vppMdQgnBOxPNJD.avif",
+    "bytes": 240136,
+    "sha256": "778c76c217a7f14ca6666001f7a78196beb294a7b9cb331fcc249bee5dc6da6c"
+  }
+]

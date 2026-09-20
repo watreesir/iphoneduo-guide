@@ -1,5 +1,7 @@
+import { availableLanguages } from './availability';
 import type { Metadata } from 'next';
-export type Language = 'en' | 'zh';
+import { languageInfo, isLanguage } from './locales/config';
+export type { Language } from './locales/config';
 export const siteName = 'iPhone Duo Guide';
 const configuredUrl = process.env.NEXT_PUBLIC_BASE_URL;
 export const siteUrl = configuredUrl || 'https://iphoneduo.io';
@@ -10,7 +12,8 @@ export const canIndex = Boolean(
     !/localhost|127\.0\.0\.1|\.vercel\.app/.test(configuredUrl)
 );
 export function localPath(locale: string, path = '/') {
-  return `${locale === 'zh' ? '/zh' : ''}${path === '/' ? (locale === 'zh' ? '' : '/') : path}`;
+  const prefix = locale === 'en' ? '' : `/${locale}`;
+  return `${prefix}${path === '/' ? (prefix ? '' : '/') : path}`;
 }
 export function pageMetadata(
   locale: string,
@@ -25,8 +28,12 @@ export function pageMetadata(
     alternates: {
       canonical: localPath(locale, path),
       languages: {
-        en: localPath('en', path),
-        'zh-CN': localPath('zh', path),
+        ...Object.fromEntries(
+          availableLanguages(path).map((language) => [
+            languageInfo[language].tag,
+            localPath(language, path),
+          ])
+        ),
         'x-default': path,
       },
     },
@@ -37,7 +44,7 @@ export function pageMetadata(
       type: 'website',
       siteName,
       url: localPath(locale, path),
-      locale: locale === 'zh' ? 'zh_CN' : 'en_US',
+      locale: languageInfo[isLanguage(locale) ? locale : 'en'].og,
       images: ['/opengraph-image'],
     },
     twitter: {

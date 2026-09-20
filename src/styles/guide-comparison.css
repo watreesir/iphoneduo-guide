@@ -1,0 +1,81 @@
+.screen-comparison {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 1.8rem);
+  background: #f0f1eb;
+  border: 1px solid var(--line, #dedfd9);
+}
+.comparison-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.comparison-controls label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  flex: 1 1 180px;
+}
+.comparison-controls select {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid #a8b4aa;
+  background: #faf9f6;
+  color: #222a2a;
+  font: inherit;
+}
+.comparison-controls select:focus-visible {
+  outline: 2px solid #355d60;
+  outline-offset: 3px;
+}
+.screen-comparison .comparison-key {
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+.comparison-key span {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  background: #789d91;
+  margin-right: 0.2rem;
+}
+.comparison-key span:nth-of-type(2) {
+  background: #222a2a;
+  margin-left: 0.7rem;
+}
+.comparison-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+.screen-comparison figure {
+  margin: 0;
+  padding: 0.5rem;
+  border-bottom: 1px solid #cdd3c9;
+}
+.comparison-panels svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.comparison-panels figcaption {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.comparison-panels figcaption strong {
+  color: #222a2a;
+}
+.screen-comparison table {
+  font-size: 0.8rem;
+}
+.screen-comparison caption {
+  text-align: left;
+  padding: 1rem 0 0.5rem;
+}
+.screen-comparison .comparison-note {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}

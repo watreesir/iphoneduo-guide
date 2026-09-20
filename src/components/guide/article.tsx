@@ -1,6 +1,15 @@
+import { articleToolsCopy } from '@/lib/guide/article-tools-copy';
+import { AnimationExample } from './animation-example';
+import { SizeComparison } from './size-comparison';
+import { StoragePriceSteps } from './storage-price-steps';
+import { isPageAvailable } from '@/lib/guide/availability';
+import { localizeData } from '@/lib/guide/locales/text';
+
+import { getText } from '@/lib/guide/locales/server';
+import { languageInfo } from '@/lib/guide/locales/config';
 import Link from 'next/link';
 import { PriceTable, SpecsTable } from './product-tables';
-import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { guideSource, newsSource } from '@/lib/guide/source';
 import { copy } from '@/lib/guide/copy';
@@ -16,7 +25,8 @@ export function articleMetadata(locale: string, slug: string, isNews = false) {
     slug.split('/'),
     locale
   );
-  if (!page) notFound();
+  if (!page || !isPageAvailable(`${isNews ? '/news' : ''}/${slug}`, locale))
+    notFound();
   return pageMetadata(
     locale,
     `${isNews ? '/news' : ''}/${slug}`,
@@ -33,12 +43,15 @@ export function Article({
   slug: string;
   isNews?: boolean;
 }) {
+  const t = getText(locale);
+
   const page = (isNews ? newsSource : guideSource).getPage(
     slug.split('/'),
     locale
   );
-  if (!page) notFound();
-  const c = copy[locale];
+  if (!page || !isPageAvailable(`${isNews ? '/news' : ''}/${slug}`, locale))
+    notFound();
+  const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   const Body = page.data.body;
   const path = `${isNews ? '/news' : ''}/${slug}`;
   const related = ['price', 'release-date', 'specs', 'buying-guide']
@@ -53,7 +66,7 @@ export function Article({
     description: page.data.summary,
     datePublished: `${page.data.date}T00:00:00+08:00`,
     dateModified: page.data.reviewedAt || page.data.date,
-    inLanguage: locale === 'zh' ? 'zh-CN' : 'en',
+    inLanguage: languageInfo[locale].tag,
     author: { '@type': 'Organization', name: 'iPhone Duo Guide' },
     mainEntityOfPage: new URL(localPath(locale, path), siteUrl).href,
   };
@@ -79,11 +92,29 @@ export function Article({
         <p className="eyebrow">{page.data.section}</p>
         <h1>{page.data.title}</h1>
         <p className="article-deck">{page.data.summary}</p>
+        {slug === 'price' && (
+          <nav
+            className="price-region-links"
+            aria-label={
+              locale === 'zh' ? '选择价格地区' : t('Choose a price region')
+            }
+          >
+            <a href="#hong-kong">
+              {locale === 'zh' ? '香港价格' : t('Hong Kong prices')}
+            </a>
+            <a href="#china">
+              {locale === 'zh' ? '国行价格' : t('China prices')}
+            </a>
+            <a href="#compare">
+              {locale === 'zh' ? '各地对比' : t('Compare regions')}
+            </a>
+          </nav>
+        )}
         <div className="article-byline">
           <span>iPhone Duo Guide</span>
           <time dateTime={page.data.reviewedAt || page.data.date}>
-            {locale === 'zh' ? '更新于 ' : 'Updated '}
-            {new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', {
+            {locale === 'zh' ? '更新于 ' : t('Updated ')}
+            {new Intl.DateTimeFormat(languageInfo[locale].format, {
               year: 'numeric',
               month: 'long',
               day: 'numeric',
@@ -116,11 +147,44 @@ export function Article({
         <article className="prose">
           <Body
             components={{
+              SizeComparison: () => (
+                <SizeComparison
+                  copy={articleToolsCopy[locale]}
+                  numberLocale={languageInfo[locale].format}
+                />
+              ),
+              AnimationExample: () => (
+                <AnimationExample
+                  copy={articleToolsCopy[locale]}
+                  locale={locale}
+                />
+              ),
+              StoragePriceSteps: () => (
+                <StoragePriceSteps
+                  copy={articleToolsCopy[locale]}
+                  numberLocale={languageInfo[locale].format}
+                />
+              ),
               PriceTable: () => <PriceTable locale={locale} />,
+              HongKongPrices: () => <PriceTable locale={locale} region="hkd" />,
+              ChinaPrices: () => <PriceTable locale={locale} region="cny" />,
               SpecsTable: () => <SpecsTable locale={locale} />,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
-                  <Link href={href} {...props}>
+                  <Link
+                    href={
+                      locale !== 'en' && locale !== 'zh'
+                        ? localPath(
+                            locale,
+                            href.replace(
+                              /^\/(en|zh|es|ru|ko|ja)(?=\/|$)/,
+                              ''
+                            ) || '/'
+                          )
+                        : href
+                    }
+                    {...props}
+                  >
                     {children}
                   </Link>
                 ) : (
@@ -133,7 +197,7 @@ export function Article({
                   className="table-scroll"
                   // biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to scroll wide tables.
                   tabIndex={0}
-                  aria-label={locale === 'zh' ? '数据表格' : 'Data table'}
+                  aria-label={locale === 'zh' ? '数据表格' : t('Data table')}
                 >
                   <table {...props}>{children}</table>
                 </section>
@@ -153,7 +217,6 @@ export function Article({
               >
                 <span className="eyebrow">{p.data.section}</span>
                 <h3>{p.data.title}</h3>
-                <ArrowUpRight size={22} />
               </Link>
             ))}
           </div>

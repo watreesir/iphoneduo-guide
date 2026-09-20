@@ -1,21 +1,24 @@
+import { getText } from '@/lib/guide/locales/server';
+import { localizeData } from '@/lib/guide/locales/text';
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
 import { newsSource } from '@/lib/guide/source';
 import { copy } from '@/lib/guide/copy';
 import { localPath, pageMetadata, type Language } from '@/lib/guide/site';
 type Props = { params: Promise<{ locale: Language }> };
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
+  const t = getText(locale);
   return pageMetadata(
     locale,
     '/news',
-    copy[locale].news,
-    copy[locale].newsIntro
+    localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']).news,
+    localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']).newsIntro
   );
 }
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-  const c = copy[locale];
+  const t = getText(locale);
+  const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   return (
     <main id="main" className="news-main">
       <header className="news-header">
@@ -38,7 +41,6 @@ export default async function Page({ params }: Props) {
               </p>
               <h2>{p.data.title}</h2>
               <p>{p.data.summary}</p>
-              <ArrowUpRight size={24} />
             </div>
           </Link>
         ))}

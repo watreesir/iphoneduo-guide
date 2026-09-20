@@ -1,7 +1,9 @@
 # iPhone Duo public-site acceptance (2026-09-10)
 
-The default Playwright suite now runs `guide.spec.ts`. The previous SaaS tests
-remain as starter references and are not applicable to the public content site.
+The default Playwright suite runs `guide.spec.ts`, `experience.spec.ts`,
+`creator.spec.ts` and `reference.spec.ts`.
+The previous SaaS tests remain as starter references and are not applicable to
+the public content site.
 
 - Bilingual public routes serve HTML, canonical URLs and language alternates.
 - Removed SaaS pages and API endpoints return 404.
@@ -12,7 +14,85 @@ remain as starter references and are not applicable to the public content site.
 - Table-of-contents links reach headings; FAQ disclosure works.
 - Preview robots prohibits indexing and the social image responds successfully.
 
+## Duo Studio interactive experience
+
+**File:** `specs/experience.spec.ts` | **Priority:** P1
+
+The nine journeys cover:
+
+1. The homepage Hero gateway is visible above the fold. It, the language
+   switch and localized site search reach both reference-tour routes and
+   preserve working guide navigation. Phone-specific journeys then use
+   “Try the phone” or `?mode=phone`.
+2. Keyboard angle controls and folding switch the live inner and outer display.
+   Finish and lighting update the physical device. Reset restores 180°, white,
+   the studio scene and the lock screen.
+3. The embedded OS sleeps, wakes, unlocks, launches its calculator, computes
+   25 × 4 = 100, locks and resumes its previous app.
+4. Notes autosave text and line breaks across both physical displays and browser
+   reloads. Clearing a note remains empty after a subsequent reload.
+5. A real local image enters the photo library, renders, can be favorited and
+   becomes the wallpaper. Images, favorites and wallpaper survive reload through
+   local storage. Deletion clears the photo and wallpaper persistently. The
+   entire flow makes no POST upload request.
+6. At 390 × 844, mobile navigation opens the readable outer display by default.
+   A note remains editable across folding, without horizontal overflow. This
+   journey retains normal animation for visual review.
+7. A shared URL restores its scene. Capture downloads a nonempty PNG with the
+   correct signature. Clipboard sharing includes only angle, color, scene and
+   app, excluding locally stored personal notes.
+8. Without WebGL, the fallback retains usable OS apps, arithmetic, simulated
+   browser navigation and a working localized specifications link.
+9. Opening Camera does not request access. Explicitly starting it makes one
+   request; leaving the app, sleeping or folding stops the stream. A delayed
+   permission result also stops if its screen was hidden in the meantime.
+   This test supplies canvas-generated media and never accesses a real camera.
+
+WebGL-heavy journeys allow 120 seconds on software-rendered test hosts. Most
+checks use reduced motion. Live-screen selectors exclude hidden folded displays
+and snapshot clones. The suite saves open and closed desktop, note, photo,
+wallpaper, mobile and exported PNG captures for visual review. Run the focused
+suite with
+`pnpm exec playwright test tests/e2e/specs/experience.spec.ts`.
+For a completed `.next-production-e2e` build, prepend `E2E_USE_BUILD=true`;
+the same journeys then run against `next start` on the isolated port 3100.
+
+These tests cover the independent reconstruction's interaction contract. They
+do not establish real-device fidelity or real iOS app compatibility.
+
 ---
+
+## Duo Studio creative workbench
+
+**File:** `specs/creator.spec.ts` | **Priority:** P1
+
+Four journeys cover local media assignment and return to the usable phone,
+actual 1080p film download/decode/reimport, website validation and editable
+generated cards, and a 390-pixel mobile layout. The export test checks duration,
+decoded dimensions and nonblank pixels, then imports the resulting video.
+The website test makes real invalid-address requests and uses a controlled
+response for the successful card editor flow; it does not verify live remote
+HTML retrieval. See `docs/DUO-STUDIO-CREATIVE.md` for current scope and limits.
+
+## Reference 3D tour
+
+**File:** `specs/reference.spec.ts` | **Priority:** P1
+
+Six journeys check the actual renderer: slider Home/End and intermediate
+values reach the hinge position; all seven views render different images;
+free pointer rotation changes the canvas and Escape returns to the tour;
+the small scene supports mobile navigation into the usable phone; WebGL
+failure offers a functional fallback. The baseline asserts that no Apple or
+YouWare requests occur at runtime. Screenshots retain closed/open/intermediate
+folds, six named poses and the mobile layout for review. Creation and actual
+film export are tested using the same renderer in `creator.spec.ts`.
+
+The main tour also verifies inline creation: its upload button opens the file
+picker without a route change or iframe replacement; folding state survives
+import, editing and panel dismissal; all seven views have media assignments;
+clearing restores the original screens. The mobile website dialog restores
+focus after Escape, applies generated cards to the current canvas, keeps the
+page within its viewport and exports a video from that same scene.
 
 # E2E Test Catalog
 
@@ -239,3 +319,20 @@ These flows should be added after their dependencies are made deterministic:
 | Storage uploads | Requires deterministic local storage assertions and small fixture files. |
 | Transactional email | Requires a fake mail provider or captured verification links. |
 | AI tools | Requires provider mocks or stable fake responses to avoid cost and flake. |
+
+## Multilingual guide rollout (2026-09-13)
+
+`guide.spec.ts`: language menu preserves the article for es/ru/ko/ja and existing en/zh; localized search result navigation and article links remain in the selected language; mobile homepage, prices, specifications and privacy remain within the viewport. `scripts/verify-multilingual-build.py` verifies 78 generated pages, self-canonical, reciprocal alternate links, sitemap coverage and the recorded English metadata/source baseline.
+
+## 2026-09-16：英文内容扩展
+
+- `guide.spec.ts`：四篇新英文页面的 canonical 与真实语言 alternates；20 个未翻译地址返回 404/noindex；现有 78 个公开页面维持原语言契约。
+- `guide.spec.ts`：站内搜索和语言菜单只提供已发布版本；尺寸工具切换比例/方向改变结果；四篇新页面的移动端溢出检查。
+- `tests/unit/guide/screen-size.test.ts`：已知 3-4-5 矩形、留黑、旋转、所有比较机型的边界与比例约束。
+- 原有创作工具/手机模拟器流程继续使用既有 E2E，未为文章措辞增加文案断言。
+
+## 2026-09-16：内容扩展补齐五种语言
+
+- 上述英文先行阶段的 20 个 404 预期已由真实译文的 200、自 canonical、六语互链与 x-default 检查替代；未知页面仍保留原有 404 测试。
+- 站内搜索能进入各语言容量页；语言菜单保留当前文章；六语尺寸工具的比例、方向切换均改变结果；24 个新文章语言版本均检查移动端溢出。
+- `scripts/verify-content-expansion-build.py` 更新为 102 个真实公开 URL，检查 20 个译文源文件、章节与组件完整性，保留原有英文元数据和内部链接检查。

@@ -5,6 +5,7 @@ import { motion, isMotionComponent, type HTMLMotionProps } from 'motion/react';
 import { cn } from '@/lib/utils';
 
 type AnyProps = Record<string, unknown>;
+type DOMElementType = React.ElementType<any, keyof HTMLElementTagNameMap>;
 
 type DOMMotionProps<T extends HTMLElement = HTMLElement> = Omit<
   HTMLMotionProps<keyof HTMLElementTagNameMap>,
@@ -71,8 +72,8 @@ function Slot<T extends HTMLElement = HTMLElement>({
   const Base = React.useMemo(
     () =>
       isAlreadyMotion
-        ? (children.type as React.ElementType)
-        : motion.create(children.type as React.ElementType),
+        ? (children.type as DOMElementType)
+        : motion.create(children.type as DOMElementType),
     [isAlreadyMotion, children.type],
   );
 

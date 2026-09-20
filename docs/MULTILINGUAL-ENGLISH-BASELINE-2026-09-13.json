@@ -1,0 +1,104 @@
+{
+  "capturedOn": "2026-09-13",
+  "site": "https://iphoneduo.io",
+  "source": "Local validated production build .next-production-e2e; deployed September 13. Not a fresh live crawl.",
+  "englishPageCount": 13,
+  "englishPages": [
+    {
+      "canonical": "https://iphoneduo.io/about",
+      "title": "About iPhone Duo Guide",
+      "description": "An independent reference for Apple’s first foldable iPhone.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/buying-guide",
+      "title": "Should you buy iPhone Duo? What to check before October",
+      "description": "A buying checklist grounded in the announced hardware: eSIM support, screen size, storage, Pencil timing and ownership costs.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/editorial-policy",
+      "title": "Editorial policy",
+      "description": "How we handle sources, uncertainty, updates and commercial relationships.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/events/2026-launch",
+      "title": "Apple September 2026 event: replay & iPhone Duo highlights",
+      "description": "Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/experience",
+      "title": "iPhone Duo 3D Simulator & Interactive Demo | Duo Studio",
+      "description": "Explore seven iPhone Duo 3D views, drag to fold and rotate, and turn your photos or videos into a film. Try the interactive phone simulator too.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/name",
+      "title": "What is iPhone Duo? Apple’s foldable iPhone, explained",
+      "description": "iPhone Duo is the name Apple announced for its first foldable iPhone. Understand the product and the older Fold and Ultra names.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/news/iphone-duo-announced",
+      "title": "Apple announces iPhone Duo, starting at $1,999 and arriving October 23",
+      "description": "Apple’s first foldable has two displays, Touch ID and October preorders. Pencil support will follow later this year.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/news",
+      "title": "News & analysis",
+      "description": "The announcement, explained — with sources and context.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/price",
+      "title": "iPhone Duo Prices: Hong Kong, China, US & UK",
+      "description": "iPhone Duo starts at HK$17,499 in Hong Kong and RMB 15,999 in China. Compare storage prices, local preorder dates and official buying links.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/privacy",
+      "title": "Privacy",
+      "description": "Privacy information for this version of iPhone Duo Guide.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/release-date",
+      "title": "iPhone Duo release date: October 23; preorders October 16",
+      "description": "Apple confirms October 16 preorders and October 23 availability for the first iPhone Duo launch markets.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io/specs",
+      "title": "iPhone Duo specs: displays, cameras, battery & dimensions",
+      "description": "Apple’s published iPhone Duo specifications, including the 7.6-inch inner display, A20 Pro, Touch ID and charging requirements.",
+      "robots": "index, follow"
+    },
+    {
+      "canonical": "https://iphoneduo.io",
+      "title": "iPhone Duo: Prices, Release Date & Interactive 3D Demo",
+      "description": "Compare iPhone Duo prices in Hong Kong, China, the US and UK. Check preorder dates, explore specs and try our independent interactive 3D demo.",
+      "robots": "index, follow"
+    }
+  ],
+  "englishSourceSha256": {
+    "content/guide/about.mdx": "2cdadcdffe3e7d97d9d1ca9b37438d7fdba85dec1e43dfaf2b0d9d0f1f30edd0",
+    "content/guide/buying-guide.mdx": "cb443a72bdd0d3237539647c1af647f2ccbb60769d4926d6941953c5b3dd2eb5",
+    "content/guide/editorial-policy.mdx": "8177136bddea6033e5afeec0e28c7d66f39304ef6ac9cb4979492758d3cb76a3",
+    "content/guide/events/2026-launch.mdx": "068b2c0455c5004de53ed44c9d98c4564f68c9777b4f8b29595bf4493ce5b6ce",
+    "content/guide/name.mdx": "41372f22f3985c89073ae54666b1e89f4608c4cd6c55cc6cf098767fab0f94a5",
+    "content/guide/price.mdx": "7e70c10a5034b302e0e21a0a61d36a40a62961409d6cfa4d95f37beb56f15416",
+    "content/guide/privacy.mdx": "d10dbbd23f8d2b275a4bc8bdd18de18e7da08ea075f4eeb95061e67ee8e6f9e2",
+    "content/guide/release-date.mdx": "23d74396067113830f431ad084d1d1bc52d0f304b2e0a50c3dfe75faaee37268",
+    "content/guide/specs.mdx": "b1fabcd19f2756007dc72cd400d081e7c215031ab18a13d2f88e9a824cda3238",
+    "content/news/iphone-duo-announced.mdx": "7470ddd1f2dd1e806a78de73b0b7ddc35de8cce8dace18c322e5c5ef5d0b63b7"
+  },
+  "protectionRules": [
+    "Keep English URLs, titles, descriptions and content unless explicitly required.",
+    "Keep default English without locale redirects.",
+    "Preserve /zh URLs.",
+    "Only add hreflang for completed, published translations."
+  ]
+}

@@ -6,6 +6,7 @@ import { AnimatePresence, motion, type Transition } from 'motion/react';
 import { cn } from '@/lib/utils';
 
 type HighlightMode = 'children' | 'parent';
+type DOMElementType = React.ElementType<any, keyof HTMLElementTagNameMap>;
 
 type Bounds = {
   top: number;
@@ -55,7 +56,7 @@ function useHighlight<T extends string>(): HighlightContextType<T> {
   return context as unknown as HighlightContextType<T>;
 }
 
-type BaseHighlightProps<T extends React.ElementType = 'div'> = {
+type BaseHighlightProps<T extends DOMElementType = 'div'> = {
   as?: T;
   ref?: React.Ref<HTMLDivElement>;
   mode?: HighlightMode;
@@ -78,7 +79,7 @@ type ParentModeHighlightProps = {
   forceUpdateBounds?: boolean;
 };
 
-type ControlledParentModeHighlightProps<T extends React.ElementType = 'div'> =
+type ControlledParentModeHighlightProps<T extends DOMElementType = 'div'> =
   BaseHighlightProps<T> &
     ParentModeHighlightProps & {
       mode: 'parent';
@@ -86,14 +87,14 @@ type ControlledParentModeHighlightProps<T extends React.ElementType = 'div'> =
       children: React.ReactNode;
     };
 
-type ControlledChildrenModeHighlightProps<T extends React.ElementType = 'div'> =
+type ControlledChildrenModeHighlightProps<T extends DOMElementType = 'div'> =
   BaseHighlightProps<T> & {
     mode?: 'children' | undefined;
     controlledItems: true;
     children: React.ReactNode;
   };
 
-type UncontrolledParentModeHighlightProps<T extends React.ElementType = 'div'> =
+type UncontrolledParentModeHighlightProps<T extends DOMElementType = 'div'> =
   BaseHighlightProps<T> &
     ParentModeHighlightProps & {
       mode: 'parent';
@@ -103,7 +104,7 @@ type UncontrolledParentModeHighlightProps<T extends React.ElementType = 'div'> =
     };
 
 type UncontrolledChildrenModeHighlightProps<
-  T extends React.ElementType = 'div',
+  T extends DOMElementType = 'div',
 > = BaseHighlightProps<T> & {
   mode?: 'children';
   controlledItems?: false;
@@ -111,13 +112,13 @@ type UncontrolledChildrenModeHighlightProps<
   children: React.ReactElement | React.ReactElement[];
 };
 
-type HighlightProps<T extends React.ElementType = 'div'> =
+type HighlightProps<T extends DOMElementType = 'div'> =
   | ControlledParentModeHighlightProps<T>
   | ControlledChildrenModeHighlightProps<T>
   | UncontrolledParentModeHighlightProps<T>
   | UncontrolledChildrenModeHighlightProps<T>;
 
-function Highlight<T extends React.ElementType = 'div'>({
+function Highlight<T extends DOMElementType = 'div'>({
   ref,
   ...props
 }: HighlightProps<T>) {
@@ -363,7 +364,7 @@ type ExtendedChildProps = React.ComponentProps<'div'> & {
   'data-slot'?: string;
 };
 
-type HighlightItemProps<T extends React.ElementType = 'div'> =
+type HighlightItemProps<T extends DOMElementType = 'div'> =
   React.ComponentProps<T> & {
     as?: T;
     children: React.ReactElement;
@@ -379,7 +380,7 @@ type HighlightItemProps<T extends React.ElementType = 'div'> =
     forceUpdateBounds?: boolean;
   };
 
-function HighlightItem<T extends React.ElementType>({
+function HighlightItem<T extends DOMElementType>({
   ref,
   as,
   children,

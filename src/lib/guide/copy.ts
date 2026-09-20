@@ -1,6 +1,14 @@
 export const copy = {
   en: {
-    nav: ['Overview', 'Price', 'Release date', 'Specs', 'Buying guide', 'News'],
+    nav: [
+      'Overview',
+      'Price',
+      'Release date',
+      'Specs',
+      'Buying guide',
+      'News',
+      'Experience',
+    ],
     eyebrow: 'APPLE’S FIRST FOLDABLE IPHONE',
     title: 'iPhone Duo.',
     subtitle: 'Everything you\nwant to know.',
@@ -44,7 +52,15 @@ export const copy = {
     reading: 'Independent reporting & guides',
   },
   zh: {
-    nav: ['概览', '价格', '上市时间', '规格参数', '购买指南', '新闻'],
+    nav: [
+      '概览',
+      '价格',
+      '上市时间',
+      '规格参数',
+      '购买指南',
+      '新闻',
+      '在线体验',
+    ],
     eyebrow: '苹果首款折叠屏 IPHONE',
     title: 'iPhone Duo.',
     subtitle: '你想知道的，\n都在这里。',
@@ -90,4 +106,5 @@ export const navPaths = [
   '/specs',
   '/buying-guide',
   '/news',
+  '/experience',
 ];

@@ -27,6 +27,24 @@
 
 ## 视频与图片
 
+### 首页内容卡片补图（2026-09-12）
+
+以下素材取自 Apple 公开产品页及发布新闻稿，作为对应报道和指南的配图；
+页面标注图片来源，原始素材权利归 Apple。根据用户要求，只做主体裁切和
+WebP 压缩，没有生成或重绘产品细节。五张上线文件合计 205,524 字节。
+
+| 位置 / 本地文件 | 原始图片 | 处理 |
+|---|---|---|
+| 价格 `public/guide/iphone-duo-colors.webp` | [两种配色](https://www.apple.com/newsroom/images/2026/09/apple-unveils-iphone-duo/article/Apple-iPhone-Duo-colors-260909_big.jpg.large_2x.jpg) | 900×506；桌面展示两种配色，手机端聚焦左侧星白色机身 |
+| 上市时间 `public/guide/apple-delivery.webp` | [Apple 购物袋](https://www.apple.com/v/iphone-duo/a/images/overview/incentive/deliver__cjdtvz5o30mu_large_2x.jpg) | 原图截取 x=110、y=30、520×538 区域，再输出 520×580；突出袋身、标志和提手 |
+| 规格 `public/guide/iphone-duo-hinge.webp` | [折叠结构](https://www.apple.com/v/iphone-duo/a/images/overview/product-viewer/durability__d8uh14wcv2oi_large_2x.jpg) | 原图截取 x=1080、y=80、1600×1240 区域，再输出 900×610；聚焦铰链、边框与相机 |
+| 购买指南 `public/guide/iphone-duo-in-hand.webp` | [手持展开操作](https://www.apple.com/v/iphone-duo/a/images/overview/media-hero/hero__dbnzxlb3ia2q_large_2x.jpg) | 900×596；按卡片比例裁切，保留展开屏幕主体 |
+| 发布报道 `public/guide/iphone-duo-launch.webp` | [多形态产品展示](https://www.apple.com/v/iphone-duo/a/images/overview/design/design_hero__gczn1e74mwa6_large_2x.jpg) | 1200×654；完整保留三组产品构图，替换原文字占位插画 |
+
+图片从本站静态目录加载，使用懒加载、明确宽高与中英文替代文字。
+价格与规格卡片保留原有底色，图片和正文分区；平板使用两列，手机使用横向
+图文卡片。原首页主视觉、发布会视频缩略图和 3D 体验素材不受本轮影响。
+
 | 素材 | 来源与处理 |
 |---|---|
 | 官方发布会回放 | [Apple Event September 9 2026: Introducing iPhone Duo and more](https://www.youtube.com/watch?v=39BalPDuTo0)。在浏览器核实认证 Apple 频道、标题和实际播放器；时长约 1 小时 21 分钟。首页使用 16:9 隐私增强播放器，点击后才连接 YouTube。 |
@@ -58,3 +76,53 @@
 导航栏、页脚、分享卡片统一使用 iPhone Duo Guide。中英文 slogan 分别为“你想知道的，都在这里。”与“Everything you want to know.”，与产品标题连读。
 
 `public/guide/brand-mark.svg` 是本站原创矢量标记，参考上文 Apple 官方产品图片中的暖色调与双屏形态；不是 Apple 商标，也不是从产品照片裁出的官方图标。使用 `node scripts/generate-brand-icons.cjs` 从同一份 SVG 生成 `src/app/icon.svg`、包含 16/32/48px 的 `favicon.ico` 和 180px 的 `apple-icon.png`。
+
+## 后续内容调研与 3D 体验资料（2026-09-10）
+
+新增来源、社区需求与读取限制见[内容增长记录](./SEO-CONTENT-EXPANSION.md)。
+本轮发现国行价格报道线索，但大陆商店直接读取未成功，未自动变更共享价格。
+社区评论只作为选题依据，不验证参数、兼容、故障或购买条件。
+
+[3D 体验规格](./IPHONE-DUO-SIMULATOR.md)要求进一步登记模型和纹理的使用依据，
+以及官方视频中每条屏幕转换的时间点和前置条件。现有来源登记并不表示已经
+取得可重用的 3D 模型或完成行为核验。本次不刷新公开文章的 reviewedAt。
+
+
+## Duo Studio 第二版资源与参考（2026-09-10）
+
+- 外形比例、两种配色、摄像头布局参考 [Apple 产品页](https://www.apple.com/iphone-duo/)
+  与 [技术规格](https://www.apple.com/iphone-duo/specs/)。后盖照片核对为横向双摄。
+- 机身、镜头、柔性屏、杯子、笔记本、空间布景均由本站程序化建模生成；
+  没有下载或托管 Apple GLB、USDZ 或 CAD，也没有声称取得官方模型授权。
+- 默认沙丘壁纸使用 Apple 官网展示实际加载的天空、群山、远沙丘、近沙丘
+  图层，原始 AVIF 位于 `public/experience/wallpaper/`；内外屏锁屏 UI 图层
+  也保留作为参考。完整源地址、发现链路、尺寸和解码注意事项登记在
+  [官方展示参考](./OFFICIAL-EXPERIENCE-REFERENCE.md)。这些图像属于 Apple，
+  不再把默认壁纸统称为本站原创；公开访问与署名不表示取得再分发许可。
+- 四张壁纸图层另存同名 PNG，用正确的 GBR 通道顺序与辅助 alpha 解码，
+  保留原像素尺寸和 ICC 配置，未修改原始 AVIF，也未重绘素材。图像本身
+  接近全不透明，若采用 CSS 遮罩获得轮廓，该遮罩属于本站近似合成。
+- 图层来自同一套官方素材，不等于本站合成的裁切、颜色、视差和开合动画
+  与官网逐像素一致。本轮官方界面研究读取了图片和公开页面资源，没有
+  成功启动浏览器拖动官网控件，不以静态素材代替动画或真机行为验证。
+- 锁屏、主屏、照片、备忘录、计算器、时钟、设置、本地指南和相机的可操作
+  界面由本站重建。日期时间采用浏览器时钟，应用状态与布局是独立演示，
+  不运行真实 iOS，不代表 Apple App 的完整功能或适配结果。反射光场和
+  道具材质由本站程序生成。
+- 用户导入或主动拍摄的照片属于用户提供的内容，在其浏览器内缩放并存入
+  本地图库，不纳入本站公开素材库，不上传服务器或统计服务。笔记和偏好
+  也保存在本机；具体行为见[体验规格](./IPHONE-DUO-SIMULATOR.md)与双语隐私页。
+- WebGL 不可用时复用已登记的 Apple 官方产品照片，沿用原图来源记录。
+- 音效是用户操作后在浏览器合成的提示，可静音，非真机录音。分享链接只
+  保存角度、配色、场景和应用四项参数；本地 PNG 导出会包含屏幕可见的
+  用户照片或文字，不能把分享链接的数据边界套用于导出图片。
+- 本次新增体验不修改新闻与参数文章的 reviewedAt。模型细节待真机校准。
+# 2026-09-13：地区价格与购买条件复核
+
+本节为新增复核记录，覆盖历史记录中“大陆价格尚未读取”的状态。
+
+- 直接读取 Apple 中国大陆、香港、美国、英国商店，四地价格与当地预购时间均取得页面依据。
+- 国行四档人民币价格已写入共享数据：15,999 / 17,999 / 21,499 / 26,499；香港四档港币价仍为 17,499 / 19,299 / 22,799 / 27,999。
+- 中国大陆商店保留“机型将在获得批准后发售”条件；当地 eSIM 激活指引指定 A3721。购买指南区分本地号码激活与境外号码漫游。
+- 本次更新的价格复核时间独立记录为 `pricesReviewedAt`，不把所有旧规格宣称为本轮重新核实。
+- 来源：<https://www.apple.com.cn/shop/buy-iphone/iphone-duo>、<https://www.apple.com/hk/shop/buy-iphone/iphone-duo>、<https://www.apple.com/shop/buy-iphone/iphone-duo>、<https://www.apple.com/uk/shop/buy-iphone/iphone-duo>。

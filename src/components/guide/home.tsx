@@ -1,7 +1,11 @@
+import { languageInfo } from '@/lib/guide/locales/config';
+import { localizeData } from '@/lib/guide/locales/text';
+
+import { getText } from '@/lib/guide/locales/server';
 import Link from 'next/link';
 import { EventVideo } from './event-video';
-import { sources } from '@/lib/guide/product';
-import { ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
+import { product, sources } from '@/lib/guide/product';
+import { Plus } from 'lucide-react';
 import { copy } from '@/lib/guide/copy';
 import { localPath, type Language } from '@/lib/guide/site';
 const topics = {
@@ -9,7 +13,7 @@ const topics = {
     [
       'price',
       'The price question.',
-      'Official US, UK and Hong Kong prices, by storage capacity.',
+      'Hong Kong, China, US and UK prices, by storage capacity.',
     ],
     [
       'release-date',
@@ -28,7 +32,11 @@ const topics = {
     ],
   ],
   zh: [
-    ['price', '价格，先说清楚。', '按容量查看美国、英国和香港的官方售价。'],
+    [
+      'price',
+      '价格，先说清楚。',
+      '按容量查看国行、香港、美国与英国的官方售价。',
+    ],
     [
       'release-date',
       '什么时候能买到？',
@@ -46,9 +54,44 @@ const topics = {
     ],
   ],
 };
+
+const topicImages = [
+  {
+    src: '/guide/iphone-duo-colors.webp',
+    width: 900,
+    height: 506,
+    en: 'iPhone Duo in star white and night sky, shown from front and back',
+    zh: '星白色与夜空色 iPhone Duo 的正面和背面',
+  },
+  {
+    src: '/guide/apple-delivery.webp',
+    width: 520,
+    height: 580,
+    en: 'Apple shopping bag with its woven handles',
+    zh: '带有编织提手的 Apple 购物袋',
+  },
+  {
+    src: '/guide/iphone-duo-hinge.webp',
+    width: 900,
+    height: 610,
+    en: 'Close-up of the iPhone Duo hinge, titanium frame and cameras',
+    zh: 'iPhone Duo 铰链、钛金属边框与相机细节',
+  },
+  {
+    src: '/guide/iphone-duo-in-hand.webp',
+    width: 900,
+    height: 596,
+    en: 'Hands holding an unfolded iPhone Duo with apps and widgets on screen',
+    zh: '双手握持展开的 iPhone Duo，屏幕显示应用和小组件',
+  },
+];
+
 export function Home({ locale }: { locale: Language }) {
-  const c = copy[locale];
+  const t = getText(locale);
+
+  const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   const zh = locale === 'zh';
+  const startingPrice = product.prices[0];
   const href = (p: string) => localPath(locale, p);
   const faqs = zh
     ? [
@@ -59,12 +102,12 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           'iPhone Duo 的售价确定了吗？',
-          '已经公布。美国 256GB 起售价为 1,999 美元；英国为 1,999 英镑，香港为 17,499 港元。国行价格仍待单独核实。',
+          `已经公布。256GB 国行起售价为 ${startingPrice.cny.toLocaleString('zh-CN')} 元人民币，香港为 ${startingPrice.hkd.toLocaleString('zh-CN')} 港元。价格页列出四个地区的各容量标价与官方入口。`,
           '/price',
         ],
         [
           '发布了就能立刻购买吗？',
-          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售。苹果新闻稿把中国列入首批市场；其他 28 个市场在 10 月 30 日开售。',
+          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售。中国大陆商店同时注明机型须获得批准后发售；其他 28 个市场在 10 月 30 日开售。',
           '/release-date',
         ],
         [
@@ -75,23 +118,40 @@ export function Home({ locale }: { locale: Language }) {
       ]
     : [
         [
-          'What is Apple’s first foldable iPhone called?',
-          'Apple’s September 9 press release confirms the name iPhone Duo for its first foldable iPhone.',
+          t('What is Apple’s first foldable iPhone called?'),
+          t(
+            'Apple’s September 9 press release confirms the name iPhone Duo for its first foldable iPhone.'
+          ),
           '/name',
         ],
         [
-          'Is the iPhone Duo price confirmed?',
-          'Yes. The 256GB model starts at US$1,999, £1,999 in the UK and HK$17,499 in Hong Kong. Mainland China pricing still needs a separate local check.',
+          t('Is the iPhone Duo price confirmed?'),
+          t(
+            // biome-ignore lint/suspicious/noTemplateCurlyInString: Dollar currency symbol followed by our numbered translation placeholder.
+            'Yes. The 256GB model starts at HK${0} in Hong Kong and RMB {1} in mainland China. Compare all storage tiers across four regions on our price page.',
+            [
+              startingPrice.hkd.toLocaleString(
+                locale === 'en' ? 'en-US' : languageInfo[locale].format
+              ),
+              startingPrice.cny.toLocaleString(
+                locale === 'en' ? 'en-US' : languageInfo[locale].format
+              ),
+            ]
+          ),
           '/price',
         ],
         [
-          'Does announced mean available to buy?',
-          'Preorders open October 16, with availability from October 23 in the first launch markets. Another 28 markets follow on October 30.',
+          t('Does announced mean available to buy?'),
+          t(
+            'Preorders open October 16, with availability from October 23 in the first launch markets. Mainland China availability is subject to approval; another 28 markets follow on October 30.'
+          ),
           '/release-date',
         ],
         [
-          'Can it replace a phone and a tablet?',
-          'Split View is supported, but this is still iOS. Apple Pencil (USB-C) support arrives later this year, so do not assume your iPad workflow is available at launch.',
+          t('Can it replace a phone and a tablet?'),
+          t(
+            'Split View is supported, but this is still iOS. Apple Pencil (USB-C) support arrives later this year, so do not assume your iPad workflow is available at launch.'
+          ),
           '/buying-guide',
         ],
       ];
@@ -103,10 +163,22 @@ export function Home({ locale }: { locale: Language }) {
           <h1>{c.title}</h1>
           <p className="hero-subtitle">{c.subtitle}</p>
           <p className="hero-intro">{c.intro}</p>
-          <Link className="text-link hero-link" href={href('/name')}>
-            {c.explore}
-            <ArrowRight size={19} />
-          </Link>
+          <div className="hero-actions">
+            <Link
+              className="hero-experience-link"
+              href={href('/experience')}
+              prefetch={false}
+              data-testid="experience-enter"
+            >
+              {zh ? '亲手体验 iPhone Duo' : t('Try iPhone Duo')}
+            </Link>
+            <Link className="text-link hero-link" href={href('/name')}>
+              {c.explore}
+            </Link>
+          </div>
+          <p className="hero-experience-note">
+            {zh ? '展开，换上你的照片。' : t('Open it. Make it yours.')}
+          </p>
         </div>
         <figure className="hero-figure">
           <img
@@ -114,7 +186,7 @@ export function Home({ locale }: { locale: Language }) {
             alt={
               zh
                 ? '苹果官方图片：手持展开与折叠后的 iPhone Duo'
-                : 'Apple press photo of iPhone Duo held open and closed'
+                : t('Apple press photo of iPhone Duo held open and closed')
             }
             width="980"
             height="551"
@@ -135,78 +207,120 @@ export function Home({ locale }: { locale: Language }) {
           >
             <span>{label}</span>
             <strong>{c.factValues[i]}</strong>
-            <ArrowUpRight size={16} />
           </Link>
         ))}
       </div>
       <p className="fact-note">
         <a href={sources.announcement}>{c.note}</a>
       </p>
+      <p className="fact-note">
+        {zh ? '按地区查价格：' : t('Find your regional price: ')}
+        <Link href={href('/price#hong-kong')}>
+          {zh ? '香港价格' : t('Hong Kong prices')}
+        </Link>
+        {' · '}
+        <Link href={href('/price#china')}>
+          {zh ? '国行价格' : t('China prices')}
+        </Link>
+        {' · '}
+        <Link href={href('/price#compare')}>
+          {zh ? '各地对比' : t('Compare regions')}
+        </Link>
+      </p>
       <EventVideo locale={locale} />
       <section className="essentials-section" aria-labelledby="essentials">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">{zh ? '从这里开始' : 'THE GUIDE'}</p>
+            <p className="eyebrow">{zh ? '从这里开始' : t('THE GUIDE')}</p>
             <h2 id="essentials">{c.essentials}</h2>
           </div>
           <p>{c.essentialsText}</p>
         </div>
         <div className="topic-grid">
-          {topics[locale].map(([slug, title, desc], i) => (
-            <Link
-              className={`topic topic-${i}`}
-              href={href(`/${slug}`)}
-              key={slug}
-            >
-              <div className="topic-top">
-                <span className="topic-number">0{i + 1}</span>
-                <ArrowUpRight size={22} />
-              </div>
-              <div className="topic-content">
-                <h3>{title}</h3>
-                <p>{desc}</p>
-              </div>
-              {i === 2 && (
-                <div className="screen-study" aria-hidden="true">
-                  <i />
-                  <i />
+          {localizeData(t, topics[zh ? 'zh' : 'en']).map(
+            ([slug, title, desc], i) => (
+              <Link
+                className={`topic topic-${i}`}
+                href={href(`/${slug}`)}
+                key={slug}
+              >
+                <div className="topic-image">
+                  <img
+                    src={topicImages[i].src}
+                    alt={zh ? topicImages[i].zh : t(topicImages[i].en)}
+                    width={topicImages[i].width}
+                    height={topicImages[i].height}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
-              )}
-            </Link>
-          ))}
+                <div className="topic-top">
+                  <span className="topic-number">0{i + 1}</span>
+                </div>
+                <div className="topic-content">
+                  <h3>{title}</h3>
+                  <p>{desc}</p>
+                </div>
+              </Link>
+            )
+          )}
         </div>
+        <p className="image-credit">
+          {zh ? '图片：' : t('Images: ')}
+          <a href="https://www.apple.com/iphone-duo/">Apple</a>
+        </p>
       </section>
       <section className="news-feature">
-        <div className="news-art" aria-hidden="true">
-          <span>iPhone</span>
-          <em>Duo.</em>
-          <div className="news-art-line" />
-        </div>
+        <figure className="news-photo">
+          <Link href={href('/news/iphone-duo-announced')}>
+            <img
+              src="/guide/iphone-duo-launch.webp"
+              alt={
+                zh
+                  ? 'iPhone Duo 展示展开、折叠和双面拍照的不同形态'
+                  : t(
+                      'iPhone Duo shown open, folded and using both sides for photos'
+                    )
+              }
+              width="1200"
+              height="654"
+              loading="lazy"
+              decoding="async"
+            />
+          </Link>
+          <figcaption className="image-credit">
+            <a href="https://www.apple.com/iphone-duo/">
+              {zh ? 'iPhone Duo · 图片：Apple' : t('iPhone Duo · Image: Apple')}
+            </a>
+          </figcaption>
+        </figure>
         <div className="news-feature-copy">
           <p className="eyebrow">{c.article} · 09.09.2026</p>
           <h2>
             {zh
               ? '10 月 16 日预购。\n10 月 23 日开售。'
-              : 'Preorders October 16.\nIn stores October 23.'}
+              : t('Preorders October 16.\nIn stores October 23.')}
           </h2>
           <p>
             {zh
               ? '官方定价、首批市场与发售安排已经公布。我们按苹果商店更新了容量价格表和预购时间。'
-              : 'Apple has published the prices and launch schedule. Find the storage tiers and the correct preorder date in our updated coverage.'}
+              : t(
+                  'Apple has published the prices and launch schedule. Find the storage tiers and the correct preorder date in our updated coverage.'
+                )}
           </p>
           <Link className="text-link" href={href('/news/iphone-duo-announced')}>
             {c.latest}
-            <ArrowRight size={18} />
           </Link>
         </div>
       </section>
       <section className="faq-section">
         <div>
-          <p className="eyebrow">{zh ? '常见问题' : 'A FEW THINGS TO KNOW'}</p>
+          <p className="eyebrow">
+            {zh ? '常见问题' : t('A FEW THINGS TO KNOW')}
+          </p>
           <h2>{c.questions}</h2>
           <Link className="quiet-link" href={href('/buying-guide')}>
             {c.nav[4]}
-            <ArrowUpRight size={16} />
           </Link>
         </div>
         <div className="faq-list">
@@ -220,7 +334,6 @@ export function Home({ locale }: { locale: Language }) {
                 <p>{a}</p>
                 <Link className="text-link" href={href(link)}>
                   {c.read}
-                  <ArrowRight size={16} />
                 </Link>
               </div>
             </details>

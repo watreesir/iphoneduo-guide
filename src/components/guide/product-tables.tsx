@@ -1,3 +1,5 @@
+import { languageInfo } from '@/lib/guide/locales/config';
+import { getText } from '@/lib/guide/locales/server';
 import type { Language } from '@/lib/guide/site';
 import { product, sources, specRows } from '@/lib/guide/product';
 function Table({
@@ -20,33 +22,57 @@ function Table({
     </section>
   );
 }
-export function PriceTable({ locale }: { locale: Language }) {
+const priceRegions = [
+  { key: 'hkd', source: sources.hk, en: 'Hong Kong', zh: '香港', unit: 'HK$' },
+  { key: 'cny', source: sources.cn, en: 'China', zh: '中国大陆', unit: 'RMB ' },
+  { key: 'usd', source: sources.us, en: 'US', zh: '美国', unit: 'US$' },
+  { key: 'gbp', source: sources.uk, en: 'UK', zh: '英国', unit: '£' },
+] as const;
+
+export function PriceTable({
+  locale,
+  region,
+}: {
+  locale: Language;
+  region?: 'hkd' | 'cny';
+}) {
+  const t = getText(locale);
+
+  const regions = priceRegions.filter((item) => !region || item.key === region);
   return (
     <Table
       className="price-table"
-      label={locale === 'zh' ? '各容量官方价格' : 'Official prices by storage'}
+      label={
+        locale === 'zh' ? '各容量官方价格' : t('Official prices by storage')
+      }
     >
       <thead>
         <tr>
-          <th>{locale === 'zh' ? '容量' : 'Storage'}</th>
-          <th>
-            <a href={sources.us}>US · USD</a>
-          </th>
-          <th>
-            <a href={sources.uk}>UK · GBP</a>
-          </th>
-          <th>
-            <a href={sources.hk}>HK · HKD</a>
-          </th>
+          <th>{locale === 'zh' ? '容量' : t('Storage')}</th>
+          {regions.map((item) => (
+            <th key={item.key}>
+              <a href={item.source}>
+                {locale === 'zh' ? item.zh : t(item.en)} ·{' '}
+                {item.key.toUpperCase()}
+              </a>
+            </th>
+          ))}
         </tr>
       </thead>
       <tbody>
         {product.prices.map((p) => (
           <tr key={p.storage}>
-            <td>{p.storage}</td>
-            <td>${p.usd.toLocaleString('en-US')}</td>
-            <td>£{p.gbp.toLocaleString('en-GB')}</td>
-            <td>HK${p.hkd.toLocaleString('en-US')}</td>
+            <td>{t(p.storage)}</td>
+            {regions.map((item) => (
+              <td key={item.key}>
+                {item.unit}
+                {p[item.key].toLocaleString(
+                  locale === 'en' || locale === 'zh'
+                    ? 'en-US'
+                    : languageInfo[locale].format
+                )}
+              </td>
+            ))}
           </tr>
         ))}
       </tbody>
@@ -54,22 +80,28 @@ export function PriceTable({ locale }: { locale: Language }) {
   );
 }
 export function SpecsTable({ locale }: { locale: Language }) {
+  const t = getText(locale);
+
   const zh = locale === 'zh';
   return (
     <Table
-      label={zh ? 'iPhone Duo 官方规格' : 'Official iPhone Duo specifications'}
+      label={
+        zh ? 'iPhone Duo 官方规格' : t('Official iPhone Duo specifications')
+      }
     >
       <thead>
         <tr>
-          <th>{zh ? '项目' : 'Specification'}</th>
-          <th>{zh ? '苹果公布的数据' : 'Apple’s published specifications'}</th>
+          <th>{zh ? '项目' : t('Specification')}</th>
+          <th>
+            {zh ? '苹果公布的数据' : t('Apple’s published specifications')}
+          </th>
         </tr>
       </thead>
       <tbody>
         {specRows.map(([en, cn, value, valueZh]) => (
           <tr key={en}>
-            <td>{zh ? cn : en}</td>
-            <td>{zh ? valueZh : value}</td>
+            <td>{zh ? cn : t(en)}</td>
+            <td>{zh ? valueZh : t(value)}</td>
           </tr>
         ))}
       </tbody>

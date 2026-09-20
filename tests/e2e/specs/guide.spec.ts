@@ -8,6 +8,7 @@ const paths = [
   '/specs',
   '/buying-guide',
   '/news',
+  '/experience',
   '/events/2026-launch',
   '/news/iphone-duo-announced',
   '/about',
@@ -17,7 +18,7 @@ const paths = [
 test('published pages return HTML in each locale with canonical and alternate URLs', async ({
   request,
 }) => {
-  for (const prefix of ['', '/zh'])
+  for (const prefix of ['', '/zh', '/es', '/ru', '/ko', '/ja'])
     for (const path of paths) {
       const url = `${prefix}${path === '/' && prefix ? '' : path}`;
       const response = await request.get(url);
@@ -27,7 +28,13 @@ test('published pages return HTML in each locale with canonical and alternate UR
         `href="https://iphoneduo.io${url === '/' ? '' : url}"`
       );
       expect(html).toContain('hrefLang="zh-CN"');
-      expect(html).toContain('noindex');
+      expect(html).toContain(
+        process.env.E2E_EXPECT_INDEX === 'true'
+          ? 'name="robots" content="index, follow"'
+          : 'noindex'
+      );
+      for (const tag of ['en', 'zh-CN', 'es', 'ru', 'ko', 'ja', 'x-default'])
+        expect(html).toContain(`hrefLang="${tag}"`);
     }
 });
 test('obsolete SaaS routes and unknown articles return 404 instead of exposing endpoints', async ({
@@ -45,6 +52,10 @@ test('obsolete SaaS routes and unknown articles return 404 instead of exposing e
     '/api/e2e/users',
     '/news/missing-article',
     '/zh/unknown',
+    '/es/unknown',
+    '/ru/news/missing-article',
+    '/ko/auth/login',
+    '/ja/dashboard',
   ]) {
     expect((await request.get(path)).status(), path).toBe(404);
   }
@@ -79,9 +90,11 @@ test('search handles no results and Escape returns focus to the opener', async (
 });
 test('locale switch preserves the current guide and search locale', async ({
   page,
+  baseURL,
 }) => {
   await page.goto('/price');
   await page.getByTestId('language-switch').click();
+  await page.getByTestId('language-option-zh').click();
   await expect(page).toHaveURL(/\/zh\/price$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-CN');
   await page.getByTestId('search-open').click();
@@ -92,7 +105,8 @@ test('locale switch preserves the current guide and search locale', async ({
   );
   await page.keyboard.press('Escape');
   await page.getByTestId('language-switch').click();
-  await expect(page).toHaveURL(/^http:\/\/localhost:3100\/price$/);
+  await page.getByTestId('language-option-en').click();
+  await expect(page).toHaveURL(new URL('/price', baseURL).href);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });
 test('mobile menu navigates and the page stays within the viewport', async ({
@@ -128,11 +142,11 @@ test('article table of contents reaches a heading and FAQ expands', async ({
     ''
   );
 });
-test('preview robots prevents indexing and social image is served', async ({
+test('robots follows deployment indexing policy and social image is served', async ({
   request,
 }) => {
   expect(await (await request.get('/robots.txt')).text()).toContain(
-    'Disallow: /'
+    process.env.E2E_EXPECT_INDEX === 'true' ? 'Allow: /' : 'Disallow: /'
   );
   const og = await request.get('/opengraph-image');
   expect(og.status()).toBe(200);
@@ -146,7 +160,7 @@ test('root stays English regardless of browser preference or saved locale', asyn
     headers: { 'Accept-Language': 'zh-CN,zh;q=0.9', Cookie: 'NEXT_LOCALE=zh' },
   });
   expect(new URL(response.url()).pathname).toBe('/');
-  expect(await response.text()).toContain('<html lang="en"');
+  expect(await response.text()).toMatch(/<html\b[^>]*\slang="en"/);
 });
 test('video loads only on demand, keeps 16:9 framing and has an external fallback', async ({
   page,
@@ -172,5 +186,131 @@ test('video loads only on demand, keeps 16:9 framing and has an external fallbac
         '.video-caption a[href="https://www.youtube.com/watch?v=39BalPDuTo0"]'
       )
     ).toBeVisible();
+  }
+});
+
+for (const [locale, query] of [
+  ['es', 'precio'],
+  ['ru', 'цена'],
+  ['ko', '가격'],
+  ['ja', '価格'],
+]) {
+  test(`language ${locale} preserves page, localized search and internal links`, async ({
+    page,
+  }) => {
+    await page.goto('/price');
+    await page.getByTestId('language-switch').click();
+    await page.getByTestId(`language-option-${locale}`).click();
+    await expect(page).toHaveURL(new RegExp(`/${locale}/price$`));
+    await expect(page.locator('html')).toHaveAttribute('lang', locale);
+    await page.getByTestId('search-open').click();
+    await page.getByTestId('search-input').fill(query);
+    const result = page.locator(
+      `[data-testid=search-result][href="/${locale}/price"]`
+    );
+    await expect(result).toBeVisible();
+    await result.click();
+    await expect(page.locator('dialog')).not.toBeVisible();
+    await page.locator(`.prose a[href="/${locale}/buying-guide"]`).click();
+    await expect(page).toHaveURL(new RegExp(`/${locale}/buying-guide$`));
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const path of ['', '/price', '/specs', '/privacy']) {
+      await page.goto(`/${locale}${path}`);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth > innerWidth
+        ),
+        path
+      ).toBe(false);
+    }
+  });
+}
+
+const newGuidePaths = [
+  '/hong-kong-vs-china',
+  '/make-iphone-duo-animation',
+  '/size-comparison',
+  '/storage',
+];
+test('translated expansion guides have self canonicals and reciprocal alternate URLs', async ({
+  request,
+}) => {
+  for (const path of newGuidePaths) {
+    for (const locale of ['en', 'zh', 'es', 'ru', 'ko', 'ja']) {
+      const url = `${locale === 'en' ? '' : `/${locale}`}${path}`;
+      const response = await request.get(url);
+      expect(response.status(), url).toBe(200);
+      const html = await response.text();
+      expect(html).toContain(
+        `rel="canonical" href="https://iphoneduo.io${url}"`
+      );
+      const alternates = [
+        ...html.matchAll(/<link[^>]+rel="alternate"[^>]*>/g),
+      ].map((match) => match[0]);
+      expect(alternates).toHaveLength(7);
+      for (const lang of ['en', 'zh', 'es', 'ru', 'ko', 'ja']) {
+        expect(alternates).toContain(
+          `<link rel="alternate" hrefLang="${lang === 'zh' ? 'zh-CN' : lang}" href="https://iphoneduo.io${lang === 'en' ? '' : `/${lang}`}${path}"/>`
+        );
+      }
+      expect(alternates.join('')).toContain('hrefLang="x-default"');
+    }
+  }
+});
+test('new guides can be found and language switching keeps the same article', async ({
+  page,
+}) => {
+  const searches = {
+    en: 'storage',
+    zh: '容量',
+    es: 'almacenamiento',
+    ru: 'объём',
+    ko: '저장',
+    ja: '容量',
+  };
+  for (const [locale, query] of Object.entries(searches)) {
+    const prefix = locale === 'en' ? '' : `/${locale}`;
+    await page.goto(prefix || '/');
+    await page.getByTestId('search-open').click();
+    await page.getByTestId('search-input').fill(query);
+    await page
+      .locator(`[data-testid=search-result][href="${prefix}/storage"]`)
+      .click();
+    await expect(page).toHaveURL(new RegExp(`${prefix}/storage$`));
+    await page.getByTestId('language-switch').click();
+    await expect(page.locator('.language-menu nav a')).toHaveCount(6);
+    for (const target of Object.keys(searches)) {
+      await expect(
+        page.getByTestId(`language-option-${target}`)
+      ).toHaveAttribute(
+        'href',
+        `${target === 'en' ? '' : `/${target}`}/storage`
+      );
+    }
+  }
+});
+test('screen comparison changes geometry and all new guides fit mobile', async ({
+  page,
+}) => {
+  for (const prefix of ['', '/zh', '/es', '/ru', '/ko', '/ja']) {
+    await page.goto(`${prefix}/size-comparison`);
+    const before = await page.getByTestId('comparison-results').innerText();
+    await page.getByTestId('comparison-ratio').selectOption('4:3');
+    await expect(page.getByTestId('comparison-results')).not.toHaveText(before);
+    const landscape = await page.getByTestId('comparison-results').innerText();
+    await page.getByTestId('comparison-orientation').selectOption('portrait');
+    await expect(page.getByTestId('comparison-results')).not.toHaveText(
+      landscape
+    );
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const path of newGuidePaths) {
+      await page.goto(`${prefix}${path}`);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth
+        ),
+        `${prefix}${path}`
+      ).toBe(true);
+    }
   }
 });

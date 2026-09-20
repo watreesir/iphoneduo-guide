@@ -1,5 +1,6 @@
 // Verified against Apple's linked pages on September 9, 2026, 18:40 UTC.
 export const reviewedAt = '2026-09-09T18:40:00Z';
+export const pricesReviewedAt = '2026-09-13T07:09:00Z';
 export const sources = {
   announcement:
     'https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/',
@@ -7,6 +8,7 @@ export const sources = {
   us: 'https://www.apple.com/shop/buy-iphone/iphone-duo',
   uk: 'https://www.apple.com/uk/shop/buy-iphone/iphone-duo',
   hk: 'https://www.apple.com/hk/shop/buy-iphone/iphone-duo',
+  cn: 'https://www.apple.com.cn/shop/buy-iphone/iphone-duo',
   event: 'https://www.apple.com/apple-events/',
   coverage: 'https://9to5mac.com/2026/09/09/apple-unveils-foldable-iphone-duo/',
 };
@@ -17,10 +19,10 @@ export const product = {
   available: '2026-10-23',
   laterMarkets: '2026-10-30',
   prices: [
-    { storage: '256GB', usd: 1999, gbp: 1999, hkd: 17499 },
-    { storage: '512GB', usd: 2199, gbp: 2199, hkd: 19299 },
-    { storage: '1TB', usd: 2599, gbp: 2599, hkd: 22799 },
-    { storage: '2TB', usd: 3199, gbp: 3199, hkd: 27999 },
+    { storage: '256GB', usd: 1999, gbp: 1999, hkd: 17499, cny: 15999 },
+    { storage: '512GB', usd: 2199, gbp: 2199, hkd: 19299, cny: 17999 },
+    { storage: '1TB', usd: 2599, gbp: 2599, hkd: 22799, cny: 21499 },
+    { storage: '2TB', usd: 3199, gbp: 3199, hkd: 27999, cny: 26499 },
   ],
 };
 export const eventVideo = {

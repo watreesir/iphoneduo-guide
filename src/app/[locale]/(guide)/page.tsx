@@ -1,3 +1,4 @@
+import { getText } from '@/lib/guide/locales/server';
 import { Home } from '@/components/guide/home';
 import { pageMetadata, type Language } from '@/lib/guide/site';
 export async function generateMetadata({
@@ -6,15 +7,19 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const t = getText(locale);
+
   return pageMetadata(
     locale,
     '/',
     locale === 'zh'
-      ? 'iPhone Duo：价格、上市时间、规格与购买指南'
-      : 'iPhone Duo Guide — Price, Release Date, Specs & Buying Advice',
+      ? 'iPhone Duo：各地价格、上市时间与 3D 在线体验'
+      : t('iPhone Duo: Prices, Release Date & Interactive 3D Demo'),
     locale === 'zh'
-      ? '苹果首款折叠屏 iPhone 的独立指南。查阅名称、价格、上市时间与参数，区分已公布信息和报道。'
-      : 'An independent guide to Apple’s first foldable iPhone. Explore the name, reported price, release date, specifications and buying questions.'
+      ? '查看 iPhone Duo 国行、香港、美国与英国各容量价格，了解预购时间、地区购买条件与规格，并试用本站独立制作的 3D 互动体验。'
+      : t(
+          'Compare iPhone Duo prices in Hong Kong, China, the US and UK. Check preorder dates, explore specs and try our independent interactive 3D demo.'
+        )
   );
 }
 export default async function Page({
