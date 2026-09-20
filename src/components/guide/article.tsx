@@ -1,14 +1,23 @@
 import Link from 'next/link';
-import { PriceTable, SpecsTable } from './product-tables';
+import { PriceDirectAnswer } from './price-direct-answer';
+import { GuideFaq } from './faq-list';
+import { JsonLd } from './json-ld';
+import { SizeFigure } from './size-figure';
+import {
+  PriceTable,
+  RegionPriceTable,
+  SizeTable,
+  SpecsTable,
+} from './product-tables';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { guideSource, newsSource } from '@/lib/guide/source';
 import { copy } from '@/lib/guide/copy';
+import { faqsFor } from '@/lib/guide/faqs';
 import {
+  absoluteUrl,
   localPath,
   pageMetadata,
-  siteUrl,
-  canIndex,
   type Language,
 } from '@/lib/guide/site';
 export function articleMetadata(locale: string, slug: string, isNews = false) {
@@ -41,11 +50,20 @@ export function Article({
   const c = copy[locale];
   const Body = page.data.body;
   const path = `${isNews ? '/news' : ''}/${slug}`;
-  const related = ['price', 'release-date', 'specs', 'buying-guide']
+  const relatedSlugs = [
+    'price',
+    'release-date',
+    'specs',
+    'size-comparison',
+    'buying-guide',
+    'name',
+  ];
+  const related = relatedSlugs
     .filter((s) => s !== slug)
-    .slice(0, 3)
     .map((s) => guideSource.getPage([s], locale))
-    .filter((p) => p !== undefined);
+    .filter((p) => p !== undefined)
+    .slice(0, 3);
+  const faqs = isNews ? [] : faqsFor(slug, locale);
   const schema = {
     '@context': 'https://schema.org',
     '@type': isNews ? 'NewsArticle' : 'Article',
@@ -55,19 +73,11 @@ export function Article({
     dateModified: page.data.reviewedAt || page.data.date,
     inLanguage: locale === 'zh' ? 'zh-CN' : 'en',
     author: { '@type': 'Organization', name: 'iPhone Duo Guide' },
-    mainEntityOfPage: new URL(localPath(locale, path), siteUrl).href,
+    mainEntityOfPage: absoluteUrl(locale, path),
   };
   return (
     <main id="main" className="article-main">
-      {canIndex && (
-        <script
-          type="application/ld+json"
-          // biome-ignore lint/security/noDangerouslySetInnerHtml: Trusted JSON-LD with escaped HTML delimiters.
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(/</g, '\u003c'),
-          }}
-        />
-      )}
+      <JsonLd data={schema} />
       <Link
         className="back-link"
         href={localPath(locale, isNews ? '/news' : '/')}
@@ -117,7 +127,16 @@ export function Article({
           <Body
             components={{
               PriceTable: () => <PriceTable locale={locale} />,
+              HongKongPriceTable: () => (
+                <RegionPriceTable locale={locale} region="hk" />
+              ),
+              ChinaPriceTable: () => (
+                <RegionPriceTable locale={locale} region="cn" />
+              ),
               SpecsTable: () => <SpecsTable locale={locale} />,
+              SizeTable: () => <SizeTable locale={locale} />,
+              SizeFigure: () => <SizeFigure locale={locale} />,
+              PriceDirectAnswer: () => <PriceDirectAnswer locale={locale} />,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
                   <Link href={href} {...props}>
@@ -142,6 +161,14 @@ export function Article({
           />
         </article>
       </div>
+      {faqs.length > 0 && (
+        <GuideFaq
+          locale={locale}
+          items={faqs}
+          eyebrow={locale === 'zh' ? '常见问题' : 'FAQ'}
+          heading={locale === 'zh' ? '人们还在问' : 'Questions people ask'}
+        />
+      )}
       {!['about', 'privacy', 'editorial-policy'].includes(slug) && (
         <section className="related-section">
           <h2>{c.related}</h2>

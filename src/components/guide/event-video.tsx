@@ -56,7 +56,11 @@ export function EventVideo({ locale }: { locale: Language }) {
           >
             <img
               src="/guide/apple-event-2026.jpg"
-              alt=""
+              alt={
+                zh
+                  ? '苹果 2026 年 9 月 9 日发布会画面：介绍 iPhone Duo'
+                  : 'Apple Event September 9, 2026, introducing iPhone Duo'
+              }
               width={1280}
               height={720}
               loading="lazy"

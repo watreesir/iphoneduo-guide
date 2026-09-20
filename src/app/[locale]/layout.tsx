@@ -5,6 +5,8 @@ import { GuideAnalytics } from '@/components/guide/analytics';
 import { Header } from '@/components/guide/header';
 import { Footer } from '@/components/guide/footer';
 import { guideSource } from '@/lib/guide/source';
+import { JsonLd } from '@/components/guide/json-ld';
+import { organizationJsonLd, websiteJsonLd } from '@/lib/guide/schema';
 import { localPath, type Language } from '@/lib/guide/site';
 import '@/styles/guide.css';
 export function generateStaticParams() {
@@ -36,6 +38,8 @@ export default async function LocaleLayout({
         <GuideAnalytics />
       </head>
       <body>
+        <JsonLd data={organizationJsonLd()} />
+        <JsonLd data={websiteJsonLd(locale === 'zh' ? 'zh' : 'en')} />
         <a className="skip-link" href="#main">
           {locale === 'zh' ? '跳到正文' : 'Skip to content'}
         </a>

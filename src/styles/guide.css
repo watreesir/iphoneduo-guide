@@ -1927,3 +1927,63 @@ body:has(dialog[open]) {
     gap: 12px;
   }
 }
+
+.direct-answer {
+  margin: 0 0 34px;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--line);
+  background: #eef3ee;
+}
+.direct-answer p + p {
+  margin-top: 10px;
+}
+.direct-answer .eyebrow {
+  margin-bottom: 8px;
+}
+.direct-answer-sources {
+  font-size: 12px;
+  color: var(--muted);
+}
+.direct-answer-sources a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-main > .faq-section {
+  max-width: 1440px;
+  margin: 20px auto 0;
+  padding: 48px 0 12px;
+  border-top: 1px solid var(--line);
+}
+.size-figure {
+  margin: 8px 0 28px;
+}
+.size-figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+  align-items: flex-end;
+}
+.size-card .eyebrow {
+  display: block;
+  margin-bottom: 10px;
+}
+.size-rect {
+  border: 1px solid var(--ink);
+  background: #e7ece8;
+}
+.size-rect-open {
+  background: #d5ddd6;
+}
+.size-figure figcaption,
+.size-card p {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  max-width: 520px;
+}
+@media (max-width: 700px) {
+  .article-main > .faq-section {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

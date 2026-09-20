@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { EventVideo } from './event-video';
+import { JsonLd } from './json-ld';
 import { sources } from '@/lib/guide/product';
+import { faqsFor } from '@/lib/guide/faqs';
+import { faqPageJsonLd } from '@/lib/guide/schema';
 import { ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 import { copy } from '@/lib/guide/copy';
 import { localPath, type Language } from '@/lib/guide/site';
@@ -9,7 +12,7 @@ const topics = {
     [
       'price',
       'The price question.',
-      'Official US, UK and Hong Kong prices, by storage capacity.',
+      'Hong Kong, China, US and UK prices, by storage capacity.',
     ],
     [
       'release-date',
@@ -28,7 +31,7 @@ const topics = {
     ],
   ],
   zh: [
-    ['price', '价格，先说清楚。', '按容量查看美国、英国和香港的官方售价。'],
+    ['price', '价格，先说清楚。', '按容量查看港版、国行、美版和英版官方售价。'],
     [
       'release-date',
       '什么时候能买到？',
@@ -46,57 +49,15 @@ const topics = {
     ],
   ],
 };
+const faqLinks = ['/name', '/price', '/release-date', '/buying-guide'];
 export function Home({ locale }: { locale: Language }) {
   const c = copy[locale];
   const zh = locale === 'zh';
   const href = (p: string) => localPath(locale, p);
-  const faqs = zh
-    ? [
-        [
-          '苹果首款折叠屏叫什么？',
-          '苹果在 9 月 9 日新闻稿中正式公布了 iPhone Duo，定位为首款折叠屏 iPhone。',
-          '/name',
-        ],
-        [
-          'iPhone Duo 的售价确定了吗？',
-          '已经公布。美国 256GB 起售价为 1,999 美元；英国为 1,999 英镑，香港为 17,499 港元。国行价格仍待单独核实。',
-          '/price',
-        ],
-        [
-          '发布了就能立刻购买吗？',
-          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售。苹果新闻稿把中国列入首批市场；其他 28 个市场在 10 月 30 日开售。',
-          '/release-date',
-        ],
-        [
-          '它能替代手机和平板吗？',
-          '支持 Split View 分屏，但仍运行 iOS。Apple Pencil（USB-C）支持要到今年稍后推出；不要默认首发即可替代现有 iPad 工作流。',
-          '/buying-guide',
-        ],
-      ]
-    : [
-        [
-          'What is Apple’s first foldable iPhone called?',
-          'Apple’s September 9 press release confirms the name iPhone Duo for its first foldable iPhone.',
-          '/name',
-        ],
-        [
-          'Is the iPhone Duo price confirmed?',
-          'Yes. The 256GB model starts at US$1,999, £1,999 in the UK and HK$17,499 in Hong Kong. Mainland China pricing still needs a separate local check.',
-          '/price',
-        ],
-        [
-          'Does announced mean available to buy?',
-          'Preorders open October 16, with availability from October 23 in the first launch markets. Another 28 markets follow on October 30.',
-          '/release-date',
-        ],
-        [
-          'Can it replace a phone and a tablet?',
-          'Split View is supported, but this is still iOS. Apple Pencil (USB-C) support arrives later this year, so do not assume your iPad workflow is available at launch.',
-          '/buying-guide',
-        ],
-      ];
+  const faqs = faqsFor('home', locale);
   return (
     <main id="main" className="home-main">
+      <JsonLd data={faqPageJsonLd(faqs)} />
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">{c.eyebrow}</p>
@@ -210,15 +171,15 @@ export function Home({ locale }: { locale: Language }) {
           </Link>
         </div>
         <div className="faq-list">
-          {faqs.map(([q, a, link]) => (
-            <details key={q}>
+          {faqs.map((item, i) => (
+            <details key={item.question}>
               <summary>
-                {q}
+                {item.question}
                 <Plus size={19} />
               </summary>
               <div className="faq-answer">
-                <p>{a}</p>
-                <Link className="text-link" href={href(link)}>
+                <p>{item.answer}</p>
+                <Link className="text-link" href={href(faqLinks[i])}>
                   {c.read}
                   <ArrowRight size={16} />
                 </Link>

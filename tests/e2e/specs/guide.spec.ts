@@ -9,6 +9,7 @@ const paths = [
   '/buying-guide',
   '/news',
   '/events/2026-launch',
+  '/size-comparison',
   '/news/iphone-duo-announced',
   '/about',
   '/editorial-policy',
@@ -45,6 +46,9 @@ test('obsolete SaaS routes and unknown articles return 404 instead of exposing e
     '/api/e2e/users',
     '/news/missing-article',
     '/zh/unknown',
+    // This git tree must not claim live Duo Studio.
+    '/experience',
+    '/zh/experience',
   ]) {
     expect((await request.get(path)).status(), path).toBe(404);
   }
@@ -173,4 +177,46 @@ test('video loads only on demand, keeps 16:9 framing and has an external fallbac
       )
     ).toBeVisible();
   }
+});
+
+test('price page uses one price source in the direct answer and FAQ JSON-LD', async ({
+  page,
+}) => {
+  await page.goto('/price');
+  const answer = page.locator('.direct-answer');
+  await expect(answer).toContainText('HK$17,499');
+  await expect(answer).toContainText('RMB 15,999');
+  await expect(answer).toContainText('US$1,999');
+  const faq = page.locator('#guide-faq');
+  await expect(faq).toBeVisible();
+  await page.locator('.article-faq .faq-list summary').first().click();
+  await expect(
+    page.locator('.article-faq .faq-list details').first()
+  ).toHaveAttribute('open', '');
+  await expect(
+    page.locator('.article-faq .faq-list details').first()
+  ).toContainText('HK$17,499');
+  const jsonLd = await page
+    .locator('script[type="application/ld+json"]')
+    .allTextContents();
+  const parsed = jsonLd.map((text) => JSON.parse(text));
+  const faqPage = parsed.find((node) => node['@type'] === 'FAQPage');
+  expect(faqPage?.mainEntity?.[0]?.name).toContain(
+    'How much is the iPhone Duo'
+  );
+  expect(faqPage?.mainEntity?.[0]?.acceptedAnswer?.text).toContain('HK$17,499');
+  expect(faqPage?.mainEntity?.[0]?.acceptedAnswer?.text).toContain(
+    'RMB 15,999'
+  );
+});
+
+test('layout includes Organization and WebSite JSON-LD without trailing slash drift', async ({
+  request,
+}) => {
+  const html = await (await request.get('/')).text();
+  expect(html).toContain('"@type":"Organization"');
+  expect(html).toContain('"@type":"WebSite"');
+  expect(html).toContain('iPhone Duo Guide');
+  expect(html).toContain('rel="canonical" href="https://iphoneduo.io"');
+  expect(html).not.toContain('rel="canonical" href="https://iphoneduo.io/"');
 });
