@@ -8,6 +8,8 @@ import { Header } from '@/components/guide/header';
 import { Footer } from '@/components/guide/footer';
 import { guideSource } from '@/lib/guide/source';
 import { localPath, type Language } from '@/lib/guide/site';
+import { siteGraphJsonLd } from '@/lib/guide/json-ld';
+import { JsonLd } from '@/components/guide/json-ld';
 import '@/styles/guide.css';
 import {
   languages,
@@ -60,6 +62,7 @@ export default async function LocaleLayout({
     <html lang={languageInfo[locale].tag} data-scroll-behavior="smooth">
       <head>
         <GuideAnalytics />
+        <JsonLd data={siteGraphJsonLd(locale)} />
       </head>
       <body>
         <LanguageProvider messages={getDictionary(locale)}>

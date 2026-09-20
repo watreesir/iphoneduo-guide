@@ -4,6 +4,8 @@ import { SizeComparison } from './size-comparison';
 import { StoragePriceSteps } from './storage-price-steps';
 import { isPageAvailable } from '@/lib/guide/availability';
 import { localizeData } from '@/lib/guide/locales/text';
+import { getPageFaqs } from '@/lib/guide/faqs';
+import { organizationId, websiteId } from '@/lib/guide/json-ld';
 
 import { getText } from '@/lib/guide/locales/server';
 import { languageInfo } from '@/lib/guide/locales/config';
@@ -16,10 +18,12 @@ import { copy } from '@/lib/guide/copy';
 import {
   localPath,
   pageMetadata,
-  siteUrl,
+  pageUrl,
   canIndex,
   type Language,
 } from '@/lib/guide/site';
+import { GuideFaq } from './guide-faq';
+import { PriceDirectAnswer } from './price-direct-answer';
 export function articleMetadata(locale: string, slug: string, isNews = false) {
   const page = (isNews ? newsSource : guideSource).getPage(
     slug.split('/'),
@@ -68,8 +72,11 @@ export function Article({
     dateModified: page.data.reviewedAt || page.data.date,
     inLanguage: languageInfo[locale].tag,
     author: { '@type': 'Organization', name: 'iPhone Duo Guide' },
-    mainEntityOfPage: new URL(localPath(locale, path), siteUrl).href,
+    publisher: { '@id': organizationId },
+    isPartOf: { '@id': websiteId },
+    mainEntityOfPage: pageUrl(locale, path),
   };
+  const faqs = isNews ? [] : getPageFaqs(slug, locale, t);
   return (
     <main id="main" className="article-main">
       {canIndex && (
@@ -92,6 +99,7 @@ export function Article({
         <p className="eyebrow">{page.data.section}</p>
         <h1>{page.data.title}</h1>
         <p className="article-deck">{page.data.summary}</p>
+        {slug === 'price' && <PriceDirectAnswer locale={locale} />}
         {slug === 'price' && (
           <nav
             className="price-region-links"
@@ -206,6 +214,13 @@ export function Article({
           />
         </article>
       </div>
+      {faqs.length > 0 && (
+        <GuideFaq
+          locale={locale}
+          items={faqs}
+          pageUrl={pageUrl(locale, path)}
+        />
+      )}
       {!['about', 'privacy', 'editorial-policy'].includes(slug) && (
         <section className="related-section">
           <h2>{c.related}</h2>

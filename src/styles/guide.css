@@ -919,6 +919,51 @@ h2 {
 .prose td {
   color: var(--muted);
 }
+.price-direct-answer {
+  margin-top: 22px;
+  padding: 16px 18px;
+  max-width: 720px;
+  border: 1px solid var(--line);
+  background: #f6f5f0;
+}
+.price-direct-answer .eyebrow {
+  margin-bottom: 8px;
+}
+.price-direct-answer p:last-child {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.article-faq {
+  border-top: 1px solid var(--line);
+  margin-top: 56px;
+  padding-top: 34px;
+  max-width: 830px;
+}
+.article-faq .eyebrow {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.article-faq h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+.experience-about .article-faq {
+  border-top: 1px solid #e5e5e9;
+  margin-top: 28px;
+  padding-top: 28px;
+  max-width: none;
+}
+.experience-about .article-faq h2 {
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+.experience-about .faq-list summary {
+  color: #1d1d1f;
+}
+.experience-about .faq-answer p {
+  color: #6e6e73;
+}
 .related-section {
   border-top: 1px solid var(--line);
   margin-top: 65px;

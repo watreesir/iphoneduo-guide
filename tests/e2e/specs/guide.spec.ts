@@ -314,3 +314,41 @@ test('screen comparison changes geometry and all new guides fit mobile', async (
     }
   }
 });
+
+test('price and experience expose additive FAQ schema without replacing Duo Studio', async ({
+  request,
+  page,
+}) => {
+  const price = await (await request.get('/price')).text();
+  expect(price).toContain('HK$17,499');
+  expect(price).toContain('RMB 15,999');
+  expect(price).toContain('How much is the iPhone Duo?');
+  expect(price).toContain('"@type":"FAQPage"');
+  expect(price).toContain('does not invent an INR');
+  expect(price).toContain('data-testid="price-direct-answer"');
+  expect(price).toContain('"@type":"Organization"');
+  expect(price).toContain('"@type":"WebSite"');
+
+  const experience = await (await request.get('/experience')).text();
+  expect(experience).toContain('iPhone Duo 3D Simulator');
+  expect(experience).toContain('cannot run real iOS');
+  expect(experience).toContain('"@type":"WebApplication"');
+  expect(experience).toContain('"@type":"HowTo"');
+  expect(experience).toContain('"@type":"FAQPage"');
+  expect(experience).not.toContain('AggregateRating');
+
+  await page.goto('/experience');
+  await expect(page.getByTestId('reference-showcase')).toBeVisible({
+    timeout: 45000,
+  });
+  await expect(page.locator('iframe.reference-canvas')).toHaveAttribute(
+    'src',
+    /\/experience\/viewer\/index\.html/
+  );
+  await expect(page.getByTestId('experience-seo-heading')).toContainText(
+    '3D Simulator'
+  );
+  await expect(page.getByTestId('guide-faq')).toContainText(
+    'cannot run real iOS'
+  );
+});
