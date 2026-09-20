@@ -46,6 +46,9 @@ test('obsolete SaaS routes and unknown articles return 404 instead of exposing e
     '/api/e2e/users',
     '/news/missing-article',
     '/zh/unknown',
+    // This git tree must not claim live Duo Studio.
+    '/experience',
+    '/zh/experience',
   ]) {
     expect((await request.get(path)).status(), path).toBe(404);
   }
