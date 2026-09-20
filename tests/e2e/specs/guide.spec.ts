@@ -332,15 +332,17 @@ test('price and experience expose additive FAQ schema without replacing Duo Stud
   const experience = await (await request.get('/experience')).text();
   expect(experience).toContain('iPhone Duo 3D Simulator');
   expect(experience).toContain('cannot run real iOS');
-  expect(experience).toContain('/experience/viewer/index.html');
   expect(experience).toContain('"@type":"WebApplication"');
   expect(experience).toContain('"@type":"HowTo"');
+  expect(experience).toContain('"@type":"FAQPage"');
   expect(experience).not.toContain('AggregateRating');
-  expect(experience).toContain('data-testid="reference-showcase"');
 
   await page.goto('/experience');
   await expect(page.getByTestId('reference-showcase')).toBeVisible();
-  await expect(page.locator('iframe.reference-canvas')).toHaveCount(1);
+  await expect(page.locator('iframe.reference-canvas')).toHaveAttribute(
+    'src',
+    /\/experience\/viewer\/index\.html/
+  );
   await expect(page.getByTestId('experience-seo-heading')).toContainText(
     '3D Simulator'
   );
