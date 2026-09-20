@@ -10,11 +10,11 @@ export async function generateMetadata({
     locale,
     '/',
     locale === 'zh'
-      ? 'iPhone Duo 独立指南：价格、上市时间、规格与 3D 模拟器'
-      : 'iPhone Duo Guide: Prices, Release Date, Specs & 3D Simulator',
+      ? 'iPhone Duo：价格、上市时间、规格与购买指南'
+      : 'iPhone Duo Guide — Price, Release Date, Specs & Buying Advice',
     locale === 'zh'
-      ? '独立指南，不与内页抢同一主词。查港版/国行售价、10 月预购与开售，或打开 3D 模拟体验。'
-      : 'An independent hub for iPhone Duo. Compare Hong Kong, China, US and UK prices, check the October schedule, or open the 3D simulator.'
+      ? '苹果首款折叠屏 iPhone 的独立指南。查阅名称、价格、上市时间与参数，区分已公布信息和报道。'
+      : 'An independent guide to Apple’s first foldable iPhone. Explore the name, reported price, release date, specifications and buying questions.'
   );
 }
 export default async function Page({

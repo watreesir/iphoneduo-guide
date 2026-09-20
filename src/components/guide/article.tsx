@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { PriceDirectAnswer } from './price-direct-answer';
-import { ExperienceStudio } from './experience-studio';
 import { GuideFaq } from './faq-list';
 import { JsonLd } from './json-ld';
 import { SizeFigure } from './size-figure';
@@ -14,11 +13,7 @@ import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { guideSource, newsSource } from '@/lib/guide/source';
 import { copy } from '@/lib/guide/copy';
-import {
-  experienceAppSchema,
-  experienceHowToSchema,
-  faqsFor,
-} from '@/lib/guide/faqs';
+import { faqsFor } from '@/lib/guide/faqs';
 import {
   absoluteUrl,
   localPath,
@@ -56,7 +51,6 @@ export function Article({
   const Body = page.data.body;
   const path = `${isNews ? '/news' : ''}/${slug}`;
   const relatedSlugs = [
-    'experience',
     'price',
     'release-date',
     'specs',
@@ -84,12 +78,6 @@ export function Article({
   return (
     <main id="main" className="article-main">
       <JsonLd data={schema} />
-      {slug === 'experience' && (
-        <>
-          <JsonLd data={experienceHowToSchema(locale)} />
-          <JsonLd data={experienceAppSchema(locale)} />
-        </>
-      )}
       <Link
         className="back-link"
         href={localPath(locale, isNews ? '/news' : '/')}
@@ -149,7 +137,6 @@ export function Article({
               SizeTable: () => <SizeTable locale={locale} />,
               SizeFigure: () => <SizeFigure locale={locale} />,
               PriceDirectAnswer: () => <PriceDirectAnswer locale={locale} />,
-              ExperienceStudio: () => <ExperienceStudio locale={locale} />,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
                   <Link href={href} {...props}>

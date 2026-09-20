@@ -1,43 +1,11 @@
 import { dimensionLine, howMuchAnswer, regionalStartingAnswer } from './format';
 import { product } from './product';
-import { howToJsonLd, webApplicationJsonLd } from './schema';
-import { absoluteUrl, type Language } from './site';
+import type { Language } from './site';
 
 export interface FaqItem {
   question: string;
   answer: string;
 }
-
-export const experienceHowToSteps = {
-  en: [
-    {
-      name: 'Set the fold',
-      text: 'Use the fold control to close the phone, hold it half-open, or open it flat. The two panels follow Apple’s published open and closed proportions.',
-    },
-    {
-      name: 'Rotate the model',
-      text: 'Drag the stage or use the rotate control to see the front, hinge edge and a desk-like view of the folded shape.',
-    },
-    {
-      name: 'Read the limits',
-      text: 'This is a form-factor demo in the browser. It is not real iOS and cannot install App Store apps. Grip, heat and real software still need a physical device.',
-    },
-  ],
-  zh: [
-    {
-      name: '调整开合',
-      text: '用开合控件把手机合上、停在半开位置，或完全展开。两块面板的比例依据苹果公布的折叠与展开尺寸。',
-    },
-    {
-      name: '旋转模型',
-      text: '拖动演示台或使用旋转控件，从正面、铰链侧面和接近桌面的视角查看折叠形态。',
-    },
-    {
-      name: '看清能力边界',
-      text: '这是浏览器里的形态演示，不是真正的 iOS，也不能安装 App Store 应用。握持、发热和真实软件表现仍需实物设备。',
-    },
-  ],
-};
 
 function enFaqs(): Record<string, FaqItem[]> {
   const howMuch = howMuchAnswer('en');
@@ -79,18 +47,6 @@ function enFaqs(): Record<string, FaqItem[]> {
       {
         question: 'What is the US, UK, Hong Kong and China starting price?',
         answer: regional,
-      },
-    ],
-    experience: [
-      {
-        question:
-          'How do I use the iPhone Duo 3D simulator and demo on this site?',
-        answer: experienceHowToSteps.en.map((s) => s.text).join(' '),
-      },
-      {
-        question: 'Is this a real iOS simulator?',
-        answer:
-          'No. This is an independent form-factor demo. It cannot run actual iOS, open the App Store or install apps. Use it to understand folding, size and screen proportion; a physical device is still required for real software, cameras and grip.',
       },
     ],
     'release-date': [
@@ -212,17 +168,6 @@ function zhFaqs(): Record<string, FaqItem[]> {
         answer: regional,
       },
     ],
-    experience: [
-      {
-        question: '本站的 iPhone Duo 3D 模拟器怎么用？',
-        answer: experienceHowToSteps.zh.map((s) => s.text).join(' '),
-      },
-      {
-        question: '这是真正的 iOS 模拟器吗？',
-        answer:
-          '不是。这是独立的形态演示，不能运行真正的 iOS，也不能打开 App Store 或安装应用。它只适合了解折叠、尺寸和屏幕比例；真实软件、相机和握持仍需实物设备。',
-      },
-    ],
     'release-date': [
       {
         question: 'iPhone Duo 什么时候上市？',
@@ -302,27 +247,4 @@ function zhFaqs(): Record<string, FaqItem[]> {
 export function faqsFor(slug: string, locale: Language): FaqItem[] {
   const table = locale === 'zh' ? zhFaqs() : enFaqs();
   return table[slug] ?? [];
-}
-
-export function experienceHowToSchema(locale: Language) {
-  const steps = experienceHowToSteps[locale];
-  return howToJsonLd(
-    locale === 'zh'
-      ? '如何使用本站 iPhone Duo 3D 模拟器'
-      : 'How to use the iPhone Duo 3D simulator on this site',
-    locale === 'zh'
-      ? '在浏览器中开合、旋转 iPhone Duo 形态演示，并了解它不是真正的 iOS。'
-      : 'Fold and rotate the on-site iPhone Duo form-factor demo, and understand that it is not real iOS.',
-    steps
-  );
-}
-
-export function experienceAppSchema(locale: Language) {
-  return webApplicationJsonLd(
-    locale,
-    absoluteUrl(locale, '/experience'),
-    locale === 'zh'
-      ? '独立的 iPhone Duo 3D 形态演示。可在浏览器中开合与旋转，但不能运行 iOS 或安装 App Store 应用。'
-      : 'An independent iPhone Duo 3D form-factor demo. Fold and rotate it in the browser; it cannot run iOS or install App Store apps.'
-  );
 }

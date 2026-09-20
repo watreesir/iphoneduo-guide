@@ -10,14 +10,14 @@ import { localPath, type Language } from '@/lib/guide/site';
 const topics = {
   en: [
     [
-      'experience',
-      'Try the 3D simulator.',
-      'Fold and rotate the published shape. This demo is not real iOS.',
-    ],
-    [
       'price',
       'The price question.',
       'Hong Kong, China, US and UK prices, by storage capacity.',
+    ],
+    [
+      'release-date',
+      'When can you get one?',
+      'Announcement, preorders and shipping are different dates.',
     ],
     [
       'specs',
@@ -25,27 +25,27 @@ const topics = {
       'Displays, cameras, battery ratings and the A20 Pro chip.',
     ],
     [
-      'release-date',
-      'When can you get one?',
-      'Announcement, preorders and shipping are different dates.',
+      'buying-guide',
+      'Is it your next iPhone?',
+      'Think about your everyday use before making the leap.',
     ],
   ],
   zh: [
-    [
-      'experience',
-      '打开 3D 模拟器。',
-      '按官方尺寸开合、旋转。这不是真正的 iOS。',
-    ],
     ['price', '价格，先说清楚。', '按容量查看港版、国行、美版和英版官方售价。'],
+    [
+      'release-date',
+      '什么时候能买到？',
+      '发布时间、开启预购与实际发货，是不同的时间节点。',
+    ],
     [
       'specs',
       '展开之后，有什么？',
       '查看屏幕、相机、苹果标称续航与 A20 Pro 参数。',
     ],
     [
-      'release-date',
-      '什么时候能买到？',
-      '发布时间、开启预购与实际发货，是不同的时间节点。',
+      'buying-guide',
+      '它适合成为你的下一台吗？',
+      '从日常使用出发，判断是否值得换一部折叠屏。',
     ],
   ],
 };
@@ -64,16 +64,10 @@ export function Home({ locale }: { locale: Language }) {
           <h1>{c.title}</h1>
           <p className="hero-subtitle">{c.subtitle}</p>
           <p className="hero-intro">{c.intro}</p>
-          <div className="hero-links">
-            <Link className="text-link hero-link" href={href('/experience')}>
-              {zh ? '打开 3D 模拟器' : 'Open the 3D simulator'}
-              <ArrowRight size={19} />
-            </Link>
-            <Link className="text-link hero-link" href={href('/price')}>
-              {zh ? '查看地区售价' : 'See regional prices'}
-              <ArrowRight size={19} />
-            </Link>
-          </div>
+          <Link className="text-link hero-link" href={href('/name')}>
+            {c.explore}
+            <ArrowRight size={19} />
+          </Link>
         </div>
         <figure className="hero-figure">
           <img

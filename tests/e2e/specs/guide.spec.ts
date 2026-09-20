@@ -9,7 +9,6 @@ const paths = [
   '/buying-guide',
   '/news',
   '/events/2026-launch',
-  '/experience',
   '/size-comparison',
   '/news/iphone-duo-announced',
   '/about',
@@ -206,25 +205,6 @@ test('price page uses one price source in the direct answer and FAQ JSON-LD', as
   expect(faqPage?.mainEntity?.[0]?.acceptedAnswer?.text).toContain(
     'RMB 15,999'
   );
-});
-
-test('experience page keeps /experience and states it is not real iOS', async ({
-  page,
-}) => {
-  await page.goto('/experience');
-  await expect(page).toHaveURL(/\/experience$/);
-  await expect(page.locator('h1')).toContainText('3D Simulator');
-  await expect(page.locator('.studio-note')).toContainText('not iOS');
-  await expect(page.locator('#guide-faq')).toBeVisible();
-  const jsonLd = await page
-    .locator('script[type="application/ld+json"]')
-    .allTextContents();
-  const parsed = jsonLd.map((text) => JSON.parse(text));
-  expect(parsed.some((node) => node['@type'] === 'FAQPage')).toBe(true);
-  expect(parsed.some((node) => node['@type'] === 'HowTo')).toBe(true);
-  expect(parsed.some((node) => node['@type'] === 'WebApplication')).toBe(true);
-  const app = parsed.find((node) => node['@type'] === 'WebApplication');
-  expect(app?.aggregateRating).toBeUndefined();
 });
 
 test('layout includes Organization and WebSite JSON-LD without trailing slash drift', async ({

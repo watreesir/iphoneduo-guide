@@ -39,53 +39,7 @@ export function websiteJsonLd(locale: Language) {
     publisher: { '@id': `${siteUrl}/#organization` },
     description:
       locale === 'zh'
-        ? 'iPhone Duo 独立指南：价格、上市时间、规格与 3D 模拟体验。'
-        : 'Independent iPhone Duo guide: prices, release date, specs and a 3D simulator.',
-  };
-}
-
-export function howToJsonLd(
-  name: string,
-  description: string,
-  steps: { name: string; text: string }[]
-) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'HowTo',
-    name,
-    description,
-    step: steps.map((step, index) => ({
-      '@type': 'HowToStep',
-      position: index + 1,
-      name: step.name,
-      text: step.text,
-    })),
-  };
-}
-
-export function webApplicationJsonLd(
-  locale: Language,
-  url: string,
-  description: string
-) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: locale === 'zh' ? 'iPhone Duo 3D 模拟器' : 'iPhone Duo 3D Simulator',
-    url,
-    applicationCategory: 'MultimediaApplication',
-    operatingSystem: 'Web browser',
-    isAccessibleForFree: true,
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-    description,
-    publisher: {
-      '@type': 'Organization',
-      name: siteName,
-      url: siteUrl,
-    },
+        ? 'iPhone Duo 独立指南：价格、上市时间与规格。'
+        : 'Independent iPhone Duo guide: prices, release date and specs.',
   };
 }
