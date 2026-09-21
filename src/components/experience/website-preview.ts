@@ -45,7 +45,15 @@ const STYLE_PROPS = [
   'max-height',
   'box-sizing',
   'margin',
+  'margin-top',
+  'margin-right',
+  'margin-bottom',
+  'margin-left',
   'padding',
+  'padding-top',
+  'padding-right',
+  'padding-bottom',
+  'padding-left',
   'border',
   'border-radius',
   'overflow',
@@ -99,6 +107,41 @@ function isHtmlElement(node: Node): node is HTMLElement {
 
 const CAPTURE_WIDTH = 1440;
 const CAPTURE_HEIGHT = 1012;
+
+// Desktop pages often sit in a max-width column. Map that column onto the
+// inner screen so landscape playback is filled and centered, not left-aligned.
+export function pageFitTransform(
+  left: number,
+  width: number,
+  canvasWidth = CAPTURE_WIDTH
+) {
+  if (width < canvasWidth * 0.42 || width >= canvasWidth * 0.88) return null;
+  const scale = canvasWidth / width;
+  return { x: -left * scale, y: 0, scale };
+}
+
+function mainColumn(doc: Document) {
+  let best: DOMRect | null = null;
+  for (const node of doc.body.querySelectorAll('*')) {
+    const rect = node.getBoundingClientRect();
+    if (rect.height < 120 || rect.bottom <= 40 || rect.top >= CAPTURE_HEIGHT)
+      continue;
+    const ratio = rect.width / CAPTURE_WIDTH;
+    if (ratio < 0.42 || ratio > 0.86) continue;
+    if (!best || rect.width * rect.height > best.width * best.height)
+      best = rect;
+  }
+  return best;
+}
+
+function fitPage(clone: HTMLElement, doc: Document) {
+  const column = mainColumn(doc);
+  const fit = column && pageFitTransform(column.left, column.width);
+  if (!fit) return;
+  clone.style.transformOrigin = '0 0';
+  clone.style.transform = `translate(${fit.x}px, ${fit.y}px) scale(${fit.scale})`;
+}
+
 // A rasterized SVG cannot reach the network, so every picture the capture keeps
 // has to travel back through our reader and land in the markup as a data URL.
 const MEDIA_LIMIT = 16;
@@ -433,7 +476,7 @@ export async function rasterizeWebsite(
   frame.setAttribute('sandbox', 'allow-same-origin');
   frame.setAttribute('aria-hidden', 'true');
   frame.tabIndex = -1;
-  frame.style.cssText = `position:fixed;left:0;top:0;width:${CAPTURE_WIDTH}px;height:${CAPTURE_HEIGHT}px;border:0;opacity:0.01;pointer-events:none;z-index:0;`;
+  frame.style.cssText = `position:fixed;left:0;top:0;width:${CAPTURE_WIDTH}px;min-width:${CAPTURE_WIDTH}px;max-width:${CAPTURE_WIDTH}px;height:${CAPTURE_HEIGHT}px;border:0;opacity:0.01;pointer-events:none;z-index:0;`;
   const loaded = new Promise<void>((resolve, reject) => {
     frame.onload = () => resolve();
     frame.onerror = () => reject(new Error('preview'));
@@ -462,6 +505,7 @@ export async function rasterizeWebsite(
     clone.style.height = `${CAPTURE_HEIGHT}px`;
     clone.style.margin = '0';
     clone.style.overflow = 'hidden';
+    fitPage(clone, doc);
     return await svgToFile(toXhtml(clone), signal);
   } finally {
     frame.remove();
