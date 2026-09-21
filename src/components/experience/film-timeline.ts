@@ -102,28 +102,41 @@ export type FilmCrop = {
   x: number;
   y: number;
 };
+// The portrait pose turns the device a quarter turn counter-clockwise, so
+// screen content turns the other way to stay upright for the viewer.
+const ROLLED_TURN = Math.PI / 2;
 export function fittedMediaRect(
   canvasWidth: number,
   canvasHeight: number,
   mediaWidth: number,
   mediaHeight: number,
-  crop: FilmCrop
+  crop: FilmCrop,
+  rolled = false
 ) {
-  const rotate =
-    canvasWidth > canvasHeight && mediaWidth > 0 && mediaHeight > mediaWidth;
-  const fittedWidth = rotate ? mediaHeight : mediaWidth;
-  const fittedHeight = rotate ? mediaWidth : mediaHeight;
+  // Measure the fit against the screen the viewer sees, not the panel texture:
+  // rolling the device swaps which panel edge runs across the view.
+  const viewWidth = rolled ? canvasHeight : canvasWidth;
+  const viewHeight = rolled ? canvasWidth : canvasHeight;
+  const sourceWidth = mediaWidth > 0 ? mediaWidth : viewWidth;
+  const sourceHeight = mediaHeight > 0 ? mediaHeight : viewHeight;
+  // A frame that no longer matches the screen gets bars rather than a deep
+  // crop, the way a phone letterboxes after it auto-rotates.
+  const matches = sourceWidth >= sourceHeight === viewWidth >= viewHeight;
   const scale =
-    (crop.fit === 'cover'
-      ? Math.max(canvasWidth / fittedWidth, canvasHeight / fittedHeight)
-      : Math.min(canvasWidth / fittedWidth, canvasHeight / fittedHeight)) *
+    (matches && crop.fit === 'cover'
+      ? Math.max(viewWidth / sourceWidth, viewHeight / sourceHeight)
+      : Math.min(viewWidth / sourceWidth, viewHeight / sourceHeight)) *
     crop.zoom;
-  const width = fittedWidth * scale;
-  const height = fittedHeight * scale;
+  const width = sourceWidth * scale;
+  const height = sourceHeight * scale;
+  const panX = (crop.x * viewWidth) / 2;
+  const panY = (crop.y * viewHeight) / 2;
   return {
-    rotate,
-    x: (canvasWidth - width) / 2 + (crop.x * canvasWidth) / 2,
-    y: (canvasHeight - height) / 2 + (crop.y * canvasHeight) / 2,
+    angle: rolled ? ROLLED_TURN : 0,
+    // Panning stays horizontal and vertical on screen, so a rolled device maps
+    // it back onto the panel axes.
+    centerX: canvasWidth / 2 + (rolled ? -panY : panX),
+    centerY: canvasHeight / 2 + (rolled ? panX : panY),
     width,
     height,
   };
@@ -134,35 +147,36 @@ export function drawFilmAsset(
   crop: FilmCrop,
   title: string,
   subtitle: string,
-  storyLabel = 'DUO / YOUR STORY'
+  storyLabel = 'DUO / YOUR STORY',
+  rolled = false
 ) {
   const { width, height } = context.canvas;
-  context.fillStyle = '#101820';
-  context.fillRect(0, 0, width, height);
   if (asset) {
     const rect = fittedMediaRect(
       width,
       height,
       asset.width,
       asset.height,
-      crop
+      crop,
+      rolled
     );
-    if (rect.rotate) {
-      context.save();
-      context.translate(rect.x + rect.width / 2, rect.y + rect.height / 2);
-      context.rotate(Math.PI / 2);
-      context.drawImage(
-        asset.source,
-        -rect.height / 2,
-        -rect.width / 2,
-        rect.height,
-        rect.width
-      );
-      context.restore();
-    } else
-      context.drawImage(asset.source, rect.x, rect.y, rect.width, rect.height);
+    context.fillStyle = '#000';
+    context.fillRect(0, 0, width, height);
+    context.save();
+    context.translate(rect.centerX, rect.centerY);
+    if (rect.angle) context.rotate(rect.angle);
+    context.drawImage(
+      asset.source,
+      -rect.width / 2,
+      -rect.height / 2,
+      rect.width,
+      rect.height
+    );
+    context.restore();
     return;
   }
+  context.fillStyle = '#101820';
+  context.fillRect(0, 0, width, height);
   const gradient = context.createLinearGradient(0, 0, width, height);
   gradient.addColorStop(0, '#113a48');
   gradient.addColorStop(0.5, '#487c7a');

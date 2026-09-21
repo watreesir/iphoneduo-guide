@@ -119,12 +119,61 @@ function publicFetchError(error: unknown) {
     : new Error('Unable to read this webpage.');
 }
 
-function collectHtml(
+type Limits = {
+  accept: string;
+  types: string[];
+  bytes: number;
+  range?: number;
+  timeout: number;
+  tooLarge: string;
+  unreadable: string;
+};
+type Payload = { body: Buffer; type: string };
+const PAGE: Limits = {
+  accept: 'text/html',
+  types: ['text/html'],
+  bytes: 1_500_000,
+  timeout: 6500,
+  tooLarge: 'Page is too large. Try a shorter page.',
+  unreadable:
+    'This page could not be read. Try a public article or upload screenshots.',
+};
+// Pictures and video posters the page shows, kept small enough to embed in a
+// single screen capture.
+const ASSET: Limits = {
+  accept: 'image/*',
+  types: ['image/'],
+  bytes: 4_000_000,
+  timeout: 6500,
+  tooLarge: 'This file is too large to show.',
+  unreadable: 'This file could not be read.',
+};
+// A poster-less video only needs its opening frame, so read the head of the
+// file instead of carrying the whole clip.
+const CLIP: Limits = {
+  accept: 'video/*',
+  types: ['video/'],
+  bytes: 1_600_000,
+  range: 1_500_000,
+  timeout: 6500,
+  tooLarge: 'This video is too large to show.',
+  unreadable: 'This video could not be read.',
+};
+// Clips that keep their index at the end cannot be decoded from the head alone.
+const WHOLE_CLIP: Limits = {
+  ...CLIP,
+  bytes: 6_000_000,
+  range: undefined,
+  timeout: 9000,
+};
+
+function collect(
   req: ClientRequest,
   res: IncomingMessage,
   url: URL,
+  limits: Limits,
   redirects: number,
-  resolve: (html: string) => void,
+  resolve: (payload: Payload) => void,
   reject: (error: Error) => void
 ) {
   if (
@@ -132,39 +181,64 @@ function collectHtml(
     res.headers.location
   ) {
     res.resume();
-    readWebsite(new URL(res.headers.location, url), redirects + 1).then(
+    readPublic(new URL(res.headers.location, url), limits, redirects + 1).then(
       resolve,
       reject
     );
     return;
   }
+  const type = (res.headers['content-type'] || '')
+    .split(';')[0]
+    .trim()
+    .toLowerCase();
   if (
-    res.statusCode !== 200 ||
-    !res.headers['content-type']?.includes('text/html')
+    ![200, 206].includes(res.statusCode || 0) ||
+    !limits.types.some((allowed) => type.startsWith(allowed))
   ) {
     res.resume();
-    reject(
-      new Error(
-        'This page could not be read. Try a public article or upload screenshots.'
-      )
-    );
+    reject(new Error(limits.unreadable));
     return;
   }
   const chunks: Buffer[] = [];
   let bytes = 0;
   res.on('data', (chunk: Buffer) => {
     bytes += chunk.length;
-    if (bytes > 1_500_000) {
-      req.destroy(new Error('Page is too large. Try a shorter page.'));
+    if (bytes > limits.bytes) {
+      req.destroy(new Error(limits.tooLarge));
       return;
     }
     chunks.push(chunk);
   });
-  res.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')));
+  res.on('end', () => resolve({ body: Buffer.concat(chunks), type }));
   res.on('error', reject);
 }
 
-export async function readWebsite(url: URL, redirects = 0): Promise<string> {
+export async function readWebsite(url: URL) {
+  const { body } = await readPublic(url, PAGE);
+  return body.toString('utf8');
+}
+
+export function readAsset(url: URL) {
+  return readPublic(url, ASSET);
+}
+
+export function readClip(url: URL, whole = false) {
+  return readPublic(url, whole ? WHOLE_CLIP : CLIP);
+}
+
+function headers(limits: Limits) {
+  return {
+    'User-Agent': 'DuoStudio/1.0 (public page preview)',
+    Accept: limits.accept,
+    ...(limits.range ? { Range: `bytes=0-${limits.range - 1}` } : {}),
+  };
+}
+
+async function readPublic(
+  url: URL,
+  limits: Limits,
+  redirects = 0
+): Promise<Payload> {
   if (
     url.protocol !== 'https:' ||
     url.username ||
@@ -185,7 +259,7 @@ export async function readWebsite(url: URL, redirects = 0): Promise<string> {
   const fakeIpOnly =
     records.length > 0 && records.every((r) => isFakeIp(r.address));
   if (fakeIpOnly && process.env.NODE_ENV === 'development')
-    return readThroughProxy(url, redirects);
+    return readThroughProxy(url, limits, redirects);
   if (!records.length || records.some((r) => !publicAddress(r.address)))
     throw new Error('This address is not supported.');
   return new Promise((resolve, reject) => {
@@ -194,18 +268,15 @@ export async function readWebsite(url: URL, redirects = 0): Promise<string> {
       {
         method: 'GET',
         family: 4,
-        headers: {
-          'User-Agent': 'DuoStudio/1.0 (public page preview)',
-          Accept: 'text/html',
-        },
+        headers: headers(limits),
         lookup: (_host, _options, callback) =>
           callback(null, records[0].address, 4),
       },
-      (res) => collectHtml(req, res, url, redirects, resolve, reject)
+      (res) => collect(req, res, url, limits, redirects, resolve, reject)
     );
     const timer = setTimeout(
       () => req.destroy(new Error('The website took too long to respond.')),
-      6500
+      limits.timeout
     );
     req.on('close', () => clearTimeout(timer));
     req.on('error', reject);
@@ -213,7 +284,11 @@ export async function readWebsite(url: URL, redirects = 0): Promise<string> {
   });
 }
 
-function readThroughProxy(url: URL, redirects: number): Promise<string> {
+function readThroughProxy(
+  url: URL,
+  limits: Limits,
+  redirects: number
+): Promise<Payload> {
   return new Promise((resolve, reject) => {
     const fail = (error: unknown) => reject(publicFetchError(error));
     void tlsThroughLocalProxy(url.hostname.toLowerCase()).then((socket) => {
@@ -223,18 +298,14 @@ function readThroughProxy(url: URL, redirects: number): Promise<string> {
           port: 443,
           path: `${url.pathname}${url.search}`,
           method: 'GET',
-          headers: {
-            'User-Agent': 'DuoStudio/1.0 (public page preview)',
-            Accept: 'text/html',
-            Host: url.hostname,
-          },
+          headers: { ...headers(limits), Host: url.hostname },
           createConnection: () => socket,
         },
-        (res) => collectHtml(req, res, url, redirects, resolve, fail)
+        (res) => collect(req, res, url, limits, redirects, resolve, fail)
       );
       const timer = setTimeout(
         () => req.destroy(new Error('The website took too long to respond.')),
-        6500
+        limits.timeout
       );
       req.on('close', () => clearTimeout(timer));
       req.on('error', fail);

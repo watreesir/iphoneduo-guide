@@ -34,17 +34,56 @@ describe('film choreography', () => {
     expect(filmFrame(4, 'loop')).toEqual(filmFrame(1, 'loop'));
     expect(filmFrame(1, 'loop').pose).toEqual(filmFrame(0, 'loop').pose);
   });
-  it('rotates portrait media onto the landscape inner screen', () => {
+  it('fills the screen when the media and the screen share an orientation', () => {
     const crop = { fit: 'cover' as const, zoom: 1, x: 0, y: 0 };
-    const inner = fittedMediaRect(1440, 1012, 1080, 1920, crop);
-    expect(inner.rotate).toBe(true);
-    expect(inner.height).toBeCloseTo(1012);
-    expect(inner.width).toBeGreaterThan(1440);
     const landscape = fittedMediaRect(1440, 1012, 1920, 1080, crop);
-    expect(landscape.rotate).toBe(false);
-    const outer = fittedMediaRect(720, 1012, 1920, 1080, crop);
-    expect(outer.rotate).toBe(false);
-    const outerPortrait = fittedMediaRect(720, 1012, 1080, 1920, crop);
-    expect(outerPortrait.rotate).toBe(false);
+    expect(landscape.angle).toBe(0);
+    expect(landscape.height).toBeCloseTo(1012);
+    expect(landscape.width).toBeGreaterThanOrEqual(1440);
+    const outer = fittedMediaRect(720, 1012, 1080, 1920, crop);
+    expect(outer.angle).toBe(0);
+    expect(outer.width).toBeGreaterThanOrEqual(720);
+  });
+  it('turns media upright and adds bars when the device rolls to portrait', () => {
+    const crop = { fit: 'cover' as const, zoom: 1, x: 0, y: 0 };
+    const rolled = fittedMediaRect(1440, 1012, 1920, 1080, crop, true);
+    // Upright for the viewer means a quarter turn back on the panel.
+    expect(rolled.angle).toBeCloseTo(Math.PI / 2);
+    // Landscape media spans the rolled screen width and leaves bars.
+    expect(rolled.width).toBeCloseTo(1012);
+    expect(rolled.height).toBeCloseTo(1012 * (1080 / 1920));
+    expect(rolled.height).toBeLessThan(1440);
+    expect(rolled.centerX).toBeCloseTo(720);
+    expect(rolled.centerY).toBeCloseTo(506);
+    // Portrait media matches the rolled screen again and fills it.
+    const portrait = fittedMediaRect(1440, 1012, 1080, 1920, crop, true);
+    expect(portrait.angle).toBeCloseTo(Math.PI / 2);
+    expect(portrait.width).toBeCloseTo(1012);
+    expect(portrait.height).toBeGreaterThanOrEqual(1440);
+  });
+  it('bars mismatched media even when the crop asks to fill', () => {
+    const fill = { fit: 'cover' as const, zoom: 1, x: 0, y: 0 };
+    const portraitOnLandscape = fittedMediaRect(1440, 1012, 1080, 1920, fill);
+    expect(portraitOnLandscape.height).toBeCloseTo(1012);
+    expect(portraitOnLandscape.width).toBeLessThan(1440);
+    const zoomed = fittedMediaRect(
+      1440,
+      1012,
+      1080,
+      1920,
+      { ...fill, zoom: 2 },
+      false
+    );
+    expect(zoomed.height).toBeCloseTo(2024);
+  });
+  it('pans along the screen axes after the device rolls', () => {
+    const crop = { fit: 'cover' as const, zoom: 1, x: 0.5, y: 0 };
+    const flat = fittedMediaRect(1440, 1012, 1920, 1080, crop);
+    expect(flat.centerX).toBeCloseTo(720 + 360);
+    expect(flat.centerY).toBeCloseTo(506);
+    // Horizontal panning on a rolled screen travels along the panel height.
+    const rolled = fittedMediaRect(1440, 1012, 1920, 1080, crop, true);
+    expect(rolled.centerX).toBeCloseTo(720);
+    expect(rolled.centerY).toBeCloseTo(506 + 253);
   });
 });

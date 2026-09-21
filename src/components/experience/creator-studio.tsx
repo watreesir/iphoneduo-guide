@@ -29,6 +29,9 @@ import { rasterizeWebsite } from './website-preview';
 import '@/styles/creator-studio.css';
 
 const defaultCrop: FilmCrop = { fit: 'cover', zoom: 1, x: 0, y: 0 };
+// Viewer scene for each film shot. Scene 2 holds the device a quarter turn over.
+const filmViews = [0, 0, 1, 2, 4, 0];
+const ROLLED_VIEW = 2;
 const MAX_ASSETS = 12;
 type Shot = FilmCrop & { assetId?: string };
 function cleanupAsset(asset: FilmAsset) {
@@ -232,6 +235,8 @@ export function CreatorStudio({
     : { shot, pose: filmPoses[shot] };
   const activeShot =
     integrated && running ? [3, 0, 1, 2, 4, 3][frame.shot] : frame.shot;
+  const view = integrated && !running ? shot : filmViews[frame.shot];
+  const rolled = view === ROLLED_VIEW;
   const selected = shots[shot];
   const mediaIds =
     template === 'reveal'
@@ -312,7 +317,8 @@ export function CreatorStudio({
                 ? '展开，发现你的故事。'
                 : t('Open to find your story.')
               : subtitle,
-            t('DUO / YOUR STORY')
+            t('DUO / YOUR STORY'),
+            rolled
           );
       }
       if (liveMedia) raf = requestAnimationFrame(draw);
@@ -324,6 +330,7 @@ export function CreatorStudio({
     assets,
     shots,
     activeShot,
+    rolled,
     template,
     title,
     subtitle,
@@ -674,7 +681,7 @@ export function CreatorStudio({
             {canvases && !failed && (
               <ReferenceCanvas
                 ref={viewer}
-                view={[0, 0, 1, 2, 4, 0][activeShot]}
+                view={view}
                 fold={frame.pose.angle / 180}
                 playing={running && visible}
                 mediaVersion={JSON.stringify([
@@ -1122,10 +1129,7 @@ export function CreatorStudio({
             view: shot,
             onView: setShot,
             playback: running
-              ? {
-                  view: [0, 0, 1, 2, 4, 0][frame.shot],
-                  fold: frame.pose.angle / 180,
-                }
+              ? { view, fold: frame.pose.angle / 180 }
               : undefined,
             onReady,
             onFailure,
