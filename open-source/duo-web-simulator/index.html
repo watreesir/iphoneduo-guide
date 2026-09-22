@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore seven poses of an original, procedural foldable phone. A Three.js learning project by iPhone Duo Guide, available under MIT." />
+    <meta name="theme-color" content="#f3f2ed" />
+    <title>Duo Web Simulator — Open-source foldable phone viewer</title>
+  </head>
+  <body>
+    <a class="skip" href="#controls">Skip to controls</a>
+    <header class="masthead">
+      <a class="brand" href="https://iphoneduo.io/experience?utm_source=duo-web-simulator&amp;utm_medium=referral&amp;utm_campaign=open_source&amp;utm_content=brand"><span class="brand-mark" aria-hidden="true">◧</span> DUO <span>WEB SIMULATOR</span></a>
+      <a class="source-link" href="https://github.com/watreesir/duo-web-simulator">Source on GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <section class="viewer" aria-labelledby="pose-title">
+        <div class="intro">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN SOURCE · THREE.JS · MIT</p>
+          <h1>A different<br />point of view.</h1>
+          <p class="lede">One foldable. Seven perspectives.<br />Explore the geometry. Make it your own.</p>
+        </div>
+        <div id="stage" data-testid="viewer-stage" class="stage" data-ready="false">
+          <canvas id="canvas" data-testid="viewer-canvas" tabindex="0" aria-label="3D phone. Drag to rotate; use the controls below to change the pose or fold angle."></canvas>
+          <p id="loading" class="loading" role="status">Preparing the view…</p>
+          <div id="fallback" class="fallback" hidden>
+            <span aria-hidden="true">◫</span><h2>3D is unavailable here</h2>
+            <p>Try a browser with WebGL 2 enabled. The pose descriptions, source code and guide remain available below.</p>
+          </div>
+          <p class="drag-hint" id="drag-hint"><span aria-hidden="true">↔</span> Drag to explore · scroll to zoom</p>
+        </div>
+        <div class="pose-caption" aria-live="polite" aria-atomic="true">
+          <span id="pose-number">01 / 07</span>
+          <div><h2 id="pose-title">The unfolding</h2><p id="pose-description">A continuous canvas, built from two halves and one hinge.</p></div>
+        </div>
+        <div class="model-note">ORIGINAL CONCEPT MODEL<br /><span>Illustrative geometry · not a device measurement</span></div>
+      </section>
+      <section id="controls" class="controls" aria-label="Viewer controls">
+        <fieldset id="poses" class="poses" aria-label="Seven phone poses"></fieldset>
+        <div class="settings">
+          <div class="fold-control"><label for="fold">Fold angle <output id="fold-value" for="fold">150°</output></label><input id="fold" data-testid="fold-angle" type="range" min="0" max="180" value="150" step="1" /><div class="range-labels"><span>Closed</span><span>Open</span></div></div>
+          <fieldset class="finishes"><legend>Finish</legend><button type="button" class="swatch silver" data-finish="silver" aria-label="Silver finish" aria-pressed="true"></button><button type="button" class="swatch ink" data-finish="ink" aria-label="Ink finish" aria-pressed="false"></button><button type="button" class="swatch sand" data-finish="sand" aria-label="Sand finish" aria-pressed="false"></button></fieldset>
+          <div class="actions"><button id="reset" data-testid="reset-view" type="button">Reset view <span aria-hidden="true">↺</span></button><button id="capture" data-testid="capture-png" type="button">Save PNG <span aria-hidden="true">↓</span></button></div>
+        </div>
+        <p id="notice" class="notice" role="status"></p>
+      </section>
+      <section class="colophon" aria-label="About this project">
+        <div><p class="eyebrow">BUILT TO BE OPENED</p><h2>Explore it. Understand it. Build on it.</h2><p>A small, self-contained Three.js project by <a href="https://iphoneduo.io/?utm_source=duo-web-simulator&amp;utm_medium=referral&amp;utm_campaign=open_source&amp;utm_content=about">iPhone Duo Guide</a>. The model, screen art and controls are original. No account, API key, Apple assets or background analytics.</p></div>
+        <div class="resource-links"><a href="https://github.com/watreesir/duo-web-simulator">Read the code <span>MIT licensed ↗</span></a><a href="https://iphoneduo.io/size-comparison?utm_source=duo-web-simulator&amp;utm_medium=referral&amp;utm_campaign=open_source&amp;utm_content=screen_geometry">Compare screen proportions <span>Geometry and method ↗</span></a><a href="https://iphoneduo.io/experience?utm_source=duo-web-simulator&amp;utm_medium=referral&amp;utm_campaign=open_source&amp;utm_content=full_experience">Explore Duo Studio <span>Separate site experience ↗</span></a></div>
+      </section>
+    </main>
+    <footer><span>Independent project. Not affiliated with or endorsed by Apple.</span><span>Concept viewer · not iOS or a hardware test</span></footer>
+    <noscript><p class="noscript">JavaScript is required for the interactive viewer. Read the <a href="https://github.com/watreesir/duo-web-simulator">source and setup guide on GitHub</a>.</p></noscript>
+    <script type="module" src="/src/app.ts"></script>
+  </body>
+</html>

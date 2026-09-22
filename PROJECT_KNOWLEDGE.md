@@ -1,5 +1,11 @@
 # 项目知识与本轮改动报告
 
+## 2026-09-22：七姿态独立开源版
+
+用户确认七姿态导览与 MIT，并授权实现、审核测试、公开仓库和主站上线。本轮新写原创程序化模型、屏幕图案和 Three.js 控件，独立目录为 `open-source/duo-web-simulator/`，公开仓库为 `watreesir/duo-web-simulator`。主站六语 `/experience` 增加源码及同源演示入口；Apple 资源版原导览保留且不在公开范围内。独立演示不进入 sitemap，原 102 个可索引 URL 和核心 SEO 元数据保持。
+
+实际实施、测试、发布证据和统计边界见 [OPEN-SOURCE-RELEASE-2026-09-22.zh.md](docs/OPEN-SOURCE-RELEASE-2026-09-22.zh.md)。历史经验及规则核验见 [GitHub 增长方案](docs/GITHUB-OPEN-SOURCE-GROWTH-PLAN-2026-09-22.zh.md)。本地 84 项单元测试、38 项主站 E2E、3 项独立版综合 E2E 均通过；线上结果以实施记录最终补记为准。开源增长仍需后续数据验证，不承诺排名、收录或 DR 增长。
+
 ## 2026-09-16：第一批英文 SEO 内容扩展
 
 ### 目标与当前状态

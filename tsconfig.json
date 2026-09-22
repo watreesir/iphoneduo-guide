@@ -35,5 +35,5 @@
     ".next-production-e2e/types/**/*.ts",
     ".next-production-e2e/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules", "starter-archive"]
+  "exclude": ["node_modules", "starter-archive", "open-source"]
 }

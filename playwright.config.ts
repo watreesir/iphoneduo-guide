@@ -11,6 +11,7 @@ export default defineConfig({
     'experience.spec.ts',
     'creator.spec.ts',
     'reference.spec.ts',
+    'open-source.spec.ts',
   ],
   workers: 1,
   retries: 0,

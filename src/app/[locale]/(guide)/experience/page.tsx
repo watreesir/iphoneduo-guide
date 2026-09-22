@@ -1,6 +1,7 @@
 import { getText } from '@/lib/guide/locales/server';
 import Link from 'next/link';
 import { Experience } from '@/components/experience/experience';
+import { OpenSourceLinks } from '@/components/experience/open-source-links';
 import { sources } from '@/lib/guide/product';
 import { localPath, pageMetadata, type Language } from '@/lib/guide/site';
 import '@/styles/experience.css';
@@ -71,6 +72,7 @@ export default async function Page({ params }: Props) {
   return (
     <main id="main" className="experience-page">
       <Experience locale={locale} />
+      <OpenSourceLinks locale={locale} />
       <section
         className="experience-about"
         id="experience-about"

@@ -1,7 +1,7 @@
 # iPhone Duo public-site acceptance (2026-09-10)
 
 The default Playwright suite runs `guide.spec.ts`, `experience.spec.ts`,
-`creator.spec.ts` and `reference.spec.ts`.
+`creator.spec.ts`, `reference.spec.ts` and `open-source.spec.ts`.
 The previous SaaS tests remain as starter references and are not applicable to
 the public content site.
 
@@ -336,3 +336,7 @@ These flows should be added after their dependencies are made deterministic:
 - 上述英文先行阶段的 20 个 404 预期已由真实译文的 200、自 canonical、六语互链与 x-default 检查替代；未知页面仍保留原有 404 测试。
 - 站内搜索能进入各语言容量页；语言菜单保留当前文章；六语尺寸工具的比例、方向切换均改变结果；24 个新文章语言版本均检查移动端溢出。
 - `scripts/verify-content-expansion-build.py` 更新为 102 个真实公开 URL，检查 20 个译文源文件、章节与组件完整性，保留原有英文元数据和内部链接检查。
+
+## Independent open-source viewer (2026-09-22)
+
+`specs/open-source.spec.ts` checks all six source/demo entry links, navigation when analytics is unavailable, the hosted demo noindex boundary and sitemap exclusion. The separate `open-source/duo-web-simulator/tests/viewer.spec.ts` covers seven rendered poses, folding, reset, finish, real PNG export, keyboard/orbit interaction, mobile overflow, no network telemetry in the standalone build, and WebGL fallback.

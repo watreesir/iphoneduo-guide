@@ -899,3 +899,46 @@ body:has(.experience-page) > .site-footer {
   cursor: pointer;
   padding: 10px 0;
 }
+
+.experience-open-source {
+  max-width: 1120px;
+  margin: 40px auto 0;
+  padding: 28px 32px;
+  border-block: 1px solid #cdd8d0;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.experience-open-source h2 {
+  font-size: 21px;
+  margin: 8px 0 12px;
+}
+.experience-open-source p:not(.eyebrow) {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #596c63;
+  max-width: 660px;
+}
+.experience-open-source nav {
+  display: grid;
+  gap: 16px;
+  min-width: 190px;
+  flex-shrink: 0;
+}
+.experience-open-source a {
+  font-size: 12px;
+  color: #235545;
+  text-underline-offset: 4px;
+}
+.experience-open-source a span {
+  margin-inline-start: 5px;
+}
+@media (max-width: 760px) {
+  .experience-open-source {
+    margin: 24px 20px 0;
+    padding: 24px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+}
