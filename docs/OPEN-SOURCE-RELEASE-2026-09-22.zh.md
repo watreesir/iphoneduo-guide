@@ -5,7 +5,7 @@
 ## 交付范围
 
 - 用户确认：默认七姿态导览；MIT，允许修改、商用及搭建类似工具；自动 review、测试、创建公开仓库、推送与部署。不包含向外部社区发帖。
-- 公开项目：[watreesir/duo-web-simulator](https://github.com/watreesir/duo-web-simulator)。首版独立源码提交 `101e42d`。
+- 公开项目：[watreesir/duo-web-simulator](https://github.com/watreesir/duo-web-simulator)。首版独立源码提交 `101e42d`，测试稳定性维护提交 `2ddaa05`。
 - 同源演示地址：`https://iphoneduo.io/open-source/duo-viewer/index.html`。
 - 本地源码：[open-source/duo-web-simulator](../open-source/duo-web-simulator/README.md)。Three.js + TypeScript + Vite；不依赖主站的 Next.js、商业模板、API 或环境变量。
 - 七种姿态：展开、横屏、竖屏、闭合、坐姿、站立、细节；支持 0–180° 开合、自由旋转、缩放、三种机框配色与透明 PNG 导出。
@@ -84,6 +84,8 @@
 - GitHub 公开仓库 `watreesir/duo-web-simulator`，默认分支 `main`、MIT、7 个相关 topics，homepage 指向同源演示。发布的文件树与本地白名单一致；未启用 Pages。
 - [v1.0.0](https://github.com/watreesir/duo-web-simulator/releases/tag/v1.0.0) 于 2026-09-22 05:56:03 UTC 发布，非草稿、非预发行，指向 `101e42d3c392e04e24f7829d5c31ffb0b687ca25`。
 - [GitHub Actions](https://github.com/watreesir/duo-web-simulator/actions/runs/35691864596) 对该提交的独立安装、构建及浏览器测试全部通过。
+- 随后的 v1.0.0 标签复跑在软件 WebGL 环境中耗尽首个综合测试默认 30 秒：七姿态截图阶段已完成，尚未完成导出点击。给该综合用例设定 90 秒总预算，保留全部断言；没有改运行代码。维护提交 `2ddaa05` 的 [CI](https://github.com/watreesir/duo-web-simulator/actions/runs/35693000076) 已通过，本地 3 项复测也通过（26.7 秒）。最新维护版为 [v1.0.1](https://github.com/watreesir/duo-web-simulator/releases/tag/v1.0.1)。
+- v1.0.1 重新构建的 JS/CSS 与已验收的线上产物逐字节一致；区别仅为 package/lockfile 版本和测试总时限。保留 v1.0.0 历史标签，未移动或重写已发布的版本。
 - 主站实现提交 `b09d3ad`，部署修正提交 `9b951cd`，均已推送私有主站仓库 `main`。已验收的生产部署为 `dpl_6vycpviFgmNN1dGB2jTfmd4m4gd1`，`https://iphoneduo-guide-3iu92hu7o-watreesirs-projects.vercel.app`，生产域名 `iphoneduo.io` 与 `www.iphoneduo.io` 已绑定。此后文档归档提交不改运行代码或产物。
 - 真实 HTTPS 演示上 3 项综合浏览器验收全部通过（20.7 秒）；包括七姿态、开合与配色、PNG、键盘/拖动、移动端及 WebGL 回退。
 - 原主站导览实际渲染、铰链位置改变成功；中文主站入口 → 开源演示 → 屏幕尺寸说明完整走通，页面 JS 错误为 0。源码链接和 noindex 均正确。见 [线上流程结果](./evidence/open-source-2026-09-22/live-smoke.json)、[演示截图](./evidence/open-source-2026-09-22/live-demo.png)、[主站入口截图](./evidence/open-source-2026-09-22/live-main-entry.png)。

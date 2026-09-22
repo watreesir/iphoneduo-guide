@@ -1,6 +1,6 @@
 {
   "name": "duo-web-simulator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "An independent, open-source seven-pose foldable phone viewer built with Three.js.",

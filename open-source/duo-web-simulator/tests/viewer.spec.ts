@@ -4,6 +4,8 @@ import { expect, test } from '@playwright/test';
 test('seven poses drive the renderer, fold and reset; export is a real PNG', async ({
   page,
 }, testInfo) => {
+  // Seven full-size captures are expensive on CI's software WebGL renderer.
+  test.setTimeout(90_000);
   const errors: string[] = [];
   const origins = new Set<string>();
   page.on('pageerror', (error) => errors.push(error.message));
