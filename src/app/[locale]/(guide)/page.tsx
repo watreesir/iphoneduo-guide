@@ -1,12 +1,15 @@
-import { getText } from '@/lib/guide/locales/server';
+import { notFound } from 'next/navigation';
 import { Home } from '@/components/guide/home';
-import { pageMetadata, type Language } from '@/lib/guide/site';
+import { getText } from '@/lib/guide/locales/server';
+import { isLanguage } from '@/lib/guide/locales/config';
+import { pageMetadata } from '@/lib/guide/site';
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!isLanguage(locale)) notFound();
   const t = getText(locale);
 
   return pageMetadata(
@@ -25,8 +28,12 @@ export async function generateMetadata({
 export default async function Page({
   params,
 }: {
-  params: Promise<{ locale: Language }>;
+  params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  // Dotted probes such as /sitemap_index.xml skip locale middleware and
+  // match this page. notFound() must happen before Home renders; a throw
+  // there becomes HTTP 500 in production.
+  if (!isLanguage(locale)) notFound();
   return <Home locale={locale} />;
 }
