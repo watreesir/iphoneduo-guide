@@ -18,6 +18,7 @@
       "!public/experience/viewer/vendor",
       "!public/experience/viewer/assets",
       "!public/open-source/duo-viewer",
+      "!public/naver5e5758798b06fed408556b5c9c2592e3.html",
       "!open-source/duo-web-simulator/node_modules",
       "!open-source/duo-web-simulator/dist",
       "!open-source/duo-web-simulator/test-results",
