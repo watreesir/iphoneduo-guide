@@ -1,0 +1,1739 @@
+{
+  "queried_at": "2026-09-22T05:54:18.166887+00:00",
+  "pages": {
+    "https://iphoneduo.io/": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/",
+      "title": "iPhone Duo: Prices, Release Date & Interactive 3D Demo",
+      "description": "Compare iPhone Duo prices in Hong Kong, China, the US and UK. Check preorder dates, explore specs and try our independent interactive 3D demo.",
+      "canonical": "https://iphoneduo.io",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/zh": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh",
+      "title": "iPhone Duo：各地价格、上市时间与 3D 在线体验",
+      "description": "查看 iPhone Duo 国行、香港、美国与英国各容量价格，了解预购时间、地区购买条件与规格，并试用本站独立制作的 3D 互动体验。",
+      "canonical": "https://iphoneduo.io/zh",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/es": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es",
+      "title": "iPhone Duo: precio, fecha de lanzamiento y demo 3D",
+      "description": "Compara los precios del iPhone Duo en Hong Kong, China, EE. UU. y Reino Unido. Consulta las reservas y especificaciones y prueba nuestra demo 3D independiente.",
+      "canonical": "https://iphoneduo.io/es",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/ru": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru",
+      "title": "iPhone Duo: цены, дата выхода и интерактивная 3D-демонстрация",
+      "description": "Сравните цены iPhone Duo в Гонконге, Китае, США и Великобритании. Узнайте даты предзаказа, изучите характеристики и попробуйте независимую 3D-демонстрацию.",
+      "canonical": "https://iphoneduo.io/ru",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/ko": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko",
+      "title": "iPhone Duo: 가격, 출시일 및 인터랙티브 3D 체험",
+      "description": "홍콩, 중국, 미국, 영국의 iPhone Duo 가격을 비교하세요. 사전 주문일과 사양을 확인하고 독립적으로 제작한 3D 데모를 체험해 보세요.",
+      "canonical": "https://iphoneduo.io/ko",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/ja": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja",
+      "title": "iPhone Duo：価格・発売日・インタラクティブ3D体験",
+      "description": "香港、中国、米国、英国のiPhone Duo価格を比較。予約日や仕様を確認し、独立制作の3Dデモを体験できます。",
+      "canonical": "https://iphoneduo.io/ja",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io",
+        "zh-CN": "https://iphoneduo.io/zh",
+        "es": "https://iphoneduo.io/es",
+        "ru": "https://iphoneduo.io/ru",
+        "ko": "https://iphoneduo.io/ko",
+        "ja": "https://iphoneduo.io/ja",
+        "x-default": "https://iphoneduo.io"
+      }
+    },
+    "https://iphoneduo.io/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/news",
+      "title": "News & analysis",
+      "description": "The announcement, explained — with sources and context.",
+      "canonical": "https://iphoneduo.io/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/zh/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/news",
+      "title": "新闻与解读",
+      "description": "梳理发布会信息，同时保留来源和必要的上下文。",
+      "canonical": "https://iphoneduo.io/zh/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/es/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/news",
+      "title": "Noticias y análisis",
+      "description": "Las claves del anuncio, con fuentes y contexto.",
+      "canonical": "https://iphoneduo.io/es/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/ru/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/news",
+      "title": "Новости и разборы",
+      "description": "Разбираем анонс с источниками и контекстом.",
+      "canonical": "https://iphoneduo.io/ru/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/ko/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/news",
+      "title": "소식과 해설",
+      "description": "발표 내용을 출처와 배경 설명과 함께 정리합니다.",
+      "canonical": "https://iphoneduo.io/ko/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/ja/news": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/news",
+      "title": "ニュースと解説",
+      "description": "発表内容を、出典と背景を添えて解説します。",
+      "canonical": "https://iphoneduo.io/ja/news",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news",
+        "zh-CN": "https://iphoneduo.io/zh/news",
+        "es": "https://iphoneduo.io/es/news",
+        "ru": "https://iphoneduo.io/ru/news",
+        "ko": "https://iphoneduo.io/ko/news",
+        "ja": "https://iphoneduo.io/ja/news",
+        "x-default": "https://iphoneduo.io/news"
+      }
+    },
+    "https://iphoneduo.io/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/experience",
+      "title": "iPhone Duo 3D Simulator & Interactive Demo | Duo Studio",
+      "description": "Explore seven iPhone Duo 3D views, drag to fold and rotate, and turn your photos or videos into a film. Try the interactive phone simulator too.",
+      "canonical": "https://iphoneduo.io/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/zh/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/experience",
+      "title": "iPhone Duo 3D 模拟器与在线互动体验 | Duo Studio",
+      "description": "近距离探索 iPhone Duo 的七种 3D 姿态，拖动折叠与旋转，上传照片或视频制作自己的影片，再打开可操作的手机模拟器。",
+      "canonical": "https://iphoneduo.io/zh/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/es/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/experience",
+      "title": "Simulador 3D y demo interactiva de iPhone Duo | Duo Studio",
+      "description": "Explora siete vistas 3D del iPhone Duo, arrastra para plegarlo y girarlo y crea un vídeo con tus fotos o clips. Prueba también el simulador interactivo.",
+      "canonical": "https://iphoneduo.io/es/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/ru/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/experience",
+      "title": "3D-симулятор и интерактивная демонстрация iPhone Duo | Duo Studio",
+      "description": "Изучите семь 3D-ракурсов iPhone Duo, складывайте и вращайте его, создавайте видео из своих фото и роликов. Попробуйте интерактивный симулятор телефона.",
+      "canonical": "https://iphoneduo.io/ru/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/ko/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/experience",
+      "title": "iPhone Duo 3D 시뮬레이터 및 온라인 체험 | Duo Studio",
+      "description": "iPhone Duo의 일곱 가지 3D 모습을 살펴보고 드래그하여 접거나 회전하세요. 사진과 동영상으로 영상을 만들고 휴대폰 시뮬레이터도 체험할 수 있습니다.",
+      "canonical": "https://iphoneduo.io/ko/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/ja/experience": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/experience",
+      "title": "iPhone Duo 3Dシミュレーター・オンライン体験 | Duo Studio",
+      "description": "iPhone Duoの7つの3Dビューを、ドラッグして開閉・回転。写真や動画から映像を作り、操作できるスマートフォンシミュレーターも試せます。",
+      "canonical": "https://iphoneduo.io/ja/experience",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/experience",
+        "zh-CN": "https://iphoneduo.io/zh/experience",
+        "es": "https://iphoneduo.io/es/experience",
+        "ru": "https://iphoneduo.io/ru/experience",
+        "ko": "https://iphoneduo.io/ko/experience",
+        "ja": "https://iphoneduo.io/ja/experience",
+        "x-default": "https://iphoneduo.io/experience"
+      }
+    },
+    "https://iphoneduo.io/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/about",
+      "title": "About iPhone Duo Guide",
+      "description": "An independent reference for Apple’s first foldable iPhone.",
+      "canonical": "https://iphoneduo.io/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/zh/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/about",
+      "title": "关于 iPhone Duo Guide",
+      "description": "一个围绕苹果首款折叠屏 iPhone 的独立信息网站。",
+      "canonical": "https://iphoneduo.io/zh/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/es/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/about",
+      "title": "Acerca de iPhone Duo Guide",
+      "description": "Una guía independiente sobre el primer iPhone plegable de Apple.",
+      "canonical": "https://iphoneduo.io/es/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/ru/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/about",
+      "title": "О сайте iPhone Duo Guide",
+      "description": "Независимый справочник о первом складном iPhone от Apple.",
+      "canonical": "https://iphoneduo.io/ru/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/ko/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/about",
+      "title": "iPhone Duo Guide 소개",
+      "description": "Apple의 첫 폴더블 iPhone을 다루는 독립 정보 사이트입니다.",
+      "canonical": "https://iphoneduo.io/ko/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/ja/about": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/about",
+      "title": "iPhone Duo Guideについて",
+      "description": "Apple初の折りたたみiPhoneを扱う、独立した情報サイトです。",
+      "canonical": "https://iphoneduo.io/ja/about",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/about",
+        "zh-CN": "https://iphoneduo.io/zh/about",
+        "es": "https://iphoneduo.io/es/about",
+        "ru": "https://iphoneduo.io/ru/about",
+        "ko": "https://iphoneduo.io/ko/about",
+        "ja": "https://iphoneduo.io/ja/about",
+        "x-default": "https://iphoneduo.io/about"
+      }
+    },
+    "https://iphoneduo.io/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/buying-guide",
+      "title": "Should you buy iPhone Duo? What to check before October",
+      "description": "A buying checklist grounded in the announced hardware: eSIM support, screen size, storage, Pencil timing and ownership costs.",
+      "canonical": "https://iphoneduo.io/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/zh/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/buying-guide",
+      "title": "iPhone Duo 值得买吗？10 月预购前的检查清单",
+      "description": "结合已公布硬件与上市安排，检查运营商 eSIM 支持、便携性、容量、手写笔上线时间和实际购买成本。",
+      "canonical": "https://iphoneduo.io/zh/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/es/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/buying-guide",
+      "title": "¿Comprar el iPhone Duo? Qué comprobar antes de reservar",
+      "description": "Guía de compra basada en el hardware anunciado: eSIM, pantallas, capacidad, compatibilidad futura con Pencil y coste total.",
+      "canonical": "https://iphoneduo.io/es/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/ru/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/buying-guide",
+      "title": "Стоит ли покупать iPhone Duo: что проверить до предзаказа",
+      "description": "Руководство по выбору на основе анонса: eSIM, размер экранов, память, сроки поддержки Pencil и полная стоимость.",
+      "canonical": "https://iphoneduo.io/ru/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/ko/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/buying-guide",
+      "title": "iPhone Duo 살까? 사전 주문 전 확인할 구매 가이드",
+      "description": "공개된 사양을 바탕으로 eSIM, 화면 크기, 저장 용량, Pencil 지원 시기와 총비용을 점검합니다.",
+      "canonical": "https://iphoneduo.io/ko/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/ja/buying-guide": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/buying-guide",
+      "title": "iPhone Duoは買うべき？予約前に確認したいこと",
+      "description": "発表済みの仕様に基づく購入ガイド。eSIM、画面サイズ、容量、Pencil対応時期、総費用を確認します。",
+      "canonical": "https://iphoneduo.io/ja/buying-guide",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/buying-guide",
+        "zh-CN": "https://iphoneduo.io/zh/buying-guide",
+        "es": "https://iphoneduo.io/es/buying-guide",
+        "ru": "https://iphoneduo.io/ru/buying-guide",
+        "ko": "https://iphoneduo.io/ko/buying-guide",
+        "ja": "https://iphoneduo.io/ja/buying-guide",
+        "x-default": "https://iphoneduo.io/buying-guide"
+      }
+    },
+    "https://iphoneduo.io/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/editorial-policy",
+      "title": "Editorial policy",
+      "description": "How we handle sources, uncertainty, updates and commercial relationships.",
+      "canonical": "https://iphoneduo.io/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/zh/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/editorial-policy",
+      "title": "编辑准则",
+      "description": "本站如何处理来源、不确定信息、内容更新与商业关系。",
+      "canonical": "https://iphoneduo.io/zh/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/es/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/editorial-policy",
+      "title": "Política editorial",
+      "description": "Cómo tratamos las fuentes, la incertidumbre, las actualizaciones y las relaciones comerciales.",
+      "canonical": "https://iphoneduo.io/es/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/ru/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/editorial-policy",
+      "title": "Редакционная политика",
+      "description": "Как мы работаем с источниками, непроверенными данными, обновлениями и коммерческими отношениями.",
+      "canonical": "https://iphoneduo.io/ru/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/ko/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/editorial-policy",
+      "title": "편집 원칙",
+      "description": "출처, 미확인 정보, 업데이트와 정정, 상업적 관계를 다루는 원칙입니다.",
+      "canonical": "https://iphoneduo.io/ko/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/ja/editorial-policy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/editorial-policy",
+      "title": "編集方針",
+      "description": "情報源、未確認情報、更新・訂正、商業的な関係の扱いについて。",
+      "canonical": "https://iphoneduo.io/ja/editorial-policy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/editorial-policy",
+        "zh-CN": "https://iphoneduo.io/zh/editorial-policy",
+        "es": "https://iphoneduo.io/es/editorial-policy",
+        "ru": "https://iphoneduo.io/ru/editorial-policy",
+        "ko": "https://iphoneduo.io/ko/editorial-policy",
+        "ja": "https://iphoneduo.io/ja/editorial-policy",
+        "x-default": "https://iphoneduo.io/editorial-policy"
+      }
+    },
+    "https://iphoneduo.io/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/hong-kong-vs-china",
+      "title": "iPhone Duo Hong Kong vs China: eSIM & Buying Checklist",
+      "description": "Where you buy, where you use the phone and where your number comes from are three different decisions. Check all three before comparing prices.",
+      "canonical": "https://iphoneduo.io/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/zh/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/hong-kong-vs-china",
+      "title": "iPhone Duo 港版与国行怎么选：eSIM 与购买清单",
+      "description": "购买地区、使用地区和号码所属地区是三件不同的事。先核对这三项，再比较价格。",
+      "canonical": "https://iphoneduo.io/zh/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/es/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/hong-kong-vs-china",
+      "title": "iPhone Duo de Hong Kong o China continental: eSIM y compra",
+      "description": "El lugar de compra, el lugar de uso y la región de tu número son decisiones distintas. Comprueba las tres antes de comparar precios.",
+      "canonical": "https://iphoneduo.io/es/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/ru/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/hong-kong-vs-china",
+      "title": "iPhone Duo из Гонконга или материкового Китая: eSIM и покупка",
+      "description": "Где купить телефон, где им пользоваться и к какому региону относится номер — три разных вопроса. Разберитесь с ними до сравнения цен.",
+      "canonical": "https://iphoneduo.io/ru/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/ko/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/hong-kong-vs-china",
+      "title": "iPhone Duo 홍콩판·중국 본토판 비교: eSIM과 구매 확인 사항",
+      "description": "구매 지역, 사용 지역, 전화번호의 지역은 서로 다릅니다. 가격을 비교하기 전에 세 가지를 먼저 확인하세요.",
+      "canonical": "https://iphoneduo.io/ko/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/ja/hong-kong-vs-china": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/hong-kong-vs-china",
+      "title": "iPhone Duoの香港版と中国本土版を比較：eSIMと購入前の確認",
+      "description": "購入する地域、使う地域、電話番号の地域は別々の条件です。価格を比べる前に、この3点を確認しましょう。",
+      "canonical": "https://iphoneduo.io/ja/hong-kong-vs-china",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/hong-kong-vs-china",
+        "zh-CN": "https://iphoneduo.io/zh/hong-kong-vs-china",
+        "es": "https://iphoneduo.io/es/hong-kong-vs-china",
+        "ru": "https://iphoneduo.io/ru/hong-kong-vs-china",
+        "ko": "https://iphoneduo.io/ko/hong-kong-vs-china",
+        "ja": "https://iphoneduo.io/ja/hong-kong-vs-china",
+        "x-default": "https://iphoneduo.io/hong-kong-vs-china"
+      }
+    },
+    "https://iphoneduo.io/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/make-iphone-duo-animation",
+      "title": "How to Make an iPhone Duo Folding Animation",
+      "description": "Use your own media in the browser, choose a folding sequence and export a short film. This walkthrough uses the creative tools already available in Duo Studio.",
+      "canonical": "https://iphoneduo.io/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/zh/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+      "title": "如何制作 iPhone Duo 折叠动画：素材导入、预览与导出",
+      "description": "在浏览器中使用自己的素材，选择折叠编排并导出短片。本教程使用 Duo Studio 已有的创作功能。",
+      "canonical": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/es/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/make-iphone-duo-animation",
+      "title": "Cómo crear una animación del iPhone Duo plegándose",
+      "description": "Usa tus archivos en el navegador, elige una secuencia de plegado y exporta un vídeo corto. Este tutorial utiliza las herramientas que ya ofrece Duo Studio.",
+      "canonical": "https://iphoneduo.io/es/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/ru/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+      "title": "Как сделать анимацию складывания iPhone Duo",
+      "description": "Добавьте свои материалы в браузере, выберите последовательность складывания и сохраните короткий ролик. В уроке используются уже доступные инструменты Duo Studio.",
+      "canonical": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/ko/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+      "title": "iPhone Duo 접히는 애니메이션 만들기: 사진부터 영상 내보내기까지",
+      "description": "브라우저에서 내 미디어를 넣고 접히는 순서를 골라 짧은 영상을 내보냅니다. Duo Studio에 이미 있는 제작 도구를 사용하는 방법입니다.",
+      "canonical": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/ja/make-iphone-duo-animation": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+      "title": "iPhone Duoの折りたたみアニメーションの作り方",
+      "description": "ブラウザで自分の素材を使い、折りたたみの流れを選んで短い動画を書き出します。Duo Studioにある制作機能を使う手順です。",
+      "canonical": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/make-iphone-duo-animation",
+        "zh-CN": "https://iphoneduo.io/zh/make-iphone-duo-animation",
+        "es": "https://iphoneduo.io/es/make-iphone-duo-animation",
+        "ru": "https://iphoneduo.io/ru/make-iphone-duo-animation",
+        "ko": "https://iphoneduo.io/ko/make-iphone-duo-animation",
+        "ja": "https://iphoneduo.io/ja/make-iphone-duo-animation",
+        "x-default": "https://iphoneduo.io/make-iphone-duo-animation"
+      }
+    },
+    "https://iphoneduo.io/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/name",
+      "title": "What is iPhone Duo? Apple’s foldable iPhone, explained",
+      "description": "iPhone Duo is the name Apple announced for its first foldable iPhone. Understand the product and the older Fold and Ultra names.",
+      "canonical": "https://iphoneduo.io/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/zh/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/name",
+      "title": "iPhone Duo 是什么？苹果首款折叠屏正式名称",
+      "description": "苹果已正式公布 iPhone Duo。了解产品形态、早期 Fold 和 Ultra 称呼，以及如何查找已确认的信息。",
+      "canonical": "https://iphoneduo.io/zh/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/es/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/name",
+      "title": "Qué es el iPhone Duo: el iPhone plegable de Apple",
+      "description": "iPhone Duo es el nombre anunciado por Apple para su primer iPhone plegable. Te explicamos el producto y los anteriores nombres Fold y Ultra.",
+      "canonical": "https://iphoneduo.io/es/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/ru/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/name",
+      "title": "Что такое iPhone Duo: складной iPhone от Apple",
+      "description": "iPhone Duo — официальное название первого складного iPhone. Объясняем устройство и прежние названия Fold и Ultra.",
+      "canonical": "https://iphoneduo.io/ru/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/ko/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/name",
+      "title": "iPhone Duo란? Apple의 폴더블 iPhone 알아보기",
+      "description": "iPhone Duo는 Apple이 발표한 첫 폴더블 iPhone의 이름입니다. 제품 특징과 이전에 쓰였던 Fold·Ultra 명칭을 정리합니다.",
+      "canonical": "https://iphoneduo.io/ko/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/ja/name": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/name",
+      "title": "iPhone Duoとは？Appleの折りたたみiPhoneを解説",
+      "description": "iPhone DuoはAppleが発表した初の折りたたみiPhoneの名称です。製品の特徴と、以前使われていたFold・Ultraの名称を整理します。",
+      "canonical": "https://iphoneduo.io/ja/name",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/name",
+        "zh-CN": "https://iphoneduo.io/zh/name",
+        "es": "https://iphoneduo.io/es/name",
+        "ru": "https://iphoneduo.io/ru/name",
+        "ko": "https://iphoneduo.io/ko/name",
+        "ja": "https://iphoneduo.io/ja/name",
+        "x-default": "https://iphoneduo.io/name"
+      }
+    },
+    "https://iphoneduo.io/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/price",
+      "title": "iPhone Duo Prices: Hong Kong, China, US & UK",
+      "description": "iPhone Duo starts at HK$17,499 in Hong Kong and RMB 15,999 in China. Compare storage prices, local preorder dates and official buying links.",
+      "canonical": "https://iphoneduo.io/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/zh/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/price",
+      "title": "iPhone Duo 价格：国行、港版与各容量售价对比",
+      "description": "iPhone Duo 港版 17,499 港元、国行 15,999 元人民币起。查看各容量售价、美版与英版对比、当地预购时间及官方购买入口。",
+      "canonical": "https://iphoneduo.io/zh/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/es/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/price",
+      "title": "Precio del iPhone Duo en Hong Kong, China, EE. UU. y Reino Unido",
+      "description": "El iPhone Duo parte de HK$17.499 en Hong Kong y 15.999 RMB en China. Compara capacidades, fechas de reserva y enlaces oficiales.",
+      "canonical": "https://iphoneduo.io/es/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/ru/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/price",
+      "title": "Цена iPhone Duo в Гонконге, Китае, США и Великобритании",
+      "description": "iPhone Duo стоит от HK$17 499 в Гонконге и 15 999 юаней в Китае. Цены по объёму памяти, даты предзаказа и официальные ссылки.",
+      "canonical": "https://iphoneduo.io/ru/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/ko/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/price",
+      "title": "iPhone Duo 가격: 홍콩·중국·미국·영국 비교",
+      "description": "홍콩 HK$17,499, 중국 본토 15,999위안부터. 용량별 가격, 현지 사전 주문 일정과 공식 구매 링크를 확인하세요.",
+      "canonical": "https://iphoneduo.io/ko/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/ja/price": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/price",
+      "title": "iPhone Duoの価格：香港・中国・米国・英国を比較",
+      "description": "香港はHK$17,499、中国本土は15,999人民元から。容量別価格、現地の予約開始日時、公式購入ページを確認できます。",
+      "canonical": "https://iphoneduo.io/ja/price",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/price",
+        "zh-CN": "https://iphoneduo.io/zh/price",
+        "es": "https://iphoneduo.io/es/price",
+        "ru": "https://iphoneduo.io/ru/price",
+        "ko": "https://iphoneduo.io/ko/price",
+        "ja": "https://iphoneduo.io/ja/price",
+        "x-default": "https://iphoneduo.io/price"
+      }
+    },
+    "https://iphoneduo.io/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/privacy",
+      "title": "Privacy",
+      "description": "Privacy information for this version of iPhone Duo Guide.",
+      "canonical": "https://iphoneduo.io/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/zh/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/privacy",
+      "title": "隐私说明",
+      "description": "iPhone Duo Guide 当前版本的数据处理说明。",
+      "canonical": "https://iphoneduo.io/zh/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/es/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/privacy",
+      "title": "Privacidad",
+      "description": "Información de privacidad de esta versión de iPhone Duo Guide.",
+      "canonical": "https://iphoneduo.io/es/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/ru/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/privacy",
+      "title": "Конфиденциальность",
+      "description": "Как обрабатываются данные в этой версии iPhone Duo Guide.",
+      "canonical": "https://iphoneduo.io/ru/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/ko/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/privacy",
+      "title": "개인정보 안내",
+      "description": "이 버전의 iPhone Duo Guide에서 데이터를 처리하는 방식입니다.",
+      "canonical": "https://iphoneduo.io/ko/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/ja/privacy": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/privacy",
+      "title": "プライバシー",
+      "description": "このバージョンのiPhone Duo Guideにおけるデータの取り扱いについて。",
+      "canonical": "https://iphoneduo.io/ja/privacy",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/privacy",
+        "zh-CN": "https://iphoneduo.io/zh/privacy",
+        "es": "https://iphoneduo.io/es/privacy",
+        "ru": "https://iphoneduo.io/ru/privacy",
+        "ko": "https://iphoneduo.io/ko/privacy",
+        "ja": "https://iphoneduo.io/ja/privacy",
+        "x-default": "https://iphoneduo.io/privacy"
+      }
+    },
+    "https://iphoneduo.io/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/release-date",
+      "title": "iPhone Duo release date: October 23; preorders October 16",
+      "description": "Apple confirms October 16 preorders and October 23 availability for the first iPhone Duo launch markets.",
+      "canonical": "https://iphoneduo.io/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/zh/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/release-date",
+      "title": "iPhone Duo 上市时间：10 月 16 日预购，10 月 23 日开售",
+      "description": "苹果已公布 iPhone Duo 首批市场预购及上市日期，并列出第二批市场的 10 月 30 日开售安排。",
+      "canonical": "https://iphoneduo.io/zh/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/es/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/release-date",
+      "title": "Lanzamiento del iPhone Duo: 23 de octubre; reservas desde el 16",
+      "description": "Apple confirma las reservas para el 16 de octubre y la disponibilidad para el 23 en los primeros mercados del iPhone Duo.",
+      "canonical": "https://iphoneduo.io/es/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/ru/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/release-date",
+      "title": "Дата выхода iPhone Duo — 23 октября, предзаказ с 16 октября",
+      "description": "Apple подтвердила предзаказ 16 октября и начало продаж 23 октября в первых регионах запуска iPhone Duo.",
+      "canonical": "https://iphoneduo.io/ru/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/ko/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/release-date",
+      "title": "iPhone Duo 출시일은 10월 23일, 사전 주문은 10월 16일부터",
+      "description": "Apple이 iPhone Duo 1차 출시 지역의 10월 16일 사전 주문과 10월 23일 출시를 확인했습니다.",
+      "canonical": "https://iphoneduo.io/ko/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/ja/release-date": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/release-date",
+      "title": "iPhone Duoの発売日は10月23日、予約注文は10月16日から",
+      "description": "Appleが初回発売地域の予約注文を10月16日、発売を10月23日と案内。地域別の時刻と配送上の注意点を整理します。",
+      "canonical": "https://iphoneduo.io/ja/release-date",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/release-date",
+        "zh-CN": "https://iphoneduo.io/zh/release-date",
+        "es": "https://iphoneduo.io/es/release-date",
+        "ru": "https://iphoneduo.io/ru/release-date",
+        "ko": "https://iphoneduo.io/ko/release-date",
+        "ja": "https://iphoneduo.io/ja/release-date",
+        "x-default": "https://iphoneduo.io/release-date"
+      }
+    },
+    "https://iphoneduo.io/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/size-comparison",
+      "title": "iPhone Duo Screen Size: Video Area & Size Comparison",
+      "description": "A bigger diagonal does not tell you how large a particular video will look. Compare the picture area, unused screen and folded dimensions separately.",
+      "canonical": "https://iphoneduo.io/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/zh/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/size-comparison",
+      "title": "iPhone Duo 屏幕尺寸对比：视频面积、黑边与机身大小",
+      "description": "对角线更大，不代表某一段视频就一定显示得更大。把视频面积、未用屏幕和折叠后的机身尺寸分开比较。",
+      "canonical": "https://iphoneduo.io/zh/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/es/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/size-comparison",
+      "title": "Pantalla del iPhone Duo: tamaño, área de vídeo y comparación",
+      "description": "Una diagonal mayor no indica por sí sola cuánto ocupará un vídeo. Compara por separado la imagen, la pantalla sin utilizar y las dimensiones del teléfono plegado.",
+      "canonical": "https://iphoneduo.io/es/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/ru/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/size-comparison",
+      "title": "Размер экрана iPhone Duo: сравнение площади видео и габаритов",
+      "description": "Большая диагональ сама по себе не показывает, насколько крупным будет конкретное видео. Сравнивайте изображение, неиспользуемую часть экрана и размеры сложенного корпуса отдельно.",
+      "canonical": "https://iphoneduo.io/ru/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/ko/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/size-comparison",
+      "title": "iPhone Duo 화면 크기 비교: 동영상 표시 면적과 검은 여백",
+      "description": "화면 대각선이 크다고 모든 동영상이 더 크게 보이는 것은 아닙니다. 영상 면적, 사용하지 않는 화면, 접었을 때의 본체 크기를 나누어 비교하세요.",
+      "canonical": "https://iphoneduo.io/ko/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/ja/size-comparison": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/size-comparison",
+      "title": "iPhone Duoの画面サイズ比較：動画の表示面積と黒帯",
+      "description": "対角線が大きいだけでは、特定の動画がどれくらい大きく見えるかは分かりません。映像の面積、余白、折りたたんだ本体の寸法を分けて比べます。",
+      "canonical": "https://iphoneduo.io/ja/size-comparison",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/size-comparison",
+        "zh-CN": "https://iphoneduo.io/zh/size-comparison",
+        "es": "https://iphoneduo.io/es/size-comparison",
+        "ru": "https://iphoneduo.io/ru/size-comparison",
+        "ko": "https://iphoneduo.io/ko/size-comparison",
+        "ja": "https://iphoneduo.io/ja/size-comparison",
+        "x-default": "https://iphoneduo.io/size-comparison"
+      }
+    },
+    "https://iphoneduo.io/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/specs",
+      "title": "iPhone Duo specs: displays, cameras, battery & dimensions",
+      "description": "Apple’s published iPhone Duo specifications, including the 7.6-inch inner display, A20 Pro, Touch ID and charging requirements.",
+      "canonical": "https://iphoneduo.io/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/zh/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/specs",
+      "title": "iPhone Duo 官方参数：屏幕、相机、续航与机身尺寸",
+      "description": "整理苹果正式公布的 iPhone Duo 规格，包括 7.6 英寸内屏、A20 Pro、Touch ID、充电条件和机身尺寸。",
+      "canonical": "https://iphoneduo.io/zh/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/es/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/specs",
+      "title": "Especificaciones del iPhone Duo: pantallas, cámaras y batería",
+      "description": "Las especificaciones publicadas por Apple: pantalla interior de 7,6 pulgadas, A20 Pro, Touch ID, dimensiones y requisitos de carga.",
+      "canonical": "https://iphoneduo.io/es/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/ru/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/specs",
+      "title": "Характеристики iPhone Duo: экраны, камеры, батарея и размеры",
+      "description": "Опубликованные Apple характеристики: внутренний экран 7,6 дюйма, A20 Pro, Touch ID, размеры и требования к зарядке.",
+      "canonical": "https://iphoneduo.io/ru/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/ko/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/specs",
+      "title": "iPhone Duo 사양: 디스플레이·카메라·배터리·크기",
+      "description": "Apple이 공개한 iPhone Duo 사양을 정리했습니다. 7.6형 내부 화면, A20 Pro, Touch ID와 충전 조건을 확인하세요.",
+      "canonical": "https://iphoneduo.io/ko/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/ja/specs": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/specs",
+      "title": "iPhone Duoの仕様：画面・カメラ・バッテリー・サイズ",
+      "description": "Apple公開の仕様を整理。7.6インチ内側ディスプレイ、A20 Pro、Touch ID、サイズ、充電条件を確認できます。",
+      "canonical": "https://iphoneduo.io/ja/specs",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/specs",
+        "zh-CN": "https://iphoneduo.io/zh/specs",
+        "es": "https://iphoneduo.io/es/specs",
+        "ru": "https://iphoneduo.io/ru/specs",
+        "ko": "https://iphoneduo.io/ko/specs",
+        "ja": "https://iphoneduo.io/ja/specs",
+        "x-default": "https://iphoneduo.io/specs"
+      }
+    },
+    "https://iphoneduo.io/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/storage",
+      "title": "iPhone Duo Storage: 256GB vs 512GB vs 1TB vs 2TB",
+      "description": "Start with what you already keep on your phone, then budget for growth and offline use. A transparent worksheet is more useful than one capacity recommendation for everyone.",
+      "canonical": "https://iphoneduo.io/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/zh/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/storage",
+      "title": "iPhone Duo 容量怎么选：256GB、512GB、1TB 与 2TB",
+      "description": "从手机当前实际占用出发，为未来增长和离线使用预留空间。列清假设，比给所有人推荐同一个容量更有用。",
+      "canonical": "https://iphoneduo.io/zh/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/es/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/storage",
+      "title": "iPhone Duo: qué almacenamiento elegir, de 256 GB a 2 TB",
+      "description": "Parte del espacio que ya utilizas y añade el crecimiento previsto y los archivos sin conexión. Un cálculo con supuestos claros resulta más útil que recomendar la misma capacidad a todo el mundo.",
+      "canonical": "https://iphoneduo.io/es/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/ru/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/storage",
+      "title": "Какой объём памяти iPhone Duo выбрать: 256 ГБ, 512 ГБ, 1 ТБ или 2 ТБ",
+      "description": "Начните с того, сколько места уже занято, затем учтите рост данных и работу без интернета. Расчёт с понятными допущениями полезнее одного совета для всех.",
+      "canonical": "https://iphoneduo.io/ru/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/ko/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/storage",
+      "title": "iPhone Duo 저장 용량 선택: 256GB, 512GB, 1TB, 2TB 비교",
+      "description": "지금 쓰는 공간에 앞으로 늘어날 데이터와 오프라인 사용분을 더해 보세요. 모두에게 같은 용량을 권하기보다 가정을 명확히 한 계산이 도움이 됩니다.",
+      "canonical": "https://iphoneduo.io/ko/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/ja/storage": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/storage",
+      "title": "iPhone Duoの容量はどれを選ぶ？256GB、512GB、1TB、2TB比較",
+      "description": "今使っている容量を出発点に、データの増加とオフライン利用を見積もります。一律のおすすめより、前提が分かる計算表のほうが選択に役立ちます。",
+      "canonical": "https://iphoneduo.io/ja/storage",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/storage",
+        "zh-CN": "https://iphoneduo.io/zh/storage",
+        "es": "https://iphoneduo.io/es/storage",
+        "ru": "https://iphoneduo.io/ru/storage",
+        "ko": "https://iphoneduo.io/ko/storage",
+        "ja": "https://iphoneduo.io/ja/storage",
+        "x-default": "https://iphoneduo.io/storage"
+      }
+    },
+    "https://iphoneduo.io/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/events/2026-launch",
+      "title": "Apple September 2026 event: replay & iPhone Duo highlights",
+      "description": "Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.",
+      "canonical": "https://iphoneduo.io/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/zh/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/events/2026-launch",
+      "title": "苹果 2026 年 9 月发布会：回看视频与 iPhone Duo 要点",
+      "description": "回看苹果官方发布会，区分 iPhone Duo 和 iPhone 18 Pro 的上市安排。",
+      "canonical": "https://iphoneduo.io/zh/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/es/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/events/2026-launch",
+      "title": "Evento Apple de septiembre de 2026: vídeo y claves del iPhone Duo",
+      "description": "Mira el evento oficial y distingue las fechas del iPhone Duo de las anunciadas para el iPhone 18 Pro.",
+      "canonical": "https://iphoneduo.io/es/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/ru/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/events/2026-launch",
+      "title": "Презентация Apple в сентябре 2026: запись и главное об iPhone Duo",
+      "description": "Официальная запись презентации и сроки выхода Duo отдельно от анонсов iPhone 18 Pro.",
+      "canonical": "https://iphoneduo.io/ru/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/ko/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/events/2026-launch",
+      "title": "2026년 9월 Apple 이벤트: 다시 보기와 iPhone Duo 핵심 정리",
+      "description": "Apple 공식 이벤트를 보고 Duo 출시 일정과 iPhone 18 Pro 발표 내용을 구분해 확인하세요.",
+      "canonical": "https://iphoneduo.io/ko/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/ja/events/2026-launch": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/events/2026-launch",
+      "title": "Apple 2026年9月イベント：見逃し配信とiPhone Duoの要点",
+      "description": "Apple公式イベントを視聴し、Duoの発売スケジュールとiPhone 18 Proの発表内容を区別して確認できます。",
+      "canonical": "https://iphoneduo.io/ja/events/2026-launch",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/events/2026-launch",
+        "zh-CN": "https://iphoneduo.io/zh/events/2026-launch",
+        "es": "https://iphoneduo.io/es/events/2026-launch",
+        "ru": "https://iphoneduo.io/ru/events/2026-launch",
+        "ko": "https://iphoneduo.io/ko/events/2026-launch",
+        "ja": "https://iphoneduo.io/ja/events/2026-launch",
+        "x-default": "https://iphoneduo.io/events/2026-launch"
+      }
+    },
+    "https://iphoneduo.io/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/news/iphone-duo-announced",
+      "title": "Apple announces iPhone Duo, starting at $1,999 and arriving October 23",
+      "description": "Apple’s first foldable has two displays, Touch ID and October preorders. Pencil support will follow later this year.",
+      "canonical": "https://iphoneduo.io/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    },
+    "https://iphoneduo.io/zh/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+      "title": "苹果发布 iPhone Duo：1,999 美元起，10 月 23 日开售",
+      "description": "苹果首款折叠 iPhone 配备双屏与侧边 Touch ID，10 月开启预购；Apple Pencil 支持在今年稍后推出。",
+      "canonical": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    },
+    "https://iphoneduo.io/es/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/es/news/iphone-duo-announced",
+      "title": "Apple presenta el iPhone Duo: desde US$1.999 y disponible el 23 de octubre",
+      "description": "El primer iPhone plegable de Apple tiene dos pantallas, Touch ID y reservas en octubre. Pencil llegará más adelante este año.",
+      "canonical": "https://iphoneduo.io/es/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    },
+    "https://iphoneduo.io/ru/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+      "title": "Apple представила iPhone Duo: от US$1 999, продажи с 23 октября",
+      "description": "Первый складной iPhone получил два экрана и Touch ID. Предзаказы — в октябре, поддержка Pencil — позднее в этом году.",
+      "canonical": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    },
+    "https://iphoneduo.io/ko/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+      "title": "Apple, iPhone Duo 발표: 미국 US$1,999부터, 10월 23일 출시",
+      "description": "Apple의 첫 폴더블 iPhone은 두 화면과 Touch ID를 탑재합니다. 사전 주문은 10월, Pencil 지원은 올해 추후 예정입니다.",
+      "canonical": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    },
+    "https://iphoneduo.io/ja/news/iphone-duo-announced": {
+      "status": 200,
+      "final_url": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+      "title": "AppleがiPhone Duoを発表：米国US$1,999から、10月23日発売",
+      "description": "Apple初の折りたたみiPhoneは2つの画面とTouch IDを搭載。10月に予約開始、Pencil対応は年内の後日予定です。",
+      "canonical": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+      "robots": "index, follow",
+      "alternates": {
+        "en": "https://iphoneduo.io/news/iphone-duo-announced",
+        "zh-CN": "https://iphoneduo.io/zh/news/iphone-duo-announced",
+        "es": "https://iphoneduo.io/es/news/iphone-duo-announced",
+        "ru": "https://iphoneduo.io/ru/news/iphone-duo-announced",
+        "ko": "https://iphoneduo.io/ko/news/iphone-duo-announced",
+        "ja": "https://iphoneduo.io/ja/news/iphone-duo-announced",
+        "x-default": "https://iphoneduo.io/news/iphone-duo-announced"
+      }
+    }
+  }
+}

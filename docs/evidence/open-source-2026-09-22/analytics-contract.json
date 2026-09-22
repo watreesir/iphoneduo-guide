@@ -1,0 +1,28 @@
+{
+  "time": "2026-09-22T05:57:11.127Z",
+  "tracker": "actual public production script fetched successfully; saved response served during test to avoid network delays",
+  "transport": "event POST intercepted locally; no analytics data submitted",
+  "customEvents": [
+    {
+      "event": "Open Source Click",
+      "properties": {
+        "destination": "demo"
+      }
+    },
+    {
+      "event": "Open Source Interaction",
+      "properties": {
+        "action": "pose",
+        "pose": "standing"
+      }
+    },
+    {
+      "event": "Open Source Interaction",
+      "properties": {
+        "action": "png_generated",
+        "pose": "standing"
+      }
+    }
+  ],
+  "backendGoals": "not verified; dashboard login required"
+}

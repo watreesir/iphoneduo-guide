@@ -79,7 +79,26 @@
 
 ## 发布与线上验收补记
 
-发布前可回滚生产版本：`dpl_8DRDQdbLHijgEpywLC4vo6Hyjqav`，`https://iphoneduo-guide-i9bpyapbj-watreesirs-projects.vercel.app`。后续上线结果在完成后填写，不能用本地通过替代线上结果。
+已发布并完成最终功能验收：
+
+- GitHub 公开仓库 `watreesir/duo-web-simulator`，默认分支 `main`、MIT、7 个相关 topics，homepage 指向同源演示。发布的文件树与本地白名单一致；未启用 Pages。
+- [v1.0.0](https://github.com/watreesir/duo-web-simulator/releases/tag/v1.0.0) 于 2026-09-22 05:56:03 UTC 发布，非草稿、非预发行，指向 `101e42d3c392e04e24f7829d5c31ffb0b687ca25`。
+- [GitHub Actions](https://github.com/watreesir/duo-web-simulator/actions/runs/35691864596) 对该提交的独立安装、构建及浏览器测试全部通过。
+- 主站实现提交 `b09d3ad`，部署修正提交 `9b951cd`，均已推送私有主站仓库 `main`。已验收的生产部署为 `dpl_6vycpviFgmNN1dGB2jTfmd4m4gd1`，`https://iphoneduo-guide-3iu92hu7o-watreesirs-projects.vercel.app`，生产域名 `iphoneduo.io` 与 `www.iphoneduo.io` 已绑定。此后文档归档提交不改运行代码或产物。
+- 真实 HTTPS 演示上 3 项综合浏览器验收全部通过（20.7 秒）；包括七姿态、开合与配色、PNG、键盘/拖动、移动端及 WebGL 回退。
+- 原主站导览实际渲染、铰链位置改变成功；中文主站入口 → 开源演示 → 屏幕尺寸说明完整走通，页面 JS 错误为 0。源码链接和 noindex 均正确。见 [线上流程结果](./evidence/open-source-2026-09-22/live-smoke.json)、[演示截图](./evidence/open-source-2026-09-22/live-demo.png)、[主站入口截图](./evidence/open-source-2026-09-22/live-main-entry.png)。
+- 最终生产版 102 页 SEO 对照 `issues=[]`，URL 集合、状态、Title、description、canonical、robots、hreflang 与发布前一致。见 [seo-after.json](./evidence/open-source-2026-09-22/seo-after.json)。
+- 主站 JS/CSS 与独立项目构建产物逐字节一致。入口 HTML 的差别仅为已披露的站点统计适配器、隐私说明与 noindex 标记。关键源文件 SHA-256 见 [source-sha256.json](./evidence/open-source-2026-09-22/source-sha256.json)。
+- GitHub 实际渲染的 6 个主站 README 链接均带 `rel=nofollow`。已确认链接地址和上下文，不宣称其必然传递排名信号。
+- GitHub API 首次返回 views/unique visitors/clones/unique cloners 均为 0，窗口为 2026-09-09 至 09-22 UTC；star=0、fork=0。刚创建的数据可能尚未刷新，不解释为没有访问，也不将 CI/内部验收活动算作获客。
+
+**部署问题及修复记录：** 第一版线上测试发现独立演示 404。原因是 `.vercelignore` 中不带根锚点的 `open-source` 也排除了 `public/open-source/`。改为 `/open-source/`，验证只排除根源码目录，重新部署后全部线上测试通过。GitHub 仓库本身和原主站页面不受影响。规则依据：[Vercel .vercelignore 文档](https://vercel.com/docs/deployments/vercel-ignore)，核对日期 2026-09-22；不把本地构建通过冒充部署正确。
+
+**统计联调：** 已成功读取正式站点公开的 Plausible 脚本，使用该真实脚本的保存响应消除网络延迟，并在浏览器中拦截全部统计 POST。验证收到了 `Open Source Click {destination: demo}`、`Open Source Interaction {action: pose, pose: standing}`、`Open Source Interaction {action: png_generated, pose: standing}`，未向实际统计后台写入测试数据。见 [analytics-contract.json](./evidence/open-source-2026-09-22/analytics-contract.json)。第一次联调因外部脚本加载拖延导致导航等待超时，换成同一公开脚本的保存响应后通过；未改变站点产品代码。
+
+**尚未完成的后台项：** Plausible 后台当前要求重新登录；内置浏览器连接连续超时，换到 Chrome 后确认是空白登录表单。已向用户请求登录，未读取密码或新建凭据。需要登录后建立 `Open Source Click` 与 `Open Source Interaction` 两个 Custom event goals，并核验仪表盘显示。当前只证明前端事件内容/触发正确，尚未证明后台目标配置、数据入库或真实业务转化。网站发布和功能验收已经完成，此项保留待登录状态。
+
+发布前可回滚生产版本：`dpl_8DRDQdbLHijgEpywLC4vo6Hyjqav`，`https://iphoneduo-guide-i9bpyapbj-watreesirs-projects.vercel.app`。
 
 ## 后续维护
 
