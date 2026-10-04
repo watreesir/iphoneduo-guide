@@ -107,7 +107,7 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻购买吗？',
-          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售。中国大陆商店同时注明机型须获得批准后发售；其他 28 个市场在 10 月 30 日开售。',
+          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售，中国大陆也在首批之列。其他 28 个市场在 10 月 30 日开售。10 月 12 日开放 Get Ready，可提前完成预购设置，但不是提前开售。',
           '/release-date',
         ],
         [
@@ -143,7 +143,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders open October 16, with availability from October 23 in the first launch markets. Mainland China availability is subject to approval; another 28 markets follow on October 30.'
+            'Preorders open October 16, with availability from October 23 in the first launch markets, including mainland China. Another 28 markets follow on October 30. Get Ready opens October 12 so the preorder can be set up ahead of time; it is not an earlier sale.'
           ),
           '/release-date',
         ],
