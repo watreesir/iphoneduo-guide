@@ -1,5 +1,6 @@
 // Verified against Apple's linked pages on September 9, 2026, 18:40 UTC.
 export const reviewedAt = '2026-09-09T18:40:00Z';
+// Price-table check. Homepage lastmod is set in sitemap.ts.
 export const pricesReviewedAt = '2026-09-13T07:09:00Z';
 export const sources = {
   announcement:

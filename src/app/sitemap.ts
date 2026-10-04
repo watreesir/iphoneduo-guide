@@ -2,11 +2,11 @@ import { availableLanguages } from '@/lib/guide/availability';
 import type { MetadataRoute } from 'next';
 import { guideSource, newsSource } from '@/lib/guide/source';
 import { canIndex, localPath, siteUrl } from '@/lib/guide/site';
-import { pricesReviewedAt, reviewedAt } from '@/lib/guide/product';
+import { reviewedAt } from '@/lib/guide/product';
 import { languageInfo } from '@/lib/guide/locales/config';
 // Actual editorial changes, not a build-time freshness timestamp.
 const pageUpdatedAt: Record<string, string> = {
-  '/': pricesReviewedAt,
+  '/': '2026-10-04T01:58:00Z',
   '/experience': '2026-09-22T05:30:00Z',
   '/privacy': '2026-09-22T05:30:00Z',
 };
