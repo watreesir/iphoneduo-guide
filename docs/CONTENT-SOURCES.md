@@ -126,3 +126,25 @@ WebP 压缩，没有生成或重绘产品细节。五张上线文件合计 205,5
 - 中国大陆商店保留“机型将在获得批准后发售”条件；当地 eSIM 激活指引指定 A3721。购买指南区分本地号码激活与境外号码漫游。
 - 本次更新的价格复核时间独立记录为 `pricesReviewedAt`，不把所有旧规格宣称为本轮重新核实。
 - 来源：<https://www.apple.com.cn/shop/buy-iphone/iphone-duo>、<https://www.apple.com/hk/shop/buy-iphone/iphone-duo>、<https://www.apple.com/shop/buy-iphone/iphone-duo>、<https://www.apple.com/uk/shop/buy-iphone/iphone-duo>。
+
+# 2026-10-05：美国 AppleCare+ 维修费与内屏覆盖层
+
+核查时间：2026-10-05 02:01 UTC。只写入能与苹果维修页对上的美元金额。香港与中国大陆的 AppleCare+ 费用不写具体数字。
+
+苹果维修页 <https://support.apple.com/iphone/repair?services=applecare> 的估价由接口 `/ols/api/pricing/products/services/pricing-estimate?locale=en-us&pricing_type=AC%2B&parent_tag_id=TAG_1754518739895` 提供。iPhone Duo 在美国 AppleCare+ 下的条目是：
+
+- Cover layer：$19
+- Front display damage：$29
+- Back glass damage：$29
+- Inner display damage：$99
+- Other accidental damage：$99
+- Theft or loss：$149
+
+同一接口的保外列表（`pricing_type=OOW`）没有 iPhone Duo，因此不写保外价格。页面文案称这些是预估服务费，检修后才确定最终金额。
+
+媒体核对：
+
+- [MacRumors，2026-10-01](https://www.macrumors.com/2026/10/01/iphone-duo-cover-layer-is-replaceable/)：Kate Bergeron 称覆盖层可揭下更换；美国 AppleCare+ 更换覆盖层为 19 美元，并链到上述维修页；保外价格未公布；更换预计限于 Apple Store 与授权服务商。
+- [AppleInsider，2026-10-01](https://appleinsider.com/articles/26/10/01/iphone-duo-inner-display-has-a-replaceable-29-top-layer)：正文为覆盖层 19 美元、正面屏幕或背面玻璃 29 美元、内屏 99 美元、其他意外损坏 99 美元、失窃或丢失 149 美元。金额与苹果两条 29 美元条目一致。网址里的 “29” 指的不是覆盖层。苹果标签是 “Front display damage” 与 “Back glass damage”，不是 “outer display”。
+- [9to5Mac，2026-10-01](https://9to5mac.com/2026/10/01/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease/)：Bergeron 引语与 AppleCare 下覆盖层 19 美元；保外未知。引语把哑光涂层和其上的 cover layer 分开说。
+- [Macworld，2026-10-02](https://www.macworld.com/article/3249513/apple-is-selling-a-19-fix-for-iphone-duo-creasing.html)：AppleCare+ 下覆盖层 19 美元；这不是用户自己贴的保护膜。未列出其他价目。
