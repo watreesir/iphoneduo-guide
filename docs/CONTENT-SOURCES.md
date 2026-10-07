@@ -148,3 +148,16 @@ WebP 压缩，没有生成或重绘产品细节。五张上线文件合计 205,5
 - [AppleInsider，2026-10-01](https://appleinsider.com/articles/26/10/01/iphone-duo-inner-display-has-a-replaceable-29-top-layer)：正文为覆盖层 19 美元、正面屏幕或背面玻璃 29 美元、内屏 99 美元、其他意外损坏 99 美元、失窃或丢失 149 美元。金额与苹果两条 29 美元条目一致。网址里的 “29” 指的不是覆盖层。苹果标签是 “Front display damage” 与 “Back glass damage”，不是 “outer display”。
 - [9to5Mac，2026-10-01](https://9to5mac.com/2026/10/01/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease/)：Bergeron 引语与 AppleCare 下覆盖层 19 美元；保外未知。引语把哑光涂层和其上的 cover layer 分开说。
 - [Macworld，2026-10-02](https://www.macworld.com/article/3249513/apple-is-selling-a-19-fix-for-iphone-duo-creasing.html)：AppleCare+ 下覆盖层 19 美元；这不是用户自己贴的保护膜。未列出其他价目。
+
+# 2026-10-07：现有 App 在内屏上的显示方式
+
+核查时间：2026-10-07 01:54 UTC。只写购买指南「笔记或平板用途」一节，以及首页「能否替代手机和平板」问答中的同一事实。规格页 FAQ 与尺寸对比页的视频黑边不改。
+
+采用苹果自己的说法，不把媒体的 “black borders” 写成苹果已确认的黑边或 letterbox：
+
+- [Apple Developer News，2026-10-05](https://developer.apple.com/news/?id=kkphp5qo) “Prepare and submit your apps for iPhone Duo”：Duo 于 2026-10-23 向顾客提供；用 Xcode 27.1 重新编译可为 Duo 增加开发支持；Device Hub 可预览各种姿态与方向；截图与 app preview 规格已更新；现在就可以在 App Store Connect 提交为 Duo 优化的 App。自 2027 年 4 月起，提交的 App 或游戏需要包含 iPhone Duo 截图。该新闻未描述未适配 App 在内屏上的留白。
+- 新闻所链的 [Three steps to make your app shine on iPhone Duo](https://developer.apple.com/iphone-duo/prepare/)：所有 App 都会在 Duo 上运行。iOS 26 SDK 或更早：展开后显示在屏幕中央，窗口周围留有空白。iOS 27 SDK：铺满内屏的大部分，但仍避开右侧状态栏，空白被缩小。iOS 27.1 SDK 或更新：为 Duo 优化，延伸到整个屏幕。页面没有使用 “black bars” 或 “letterboxing”。
+- [MacRumors，2026-10-05](https://www.macrumors.com/2026/10/05/apple-opens-iphone-duo-app-submissions/)：现有 App 会自动运行；只有 iOS 27.1 SDK 或更新版本构建的 App 能动态铺满内屏；未优化 App 会有 black borders。这与苹果的三档说法不一致（苹果写明 iOS 27 SDK 已能铺满大部分内屏）。正文不采用 black borders，也不把「未用 27.1 SDK」一律写成留白。
+- [AppleInsider，2026-10-06](https://appleinsider.com/articles/26/10/06/developers-can-now-submit-iphone-duo-apps-hope-for-approved-in-time)：确认已可提交、Xcode 27.1、Device Hub，以及 2027 年 4 月起需要 Duo 截图。未描述内屏留白。不把审核快慢或「某个 App 已适配」写进页面。
+
+未点名任何日常 App 已适配或未适配。价格、尺寸与发售日期未改。
