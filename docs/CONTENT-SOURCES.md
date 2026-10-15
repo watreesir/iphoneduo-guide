@@ -161,3 +161,46 @@ WebP 压缩，没有生成或重绘产品细节。五张上线文件合计 205,5
 - [AppleInsider，2026-10-06](https://appleinsider.com/articles/26/10/06/developers-can-now-submit-iphone-duo-apps-hope-for-approved-in-time)：确认已可提交、Xcode 27.1、Device Hub，以及 2027 年 4 月起需要 Duo 截图。未描述内屏留白。不把审核快慢或「某个 App 已适配」写进页面。
 
 未点名任何日常 App 已适配或未适配。价格、尺寸与发售日期未改。
+
+# 2026-10-15：美国保外维修费与 AppleCare+ 计划价格
+
+核查时间：2026-10-15 02:01 UTC。只写入能对上苹果维修页估价接口和美国商店标价的美元金额。香港与中国大陆的保外价格仍不写具体数字；港陆对比页保持「另行核对」。
+
+苹果维修页 <https://support.apple.com/iphone/repair> 的估价仍由 `/ols/api/pricing/products/services/pricing-estimate?locale=en-us&parent_tag_id=TAG_1754518739895` 提供。iPhone Duo（`TAG_1789624549749`）在美国 `pricing_type=OOW` 下的条目是：
+
+- Cover layer damage：$49
+- Back glass damage：$199
+- Battery service：$229
+- Rear camera damage：$229
+- Outer display damage：$379
+- Outer display and back glass damage：$509
+- Inner display damage：$999
+- Other damage：$1,499
+
+同一接口 `pricing_type=AC%2B` 的 iPhone Duo 条目是：
+
+- Battery service：$0
+- Cover layer damage：$19
+- Back glass damage：$29
+- Outer display damage：$29
+- Inner display damage：$99
+- Other accidental damage：$99
+- Theft or loss：$149
+
+2026-10-05 记录里的「Front display damage」已不在当前接口中。29 美元金额未变，标签改为「Outer display damage」。购买指南因此改用外屏，不再写正面屏幕。其余已上线的 AppleCare+ 事故费金额未改。电池服务 0 美元这次写入正文；维修页 AppleCare 说明称容量低于 80% 时更换电池不另收费。页面仍称这些是预估服务费，检修后才确定最终金额。
+
+AppleCare+ 计划价格来自美国商店，不是维修页：
+
+- `SHPG3LL/A`：AppleCare+ with Theft and Loss for iPhone Duo，每月 19.99 美元，持续至取消。
+- `SHPH3LL/A`：同上，每年 199.99 美元，持续至取消。
+- `SHN23LL/A`：同上，商店标价 399.00 美元，不是按月或按年价格。商品页没有写明这段一次性价格覆盖两年还是其他固定期限，因此正文只写一次性价格，不写年限。
+
+媒体核对（金额与上述接口一致；计划价格与商店一致）：
+
+- [MacRumors，2026-10-14](https://www.macrumors.com/2026/10/14/iphone-duo-repair-fees/)：保外八项与接口一致；AppleCare+ 事故费含电池 0 美元，并把 29 美元写成 outer display。计划价格写每月 19.99、每年 199.99 或一次付清 399 美元。
+- [MacRumors，2026-10-14](https://www.macrumors.com/2026/10/14/iphone-duo-cover-layer-and-battery-fees/)：无 AppleCare+ 时覆盖层 49 美元、电池 229 美元。
+- [9to5Mac，2026-10-14](https://9to5mac.com/2026/10/14/heres-how-much-iphone-duo-costs-to-repair-out-of-warranty/)：保外八项与接口一致，并注明授权服务商可自定费用。
+- [The Verge，2026-10-14](https://www.theverge.com/tech/1011245/iphone-duo-repair-costs-applecare)：保外列表与接口一致；计划价格写每月 19.99、每年 199.99 或一次 399 美元。
+- [PhoneArena，2026-10-14](https://www.phonearena.com/news/foldable-iphone-repairs-are-confirmed-to-reach-up-to-1499_id184065)：保外列表与接口一致。文中把 399 美元写成两年固定计划；苹果商品页未写年限，正文不采用这一说法。
+
+规格页没有「保外价格尚未公布」这句，本次不改。设备售价、尺寸与发售日期未改。
