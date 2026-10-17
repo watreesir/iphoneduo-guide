@@ -27,23 +27,25 @@ export default async function Page({ params }: Props) {
         <p>{c.newsIntro}</p>
       </header>
       <div className="news-list">
-        {newsSource.getPages(locale).map((p) => (
-          <Link
-            href={localPath(locale, `/news/${p.slugs.join('/')}`)}
-            key={p.url}
-          >
-            <div className="news-list-art" aria-hidden="true">
-              Duo.
-            </div>
-            <div>
-              <p className="eyebrow">
-                {p.data.section} · {p.data.date}
-              </p>
-              <h2>{p.data.title}</h2>
-              <p>{p.data.summary}</p>
-            </div>
-          </Link>
-        ))}
+        {[...newsSource.getPages(locale)]
+          .sort((a, b) => (a.data.date < b.data.date ? 1 : -1))
+          .map((p) => (
+            <Link
+              href={localPath(locale, `/news/${p.slugs.join('/')}`)}
+              key={p.url}
+            >
+              <div className="news-list-art" aria-hidden="true">
+                Duo.
+              </div>
+              <div>
+                <p className="eyebrow">
+                  {p.data.section} · {p.data.date}
+                </p>
+                <h2>{p.data.title}</h2>
+                <p>{p.data.summary}</p>
+              </div>
+            </Link>
+          ))}
       </div>
     </main>
   );
