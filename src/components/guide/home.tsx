@@ -18,7 +18,7 @@ const topics = {
     [
       'release-date',
       'When can you get one?',
-      'Announcement, preorders and shipping are different dates.',
+      'Preorders sold out on October 16. New US orders were quoted for late January 2027.',
     ],
     [
       'specs',
@@ -40,7 +40,7 @@ const topics = {
     [
       'release-date',
       '什么时候能买到？',
-      '发布时间、开启预购与实际发货，是不同的时间节点。',
+      '10 月 16 日预购很快售罄。美国商店的新订单预计 2027 年 1 月下旬送达。',
     ],
     [
       'specs',
@@ -106,8 +106,8 @@ export function Home({ locale }: { locale: Language }) {
           '/price',
         ],
         [
-          '发布了就能立刻购买吗？',
-          'iPhone Duo 于 10 月 16 日开启预购，10 月 23 日在首批市场开售，中国大陆也在首批之列。其他 28 个市场在 10 月 30 日开售。10 月 12 日开放 Get Ready，可提前完成预购设置，但不是提前开售。',
+          '发布了就能立刻买到吗？',
+          '预购已于 10 月 16 日开始，并很快售罄。开售时刻下的订单预计 10 月 23 日送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场在 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
           '/release-date',
         ],
         [
@@ -143,7 +143,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders open October 16, with availability from October 23 in the first launch markets, including mainland China. Another 28 markets follow on October 30. Get Ready opens October 12 so the preorder can be set up ahead of time; it is not an earlier sale.'
+            'Preorders opened October 16 and sold out quickly. Orders placed at the opening were scheduled for October 23. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets follow on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
           ),
           '/release-date',
         ],
@@ -272,7 +272,7 @@ export function Home({ locale }: { locale: Language }) {
       </section>
       <section className="news-feature">
         <figure className="news-photo">
-          <Link href={href('/news/iphone-duo-announced')}>
+          <Link href={href('/news/iphone-duo-preorders-sold-out')}>
             <img
               src="/guide/iphone-duo-launch.webp"
               alt={
@@ -295,20 +295,23 @@ export function Home({ locale }: { locale: Language }) {
           </figcaption>
         </figure>
         <div className="news-feature-copy">
-          <p className="eyebrow">{c.article} · 09.09.2026</p>
+          <p className="eyebrow">{c.article} · 10.16.2026</p>
           <h2>
             {zh
-              ? '10 月 16 日预购。\n10 月 23 日开售。'
-              : t('Preorders October 16.\nIn stores October 23.')}
+              ? '预购已售罄。\n美国新订单：1 月下旬。'
+              : t('Preorders sold out.\nNew US orders: late January.')}
           </h2>
           <p>
             {zh
-              ? '官方定价、首批市场与发售安排已经公布。我们按苹果商店更新了容量价格表和预购时间。'
+              ? '美国时间 10 月 16 日上午约 5:30，苹果美国商店的全部配置都显示 2027 年 1 月 25 日送达。开售时刻的订单仍定于 10 月 23 日送达。'
               : t(
-                  'Apple has published the prices and launch schedule. Find the storage tiers and the correct preorder date in our updated coverage.'
+                  'By about 5:30 a.m. Pacific Time on October 16, every US configuration on Apple’s store showed January 25, 2027. Opening orders are still scheduled for October 23.'
                 )}
           </p>
-          <Link className="text-link" href={href('/news/iphone-duo-announced')}>
+          <Link
+            className="text-link"
+            href={href('/news/iphone-duo-preorders-sold-out')}
+          >
             {c.latest}
           </Link>
         </div>
