@@ -101,7 +101,21 @@ export function SpecsTable({ locale }: { locale: Language }) {
         {specRows.map(([en, cn, value, valueZh]) => (
           <tr key={en}>
             <td>{zh ? cn : t(en)}</td>
-            <td>{zh ? valueZh : t(value)}</td>
+            <td>
+              {zh ? valueZh : t(value)}
+              {en === 'Rated battery capacity' ? (
+                <>
+                  {' '}
+                  (
+                  <a href={sources.euEnergyLabel}>
+                    {zh
+                      ? '苹果欧盟能源标签（A3720）'
+                      : t('Apple’s EU energy label (A3720)')}
+                  </a>
+                  )
+                </>
+              ) : null}
+            </td>
           </tr>
         ))}
       </tbody>
