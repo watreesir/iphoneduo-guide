@@ -12,6 +12,8 @@ export const sources = {
   cn: 'https://www.apple.com.cn/shop/buy-iphone/iphone-duo',
   event: 'https://www.apple.com/apple-events/',
   coverage: 'https://9to5mac.com/2026/09/09/apple-unveils-foldable-iphone-duo/',
+  euEnergyLabel:
+    'https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3720_V1/A3720/A3720_PIS_LotX_GB_English.pdf',
 };
 export const product = {
   name: 'iPhone Duo',
@@ -82,6 +84,7 @@ export const specRows = [
     '117.8 × 164.6 × 5.2mm',
     '117.8 × 164.6 × 5.2 毫米',
   ],
+  ['Rated battery capacity', '额定电池容量', '4,883 mAh', '4,883 毫安时'],
   [
     'Video playback¹',
     '视频播放¹',
