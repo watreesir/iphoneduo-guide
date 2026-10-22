@@ -205,3 +205,33 @@ AppleCare+ 计划价格来自美国商店，不是维修页：
 - [PhoneArena，2026-10-14](https://www.phonearena.com/news/foldable-iphone-repairs-are-confirmed-to-reach-up-to-1499_id184065)：保外列表与接口一致。文中把 399 美元写成两年固定计划；苹果商品页未写年限，正文不采用这一说法。
 
 规格页没有「保外价格尚未公布」这句，本次不改。设备售价、尺寸与发售日期未改。
+
+# 2026-10-22：首发日到店库存与 iOS 27.2 上的 Apple Pencil
+
+核查时间：2026-10-22 02:00 UTC。到店购买写入上市时间、购买指南和港陆对比。首页「发布了就能立刻买到吗」没有写到店购买，这次不另加一段。Apple Pencil 只改首页「能否替代手机和平板」里的那一句，以及规格页 FAQ。发布新闻页仍保留发布当时「今年稍后」的说法。购买指南里关于手写要再等等的那一句不在这次范围内。价格、保修费、内屏留白和电池容量未改。
+
+到店库存。10 月 21 日，苹果发言人向 MacRumors 表示：“Apple Stores will have limited iPhone Duo available for walk-in customers.” 苹果预计，这些有限库存会在 10 月 23 日周五很快售罄。苹果没有公布台数。
+
+- 首发日有限到店库存：美国、澳大利亚、奥地利、比利时、加拿大、墨西哥、德国、荷兰、新加坡、西班牙、瑞典、瑞士、土耳其、英国，以及意大利的部分门店。苹果没有点名意大利的哪些店。
+- 澳门：只在首发日接受未预约到店购买，库存有限。
+- 首发日不提供到店购买，需先在苹果网站预约取货：法国、中国大陆、香港、印度、日本、马来西亚、韩国、台湾、泰国、阿联酋。
+- 苹果网站仍请顾客 10 月 24 日再查看取货预约，因此 10 月 23 日当天未必能完成预约。
+- AppleInsider 称，美国新订单的送达预计仍是 2027 年 1 月 25 日。10 月 16 日的八种配置快照表不改，只补上 10 月 21 日报道里这句话。
+- 10 月 17 日「部分门店员工被告知很可能没有现货、范围不清、苹果尚未证实」已从正文和更正说明里换掉。
+
+10 月 20 日，苹果日本与韩国的 iPhone 页面有横幅。日文和韩文的上市时间、购买指南引用原文：
+
+- 日文页面：「しばらくの期間、お近くのApple Storeでは、最新のiPhone Duoと iPhone 18 Pro Maxを予約せずに購入することはできません。」
+- 韩文页面：「iPhone Duo 및 iPhone 18 Pro Max는 현재 Apple Store에서 현장 구매를 할 수 없습니다.」
+
+来源：
+
+- [MacRumors，2026-10-21，到店库存](https://www.macrumors.com/2026/10/21/apple-stores-limited-iphone-duo-for-walk-in/)：声明原文、国家与地区名单、网站仍请 10 月 24 日再查看取货预约。正文把声明归于苹果，经由 MacRumors 引述。
+- [AppleInsider，2026-10-21，到店库存](https://appleinsider.com/articles/26/10/21/there-will-be-extremely-limited-iphone-duo-stock-in-store-on-friday)：同一则声明，并称新订单仍显示 2027 年 1 月 25 日。文中写明 MacRumors 首先报道了这则声明。国家名单以 MacRumors 对苹果说明的转述为准，不把 AppleInsider 没有列出的国家算成它的报道。
+
+Apple Pencil。iOS 27.2 的候选发布版于 10 月 19 日释出。Creative Strategies 分析师 Max Weinbach 的上手测试发现，USB-C Apple Pencil 可在 iPhone Duo 的内屏和外屏上使用。这不是苹果的正式宣布。MacRumors 称公开版预计在接下来一周推出，因此正文写成 10 月底前后。苹果原先的说法仍是 2026 年稍后。首发随附的 iOS 在 27.2 正式发布前不包含这项支持。没有 Apple Pencil Pro 的依据。
+
+来源：
+
+- [MacRumors，2026-10-21，Pencil](https://www.macrumors.com/2026/10/21/iphone-duo-apple-pencil-support-ios-27-2/)：Weinbach 指出支持随 iOS 27.2 到来；他安装 10 月 19 日的 RC 后，USB-C 款可在内外屏上书写、标注和滚动；公开版预计下周发布。
+- [AppleInsider，2026-10-21，Pencil](https://appleinsider.com/articles/26/10/21/apple-pencil-support-arrives-on-iphone-duo-with-ios-272)：苹果原来说 2026 年结束前支持；USB-C Pencil 可用于内外屏；引用 Weinbach 10 月 21 日的帖，RC 于周一释出。
