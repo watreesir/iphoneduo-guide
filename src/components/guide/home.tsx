@@ -112,7 +112,7 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '它能替代手机和平板吗？',
-          '支持 Split View 分屏，但仍运行 iOS。Apple Pencil（USB-C）支持要到今年稍后推出；不要默认首发即可替代现有 iPad 工作流。现有 App 可以在 Duo 上运行。Apple 说明，用 iOS 26 SDK 或更早版本构建的应用，在展开后会显示在内屏中央，窗口周围留有空白；用 iOS 27 SDK 构建的会铺满内屏的大部分；用 iOS 27.1 SDK 或更新版本构建的才会延伸到整个内屏。某个日常 App 在开售时是否已为铺满内屏而重新构建，取决于各自的开发者。',
+          '支持 Split View 分屏，但仍运行 iOS。iOS 27.2 的候选发布版已经支持 Apple Pencil（USB-C），内屏和外屏都可以用。这是分析师 Max Weinbach 的上手测试，不是苹果的正式宣布。正式版预计在 10 月底前后推出。首发随附的 iOS 版本在 27.2 发布前不包含这项支持，不要默认开售当天就能替代现有 iPad 工作流。现有 App 可以在 Duo 上运行。Apple 说明，用 iOS 26 SDK 或更早版本构建的应用，在展开后会显示在内屏中央，窗口周围留有空白；用 iOS 27 SDK 构建的会铺满内屏的大部分；用 iOS 27.1 SDK 或更新版本构建的才会延伸到整个内屏。某个日常 App 在开售时是否已为铺满内屏而重新构建，取决于各自的开发者。',
           '/buying-guide',
         ],
       ]
@@ -150,7 +150,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Can it replace a phone and a tablet?'),
           t(
-            'Split View is supported, but this is still iOS. Apple Pencil (USB-C) support arrives later this year, so do not assume your iPad workflow is available at launch. Existing apps run on Duo. Apple says a build made with the iOS 26 SDK or earlier appears in the center of the open display with empty space around the window, a build with the iOS 27 SDK fills most of the inner display, and the iOS 27.1 SDK or later extends an app across the full display. Whether a given everyday app is rebuilt for that full display at launch depends on each developer.'
+            'Split View is supported, but this is still iOS. The iOS 27.2 release candidate already supports Apple Pencil (USB-C) on both the inner and outer displays, according to hands-on testing by analyst Max Weinbach, not an Apple announcement. A public release is expected around the end of October. The launch version of iOS does not include Pencil support until 27.2 ships, so do not assume your iPad workflow is available on day one. Existing apps run on Duo. Apple says a build made with the iOS 26 SDK or earlier appears in the center of the open display with empty space around the window, a build with the iOS 27 SDK fills most of the inner display, and the iOS 27.1 SDK or later extends an app across the full display. Whether a given everyday app is rebuilt for that full display at launch depends on each developer.'
           ),
           '/buying-guide',
         ],
