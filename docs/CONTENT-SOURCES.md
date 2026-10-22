@@ -235,3 +235,9 @@ Apple Pencil。iOS 27.2 的候选发布版于 10 月 19 日释出。Creative Str
 
 - [MacRumors，2026-10-21，Pencil](https://www.macrumors.com/2026/10/21/iphone-duo-apple-pencil-support-ios-27-2/)：Weinbach 指出支持随 iOS 27.2 到来；他安装 10 月 19 日的 RC 后，USB-C 款可在内外屏上书写、标注和滚动；公开版预计下周发布。
 - [AppleInsider，2026-10-21，Pencil](https://appleinsider.com/articles/26/10/21/apple-pencil-support-arrives-on-iphone-duo-with-ios-272)：苹果原来说 2026 年结束前支持；USB-C Pencil 可用于内外屏；引用 Weinbach 10 月 21 日的帖，RC 于周一释出。
+
+# 2026-10-22：购买指南与发布新闻里的 Pencil 旧句
+
+核查时间：2026-10-22 02:15 UTC。上一节写明，当时没有改购买指南里「手写要再等等」的那一句，发布新闻页也保留了「今年稍后」。这两处现在与首页、规格页对齐：iOS 27.2 候选发布版已在 Max Weinbach 的上手测试中支持 USB-C Apple Pencil，内外屏都可以用，不是苹果宣布；正式版预计 10 月底前后；首发随附的 iOS 在 27.2 发布前不包含这项支持。
+
+规格页里「苹果原先说 2026 年稍后」保留，因为后面已经接上 27.2。`docs/evidence/` 与 `docs/MULTILINGUAL-ENGLISH-BASELINE-2026-09-13.json` 是当时的页面快照，不改。上面登记表里苹果 9 月 9 日新闻稿的「今年稍后」仍指新闻稿原文，不是现在的页面结论。
