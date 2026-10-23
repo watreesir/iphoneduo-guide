@@ -241,3 +241,19 @@ Apple Pencil。iOS 27.2 的候选发布版于 10 月 19 日释出。Creative Str
 核查时间：2026-10-22 02:15 UTC。上一节写明，当时没有改购买指南里「手写要再等等」的那一句，发布新闻页也保留了「今年稍后」。这两处现在与首页、规格页对齐：iOS 27.2 候选发布版已在 Max Weinbach 的上手测试中支持 USB-C Apple Pencil，内外屏都可以用，不是苹果宣布；正式版预计 10 月底前后；首发随附的 iOS 在 27.2 发布前不包含这项支持。
 
 规格页里「苹果原先说 2026 年稍后」保留，因为后面已经接上 27.2。`docs/evidence/` 与 `docs/MULTILINGUAL-ENGLISH-BASELINE-2026-09-13.json` 是当时的页面快照，不改。上面登记表里苹果 9 月 9 日新闻稿的「今年稍后」仍指新闻稿原文，不是现在的页面结论。
+
+# 2026-10-23：App Store 的 “Made for iPhone Duo” 标签
+
+核查时间：2026-10-23 02:00 UTC。只在首页「能否替代手机和平板」和购买指南「笔记或平板用途」已有的 SDK 三档说明之后加一句。到店库存、Apple Pencil、保修费、价格、尺寸和已有三档措辞未改。
+
+MacRumors 在 2026-10-22 引述苹果新闻稿：
+
+- App Store 会给符合 “Made for iPhone Duo” 的 App 加标签。要为 iPhone Duo 优化，开发者需要用 iOS 27.1 SDK 或更新版本构建。正文因此写成：该标签用于以 iOS 27.1 SDK 或更新版本构建、并为 Duo 优化的 App。
+- 苹果点出超过 50 款已经或即将为 iPhone Duo 完全优化的第三方 App。正文只举 Netflix、Prime Video、Zoom 和 Slack。同一篇还提到 MLB、Lyft 以及其他应用，页面不逐一列出。
+- 苹果称，未来几周 Microsoft Word 和 Outlook 会推出 “desktop-class experience”。正文写成桌面级体验，不另写功能细节。
+- 这两篇也重述了 iOS 26 / 27 / 27.1 SDK 的显示差别。正文不改已有三档说明，也不采用评论区的 black bar 说法。
+
+来源：
+
+- [MacRumors，2026-10-22，标签](https://www.macrumors.com/2026/10/22/made-for-iphone-duo-app-store-label/)：苹果说 App Store 会标注 “Made for iPhone Duo”；为 Duo 优化需要用 iOS 27.1 SDK 或更新版本构建。
+- [MacRumors，2026-10-22，App 名单](https://www.macrumors.com/2026/10/22/apple-highlights-iphone-duo-apps/)：超过 50 款已经或即将优化；点名 Netflix、Prime Video、MLB、Zoom、Slack、Lyft 等；Word 与 Outlook 将在未来几周提供 desktop-class experience。
