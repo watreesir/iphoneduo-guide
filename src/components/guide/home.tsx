@@ -107,7 +107,7 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻买到吗？',
-          '预购已于 10 月 16 日开始，并很快售罄。开售时刻下的订单预计 10 月 23 日送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场在 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
+          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场在 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
           '/release-date',
         ],
         [
@@ -143,7 +143,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders opened October 16 and sold out quickly. Orders placed at the opening were scheduled for October 23. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets follow on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
+            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets follow on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
           ),
           '/release-date',
         ],
@@ -303,9 +303,9 @@ export function Home({ locale }: { locale: Language }) {
           </h2>
           <p>
             {zh
-              ? '美国时间 10 月 16 日上午约 5:30，苹果美国商店的全部配置都显示 2027 年 1 月 25 日送达。开售时刻的订单仍定于 10 月 23 日送达。'
+              ? '美国时间 10 月 16 日上午约 5:30，苹果美国商店的全部配置都显示 2027 年 1 月 25 日送达。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。'
               : t(
-                  'By about 5:30 a.m. Pacific Time on October 16, every US configuration on Apple’s store showed January 25, 2027. Opening orders are still scheduled for October 23.'
+                  'By about 5:30 a.m. Pacific Time on October 16, every US configuration on Apple’s store showed January 25, 2027. iPhone Duo launched October 23, and first-wave preorders were delivered.'
                 )}
           </p>
           <Link
