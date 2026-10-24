@@ -1,10 +1,83 @@
 import { getText } from '@/lib/guide/locales/server';
 import Link from 'next/link';
+import { Fragment } from 'react';
 import { Experience } from '@/components/experience/experience';
 import { OpenSourceLinks } from '@/components/experience/open-source-links';
 import { sources } from '@/lib/guide/product';
 import { localPath, pageMetadata, type Language } from '@/lib/guide/site';
 import '@/styles/experience.css';
+
+interface ContextualGuide {
+  before: string;
+  parts: readonly { href: string; label: string }[];
+  join: readonly string[];
+  after: string;
+}
+
+const contextualGuides: Partial<Record<Language, ContextualGuide>> = {
+  en: {
+    before:
+      'The phone on this page is a browser simulation. For the announced device, read the ',
+    parts: [
+      {
+        href: '/size-comparison',
+        label: 'iPhone Duo screen size comparison',
+      },
+      { href: '/storage', label: 'iPhone Duo storage options' },
+      { href: '/release-date', label: 'iPhone Duo release date' },
+    ],
+    join: [', the ', ', and the '],
+    after: '.',
+  },
+  ja: {
+    before:
+      'このページの端末はブラウザ上のシミュレーションです。発表された製品は',
+    parts: [
+      { href: '/size-comparison', label: 'iPhone Duoの画面サイズ比較' },
+      { href: '/storage', label: 'iPhone Duoのストレージ' },
+      { href: '/specs', label: 'iPhone Duoの仕様' },
+    ],
+    join: ['、', '、'],
+    after: 'で確認できます。',
+  },
+  es: {
+    before:
+      'El teléfono de esta página es una simulación en el navegador. Para el dispositivo anunciado, consulta las ',
+    parts: [
+      { href: '/specs', label: 'especificaciones del iPhone Duo' },
+      {
+        href: '/release-date',
+        label: 'fecha de lanzamiento del iPhone Duo',
+      },
+      {
+        href: '/size-comparison',
+        label: 'comparación del tamaño de pantalla del iPhone Duo',
+      },
+    ],
+    join: [', la ', ' y la '],
+    after: '.',
+  },
+  zh: {
+    before: '页面里的手机是浏览器模拟。要看已发布的产品，请阅读',
+    parts: [
+      { href: '/specs', label: 'iPhone Duo 规格参数' },
+      { href: '/storage', label: 'iPhone Duo 存储容量' },
+      { href: '/release-date', label: 'iPhone Duo 上市时间' },
+    ],
+    join: ['、', '和'],
+    after: '。',
+  },
+  ko: {
+    before: '이 페이지의 휴대폰은 브라우저 시뮬레이션입니다. 발표된 제품은 ',
+    parts: [
+      { href: '/specs', label: 'iPhone Duo 사양' },
+      { href: '/release-date', label: 'iPhone Duo 출시일' },
+      { href: '/size-comparison', label: 'iPhone Duo 화면 크기 비교' },
+    ],
+    join: [', ', ', '],
+    after: '에서 확인하세요.',
+  },
+};
 
 const guideLinks = {
   zh: [
@@ -69,6 +142,7 @@ export default async function Page({ params }: Props) {
   const t = getText(locale);
 
   const zh = locale === 'zh';
+  const contextual = contextualGuides[locale];
   return (
     <main id="main" className="experience-page">
       <Experience locale={locale} />
@@ -105,6 +179,18 @@ export default async function Page({ params }: Props) {
                 'For example, compare how your photo crops in landscape and portrait, then make a folding demo. Use the tool to explore the shape, compose screen content and create presentation material. Grip comfort, real app compatibility and performance still require a physical device.'
               )}
         </p>
+        {contextual && (
+          <p>
+            {contextual.before}
+            {contextual.parts.map((part, index) => (
+              <Fragment key={part.href}>
+                {index > 0 ? contextual.join[index - 1] : null}
+                <Link href={localPath(locale, part.href)}>{part.label}</Link>
+              </Fragment>
+            ))}
+            {contextual.after}
+          </p>
+        )}
         <p>
           {zh
             ? '3D 导览与影片使用 Apple 公开产品展示中的模型、材质、壁纸及动画资源，相关权利归原权利人所有。本站制作了导览控件与创作工具。另设的可操作手机模拟器使用本站重建的模型和应用界面，不能运行真实 iOS 或安装 App Store 应用。'

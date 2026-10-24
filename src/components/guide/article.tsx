@@ -53,6 +53,7 @@ export function Article({
     notFound();
   const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   const Body = page.data.body;
+  const headline = page.data.headline || page.data.title;
   const path = `${isNews ? '/news' : ''}/${slug}`;
   const related = ['price', 'release-date', 'specs', 'buying-guide']
     .filter((s) => s !== slug)
@@ -62,7 +63,7 @@ export function Article({
   const schema = {
     '@context': 'https://schema.org',
     '@type': isNews ? 'NewsArticle' : 'Article',
-    headline: page.data.title,
+    headline,
     description: page.data.summary,
     datePublished: `${page.data.date}T00:00:00+08:00`,
     dateModified: page.data.reviewedAt || page.data.date,
@@ -90,7 +91,7 @@ export function Article({
       </Link>
       <header className="article-header">
         <p className="eyebrow">{page.data.section}</p>
-        <h1>{page.data.title}</h1>
+        <h1>{headline}</h1>
         <p className="article-deck">{page.data.summary}</p>
         {slug === 'price' && (
           <nav
@@ -216,7 +217,7 @@ export function Article({
                 key={p.url}
               >
                 <span className="eyebrow">{p.data.section}</span>
-                <h3>{p.data.title}</h3>
+                <h3>{p.data.headline || p.data.title}</h3>
               </Link>
             ))}
           </div>

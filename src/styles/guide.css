@@ -499,6 +499,12 @@ h2 {
   margin-top: 21px;
   max-width: 380px;
 }
+.news-feature-copy .body-links a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #98afaa;
+}
 .news-feature .text-link {
   margin-top: 25px;
 }
