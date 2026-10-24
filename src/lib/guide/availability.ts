@@ -20,6 +20,19 @@ export function availableLanguages(path: string): readonly Language[] {
   return publishedLanguages[path] ?? languages;
 }
 
+// Sitemap submission is a crawl-budget subset. HTML hreflang, the language
+// menu, and indexability keep using availableLanguages() for every locale.
+const sitemapLocalizedLanguages = new Set<Language>(['ja', 'es', 'zh']);
+const sitemapLocalizedPaths = new Set(['/experience', '/price']);
+
+export function sitemapLanguages(path: string): readonly Language[] {
+  return availableLanguages(path).filter(
+    (locale) =>
+      locale === 'en' ||
+      (sitemapLocalizedPaths.has(path) && sitemapLocalizedLanguages.has(locale))
+  );
+}
+
 export function isPageAvailable(path: string, locale: string) {
   return availableLanguages(path).some((language) => language === locale);
 }

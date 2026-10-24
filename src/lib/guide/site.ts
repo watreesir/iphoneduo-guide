@@ -15,6 +15,14 @@ export function localPath(locale: string, path = '/') {
   const prefix = locale === 'en' ? '' : `/${locale}`;
   return `${prefix}${path === '/' ? (prefix ? '' : '/') : path}`;
 }
+
+// Next metadata prints the site root as origin with no trailing slash.
+// `new URL('/').href` keeps the slash, so sitemap loc and alternates use this.
+export function absolutePageUrl(path: string) {
+  const url = new URL(path, siteUrl);
+  if (url.pathname === '/' && url.searchParams.size === 0) return url.origin;
+  return url.href;
+}
 export function pageMetadata(
   locale: string,
   path: string,
