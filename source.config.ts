@@ -117,25 +117,21 @@ export const blog = defineCollections({
   }),
 });
 
+const articleFrontmatter = frontmatterSchema.extend({
+  summary: z.string(),
+  headline: z.string().optional(),
+  reviewedAt: z.string().datetime().optional(),
+  correction: z.string().optional(),
+  date: z.string().date(),
+  section: z.string(),
+});
 export const guide = defineCollections({
   type: 'doc',
   dir: 'content/guide',
-  schema: frontmatterSchema.extend({
-    summary: z.string(),
-    reviewedAt: z.string().datetime().optional(),
-    correction: z.string().optional(),
-    date: z.string().date(),
-    section: z.string(),
-  }),
+  schema: articleFrontmatter,
 });
 export const news = defineCollections({
   type: 'doc',
   dir: 'content/news',
-  schema: frontmatterSchema.extend({
-    summary: z.string(),
-    reviewedAt: z.string().datetime().optional(),
-    correction: z.string().optional(),
-    date: z.string().date(),
-    section: z.string(),
-  }),
+  schema: articleFrontmatter,
 });

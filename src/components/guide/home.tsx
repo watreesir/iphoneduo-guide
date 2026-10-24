@@ -308,6 +308,14 @@ export function Home({ locale }: { locale: Language }) {
                   'By about 5:30 a.m. Pacific Time on October 16, every US configuration on Apple’s store showed January 25, 2027. iPhone Duo launched October 23, and first-wave preorders were delivered.'
                 )}
           </p>
+          {locale === 'en' && (
+            <p className="body-links">
+              Compare the <Link href="/specs">iPhone Duo specs</Link> and the{' '}
+              <Link href="/storage">iPhone Duo storage options</Link>, then
+              check the{' '}
+              <Link href="/release-date">iPhone Duo release date</Link>.
+            </p>
+          )}
           <Link
             className="text-link"
             href={href('/news/iphone-duo-preorders-sold-out')}
