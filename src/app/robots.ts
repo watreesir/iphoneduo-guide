@@ -7,7 +7,13 @@ export default function robots(): MetadataRoute.Robots {
           userAgent: '*',
           allow: '/',
           // Heavy 3D binaries. Viewer HTML, JS, and CSS stay crawlable.
-          disallow: ['/api/', '/experience/viewer/assets/'],
+          // RSC prefetch query strings are not documents; Google renders HTML.
+          disallow: [
+            '/api/',
+            '/experience/viewer/assets/',
+            '/*?_rsc=',
+            '/*&_rsc=',
+          ],
         }
       : { userAgent: '*', disallow: '/' },
     ...(canIndex && { sitemap: `${siteUrl}/sitemap.xml` }),
