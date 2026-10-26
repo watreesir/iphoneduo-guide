@@ -1790,6 +1790,84 @@ body:has(dialog[open]) {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.price-region-pages {
+  margin: 4px 0 8px;
+}
+.price-region-pages h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+.price-region-pages nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.price-region-pages a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.breadcrumb a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.checked-note {
+  margin: 36px 0 0 230px;
+  max-width: 810px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.checked-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.table-source {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.prose a.emulator-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin: 8px 0 4px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #0071e3;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+.prose a.emulator-cta:hover {
+  background: #0064cc;
+  text-decoration: none;
+}
+@media (max-width: 800px) {
+  .checked-note {
+    margin-left: 0;
+  }
+}
 .prose span[id] {
   scroll-margin-top: 100px;
 }

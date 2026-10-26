@@ -14,6 +14,9 @@ const publishedLanguages: Partial<Record<string, readonly Language[]>> = {
   '/make-iphone-duo-animation': languages,
   '/size-comparison': languages,
   '/storage': languages,
+  '/price/hong-kong': ['en'],
+  '/price/china-price': ['en'],
+  '/emulator': ['en'],
 };
 
 export function availableLanguages(path: string): readonly Language[] {

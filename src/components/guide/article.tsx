@@ -8,11 +8,25 @@ import { localizeData } from '@/lib/guide/locales/text';
 import { getText } from '@/lib/guide/locales/server';
 import { languageInfo } from '@/lib/guide/locales/config';
 import Link from 'next/link';
-import { PriceTable, SpecsTable } from './product-tables';
+import {
+  ChinaPriceDetail,
+  HongKongPriceDetail,
+  PriceTable,
+  SpecsTable,
+} from './product-tables';
 import { ArrowLeft } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { guideSource, newsSource } from '@/lib/guide/source';
 import { copy } from '@/lib/guide/copy';
+import {
+  breadcrumbJsonLd,
+  checkedNote,
+  faqPageJsonLd,
+  homeGuideLink,
+  regionCrumbName,
+  regionProductJsonLd,
+  showRelatedGuides,
+} from '@/lib/guide/structured-data';
 import {
   localPath,
   pageMetadata,
@@ -20,6 +34,34 @@ import {
   canIndex,
   type Language,
 } from '@/lib/guide/site';
+
+function JsonLd({ data }: { data: { '@type': string } }) {
+  return (
+    <script
+      type="application/ld+json"
+      // biome-ignore lint/security/noDangerouslySetInnerHtml: Trusted JSON-LD with escaped HTML delimiters.
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(data).replace(/</g, '\u003c'),
+      }}
+    />
+  );
+}
+
+function PriceRegionPages({ locale }: { locale: Language }) {
+  return (
+    <section className="price-region-pages">
+      <h2>Prices by region</h2>
+      <nav aria-label="Prices by region">
+        <Link href={localPath(locale, '/price/hong-kong')}>
+          iPhone Duo Hong Kong price
+        </Link>
+        <Link href={localPath(locale, '/price/china-price')}>
+          iPhone Duo China price
+        </Link>
+      </nav>
+    </section>
+  );
+}
 export function articleMetadata(locale: string, slug: string, isNews = false) {
   const page = (isNews ? newsSource : guideSource).getPage(
     slug.split('/'),
@@ -60,6 +102,10 @@ export function Article({
     .slice(0, 3)
     .map((s) => guideSource.getPage([s], locale))
     .filter((p) => p !== undefined);
+  const faq = page.data.faq;
+  const offerRegion = page.data.offerRegion;
+  const breadcrumbParent = page.data.breadcrumbParent;
+  const crumbName = regionCrumbName(slug) || headline;
   const schema = {
     '@context': 'https://schema.org',
     '@type': isNews ? 'NewsArticle' : 'Article',
@@ -71,17 +117,18 @@ export function Article({
     author: { '@type': 'Organization', name: 'iPhone Duo Guide' },
     mainEntityOfPage: new URL(localPath(locale, path), siteUrl).href,
   };
+  const jsonLd = [
+    schema,
+    ...(faq ? [faqPageJsonLd(faq)] : []),
+    ...(offerRegion ? [regionProductJsonLd(offerRegion)] : []),
+    ...(breadcrumbParent ? [breadcrumbJsonLd(path, crumbName)] : []),
+  ];
+  const showCheckedNote =
+    Boolean(breadcrumbParent || offerRegion) || slug === 'emulator';
   return (
     <main id="main" className="article-main">
-      {canIndex && (
-        <script
-          type="application/ld+json"
-          // biome-ignore lint/security/noDangerouslySetInnerHtml: Trusted JSON-LD with escaped HTML delimiters.
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(/</g, '\u003c'),
-          }}
-        />
-      )}
+      {canIndex &&
+        jsonLd.map((data) => <JsonLd data={data} key={data['@type']} />)}
       <Link
         className="back-link"
         href={localPath(locale, isNews ? '/news' : '/')}
@@ -90,6 +137,17 @@ export function Article({
         {isNews ? c.news : c.back}
       </Link>
       <header className="article-header">
+        {breadcrumbParent && (
+          <nav className="breadcrumb" aria-label="Breadcrumb">
+            <Link href={localPath(locale, '/')}>Home</Link>
+            <span aria-hidden="true"> › </span>
+            <Link href={localPath(locale, breadcrumbParent)}>
+              iPhone Duo price
+            </Link>
+            <span aria-hidden="true"> › </span>
+            <span>{crumbName}</span>
+          </nav>
+        )}
         <p className="eyebrow">{page.data.section}</p>
         <h1>{headline}</h1>
         <p className="article-deck">{page.data.summary}</p>
@@ -111,6 +169,10 @@ export function Article({
             </a>
           </nav>
         )}
+        {slug === 'price' &&
+          (locale === 'en' || isPageAvailable('/price/hong-kong', locale)) && (
+            <PriceRegionPages locale={locale} />
+          )}
         <div className="article-byline">
           <span>iPhone Duo Guide</span>
           <time dateTime={page.data.reviewedAt || page.data.date}>
@@ -169,6 +231,8 @@ export function Article({
               PriceTable: () => <PriceTable locale={locale} />,
               HongKongPrices: () => <PriceTable locale={locale} region="hkd" />,
               ChinaPrices: () => <PriceTable locale={locale} region="cny" />,
+              HongKongPriceDetail,
+              ChinaPriceDetail,
               SpecsTable: () => <SpecsTable locale={locale} />,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
@@ -205,9 +269,20 @@ export function Article({
               ),
             }}
           />
+          {faq && (
+            <section id="faq">
+              <h2>FAQ</h2>
+              {faq.map((item) => (
+                <div key={item.q}>
+                  <h3>{item.q}</h3>
+                  <p>{item.a}</p>
+                </div>
+              ))}
+            </section>
+          )}
         </article>
       </div>
-      {!['about', 'privacy', 'editorial-policy'].includes(slug) && (
+      {showRelatedGuides(slug, offerRegion) && (
         <section className="related-section">
           <h2>{c.related}</h2>
           <div className="related-grid">
@@ -222,6 +297,12 @@ export function Article({
             ))}
           </div>
         </section>
+      )}
+      {showCheckedNote && (
+        <p className="checked-note">
+          {checkedNote}{' '}
+          <Link href={localPath(locale, '/')}>{homeGuideLink}</Link>
+        </p>
       )}
     </main>
   );

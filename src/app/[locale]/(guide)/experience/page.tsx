@@ -252,6 +252,13 @@ export default async function Page({ params }: Props) {
             {zh ? '返回首页' : t('Back to the guide')}
           </Link>
         </nav>
+        {locale === 'en' && (
+          <p>
+            <Link href="/emulator">
+              Developers: run the iPhone Duo simulator in Xcode
+            </Link>
+          </p>
+        )}
       </section>
     </main>
   );
