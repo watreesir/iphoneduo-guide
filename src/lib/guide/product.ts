@@ -28,6 +28,59 @@ export const product = {
     { storage: '2TB', usd: 3199, gbp: 3199, hkd: 27999, cny: 26499 },
   ],
 };
+// Re-checked 2026-10-26. Do not change `prices` or `pricesReviewedAt` here.
+export const pricesCheckedAt = '2026-10-26';
+type Sku = { starWhite: string; nightSky: string };
+export const partNumbers: {
+  // https://www.apple.com/hk/shop/buy-iphone/iphone-duo
+  hkd: Record<string, Sku>;
+  // https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+  cny: Record<string, Sku>;
+} = {
+  hkd: {
+    '256GB': { starWhite: 'MK2D4ZA/A', nightSky: 'MK2E4ZA/A' },
+    '512GB': { starWhite: 'MK2F4ZA/A', nightSky: 'MK2G4ZA/A' },
+    '1TB': { starWhite: 'MK2H4ZA/A', nightSky: 'MK2J4ZA/A' },
+    '2TB': { starWhite: 'MK2K4ZA/A', nightSky: 'MK2L4ZA/A' },
+  },
+  cny: {
+    '256GB': { starWhite: 'MK2M4CH/A', nightSky: 'MK2N4CH/A' },
+    '512GB': { starWhite: 'MK2P4CH/A', nightSky: 'MK2Q4CH/A' },
+    '1TB': { starWhite: 'MK2T4CH/A', nightSky: 'MK2U4CH/A' },
+    '2TB': { starWhite: 'MK2V4CH/A', nightSky: 'MK2W4CH/A' },
+  },
+};
+// https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+export const cnyInstallment24: Record<string, number> = {
+  '256GB': 667,
+  '512GB': 750,
+  '1TB': 896,
+  '2TB': 1105,
+};
+// https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+export const cnyIncludedTax: Record<string, number> = {
+  '256GB': 1847,
+  '512GB': 2077,
+  '1TB': 2480,
+  '2TB': 3055,
+};
+export const appleCare = {
+  // https://www.apple.com/hk/shop/buy-iphone/iphone-duo
+  hkd: 2599,
+  // https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+  cny: 2599,
+  // https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+  cnyMonthly24: 109,
+};
+// https://www.apple.com/hk/shop/buy-iphone/iphone-duo
+// https://www.apple.com.cn/shop/buy-iphone/iphone-duo
+export const purchaseLimit = 2;
+export const wirelessChargingMaxW = {
+  // https://www.apple.com/hk/en/iphone-duo/specs/
+  hkd: 25,
+  // https://www.apple.com.cn/iphone-duo/specs/
+  cny: 15,
+};
 export const eventVideo = {
   id: '39BalPDuTo0',
   url: 'https://www.youtube.com/watch?v=39BalPDuTo0',

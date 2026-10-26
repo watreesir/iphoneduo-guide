@@ -179,6 +179,11 @@ export function Home({ locale }: { locale: Language }) {
           <p className="hero-experience-note">
             {zh ? '展开，换上你的照片。' : t('Open it. Make it yours.')}
           </p>
+          {!zh && locale === 'en' && (
+            <p className="hero-experience-note">
+              Looking for an <Link href="/emulator">iPhone Duo emulator</Link>?
+            </p>
+          )}
         </div>
         <figure className="hero-figure">
           <img
@@ -227,6 +232,14 @@ export function Home({ locale }: { locale: Language }) {
           {zh ? '各地对比' : t('Compare regions')}
         </Link>
       </p>
+      {!zh && locale === 'en' && (
+        <p className="fact-note">
+          Price details:{' '}
+          <Link href="/price/hong-kong">iPhone Duo Hong Kong price</Link>
+          {' · '}
+          <Link href="/price/china-price">iPhone Duo China price</Link>
+        </p>
+      )}
       <EventVideo locale={locale} />
       <section className="essentials-section" aria-labelledby="essentials">
         <div className="section-heading">

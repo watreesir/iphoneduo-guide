@@ -1,7 +1,15 @@
 import { languageInfo } from '@/lib/guide/locales/config';
 import { getText } from '@/lib/guide/locales/server';
 import type { Language } from '@/lib/guide/site';
-import { product, sources, specRows } from '@/lib/guide/product';
+import {
+  cnyIncludedTax,
+  cnyInstallment24,
+  partNumbers,
+  pricesCheckedAt,
+  product,
+  sources,
+  specRows,
+} from '@/lib/guide/product';
 function Table({
   children,
   label,
@@ -120,5 +128,87 @@ export function SpecsTable({ locale }: { locale: Language }) {
         ))}
       </tbody>
     </Table>
+  );
+}
+
+function hkdAmount(amount: number) {
+  return `HK$${amount.toLocaleString('en-US')}`;
+}
+function rmbAmount(amount: number) {
+  return `RMB ${amount.toLocaleString('en-US')}`;
+}
+function SourceLine({ href }: { href: string }) {
+  return (
+    <p className="table-source">
+      <a href={href}>{href}</a>
+      {' · '}
+      Checked {pricesCheckedAt}
+    </p>
+  );
+}
+
+export function HongKongPriceDetail() {
+  return (
+    <>
+      <Table className="price-table" label="Hong Kong price by storage">
+        <thead>
+          <tr>
+            <th>Capacity</th>
+            <th>Price</th>
+            <th>Part number, Star White</th>
+            <th>Part number, Night Sky</th>
+          </tr>
+        </thead>
+        <tbody>
+          {product.prices.map((row) => {
+            const sku = partNumbers.hkd[row.storage];
+            return (
+              <tr key={row.storage}>
+                <td>{row.storage}</td>
+                <td>{hkdAmount(row.hkd)}</td>
+                <td>{sku?.starWhite}</td>
+                <td>{sku?.nightSky}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </Table>
+      <SourceLine href={sources.hk} />
+    </>
+  );
+}
+
+export function ChinaPriceDetail() {
+  return (
+    <>
+      <Table className="price-table" label="China price by storage">
+        <thead>
+          <tr>
+            <th>Capacity</th>
+            <th>Price</th>
+            <th>Star White</th>
+            <th>Night Sky</th>
+            <th>24-month 0% (about, per month)</th>
+            <th>Included VAT and other statutory taxes (about)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {product.prices.map((row) => {
+            const sku = partNumbers.cny[row.storage];
+            return (
+              <tr key={row.storage}>
+                <td>{row.storage}</td>
+                <td>{rmbAmount(row.cny)}</td>
+                <td>{sku?.starWhite}</td>
+                <td>{sku?.nightSky}</td>
+                <td>{rmbAmount(cnyInstallment24[row.storage] ?? 0)}</td>
+                <td>{rmbAmount(cnyIncludedTax[row.storage] ?? 0)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </Table>
+      <SourceLine href={sources.cn} />
+    </>
   );
 }

@@ -124,6 +124,9 @@ const articleFrontmatter = frontmatterSchema.extend({
   correction: z.string().optional(),
   date: z.string().date(),
   section: z.string(),
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
+  offerRegion: z.enum(['hkd', 'cny']).optional(),
+  breadcrumbParent: z.string().optional(),
 });
 export const guide = defineCollections({
   type: 'doc',
