@@ -276,3 +276,16 @@ MacRumors 在 2026-10-22 引述苹果新闻稿：
 
 - [MacRumors，2026-10-23 13:16 PDT，取货预约恢复](https://www.macrumors.com/2026/10/23/iphone-duo-apple-store-pickup-resuming/)：澳、中、日、韩重新开放且时段极少；美、加、英、新加坡仍显示 10 月 24 日再查看，并预计随各地进入星期六而开放；送达预计仍在 1 月下旬。
 - [MacRumors，2026-10-23 04:27 PDT，当天哪里能买](https://www.macrumors.com/2026/10/23/iphone-duo-apple-store-pickup-available-today/)：当天正式上市，首批预购正在送达；预购开始后约 30 分钟内美国新订单被推到 2027 年 1 月 25 日。文中的到店库存和美国限购两台不写入本轮正文。
+
+# 2026-10-27：iOS 27.2 已正式发布
+
+核查时间：2026-10-27 02:00 UTC。只改首页、发布新闻、规格页和购买指南里仍把 iOS 27.2 写成候选发布版、或写成预计 10 月底前后推出的当前句子。上面 2026-10-22 与 2026-10-24 两节保留，它们记录的是当时的来源和当时的页面结论，不回写。标题没有这句过时说法，不改。规格页和购买指南的 title、description、summary 没有这句，不改。发布新闻的 description 与 summary 本身写着候选版，只替换那一句；页面的 meta description 用的是 summary。路由、robots、sitemap 文件不改。改过的 mdx 把 reviewedAt 改为 2026-10-27T02:00:00Z，页面的 dateModified 会跟着这一个字段变。
+
+iOS 27.2 已于 2026 年 10 月 26 日正式发布。MacRumors 引述 Apple 单独给出的 iPhone Duo 发布说明，原文是：“iPhone Duo gets support for Apple Pencil, as well as Edge Light to illuminate your face during video calls.” Apple 只写了 “Apple Pencil”，没有写型号。正文因此同时写下 Edge Light，不把任何 Pencil 型号写成苹果已经确认。同一篇写明，可以在 Settings > General > Software Update 通过空中下载安装。
+
+USB-C 款能在内屏和外屏上使用，仍只来自 Max Weinbach 对 10 月 19 日候选发布版的上手测试，不是这次正式发布说明，也不把它升级成正式版已经复测。Apple Pencil Pro 仍未确认。首发随附的 iOS 不包含这项支持，这句话改为过去时。
+
+来源：
+
+- [MacRumors，2026-10-26，iOS 27.2 发布](https://www.macrumors.com/2026/10/26/apple-releases-ios-27-2/)：发布日期、上面这句 iPhone Duo 发布说明原文，以及 Settings > General > Software Update。本站没有另开 Apple 的发布说明原页。文中的 Siri 语言、Apple TV 档案和其他非 Duo 手写功能不写入正文。
+- [MacRumors，2026-10-21，Pencil](https://www.macrumors.com/2026/10/21/iphone-duo-apple-pencil-support-ios-27-2/) 与 [AppleInsider，2026-10-21](https://appleinsider.com/articles/26/10/21/apple-pencil-support-arrives-on-iphone-duo-with-ios-272)：仍只支撑 Weinbach 在候选发布版上的 USB-C 上手测试，不支撑型号或 Pencil Pro。
