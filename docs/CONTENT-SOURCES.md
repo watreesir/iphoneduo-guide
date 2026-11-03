@@ -289,3 +289,21 @@ USB-C 款能在内屏和外屏上使用，仍只来自 Max Weinbach 对 10 月 1
 
 - [MacRumors，2026-10-26，iOS 27.2 发布](https://www.macrumors.com/2026/10/26/apple-releases-ios-27-2/)：发布日期、上面这句 iPhone Duo 发布说明原文，以及 Settings > General > Software Update。本站没有另开 Apple 的发布说明原页。文中的 Siri 语言、Apple TV 档案和其他非 Duo 手写功能不写入正文。
 - [MacRumors，2026-10-21，Pencil](https://www.macrumors.com/2026/10/21/iphone-duo-apple-pencil-support-ios-27-2/) 与 [AppleInsider，2026-10-21](https://appleinsider.com/articles/26/10/21/apple-pencil-support-arrives-on-iphone-duo-with-ios-272)：仍只支撑 Weinbach 在候选发布版上的 USB-C 上手测试，不支撑型号或 Pencil Pro。
+
+# 2026-11-03：Ternus 对 Reuters 的供货与退货表态，以及 Display Zoom
+
+核查时间：2026-11-03 02:00 UTC。购买指南与上市时间页的 title、headline、description、summary 不改。新闻 `iphone-duo-announced*` 不改。价格、模拟器、路由和组件结构不改。
+
+供货。2026 年 11 月 2 日财报后，Apple CEO John Ternus 接受 Reuters 采访。MacRumors 与 9to5Mac 转述的原话是：“Duo is constrained as of today. The ramp is going well, and we’re working hard to get it to as many customers as quickly as possible, but at this point, we’re not able to predict when supply and demand will be in balance.” 正文只把这句放在引号里，不改写成 Apple 承诺会改善或会补货。当天新订单，MacRumors 仍写 1 月，9to5Mac 仍写 1 月下旬，并写明自 10 月 16 日预购售罄后一直如此。Apple 9 月季度营收为创纪录的 $114.5 billion（1145 亿美元）。Duo 销量不在该季度业绩里，因为 Duo 在季度结束后才开售。不写同比增幅、股价、内存成本、UBS 89 天，也不写 Gurman 原先的 11 月发售计划。AppleInsider 这篇打不开，不引用。
+
+内屏。同一采访里，Ternus 说 “a very small percentage” 的机器被退回。9to5Mac 写道：“Apple is replacing those units with new models.” 不把这个比例换算成数字。这句话加在购买指南已有的 10 月 26 日声明和 10 月 30 日备忘之后。截至 2026 年 10 月 30 日 Apple 称没有召回、官网暂无面向公众的维修计划，这两句保持为截至该日的陈述，不改写。
+
+Display Zoom。MacRumors 2026 年 11 月 2 日报道：开机设置的 Appearance 页可选 Default、Medium、Large；与其他 iPhone 不同，设置里没有事后再改的 Display Zoom。MacRumors 确认 iOS 27.2 上仍缺失，并已联系 Apple，截至报道未获回应。正文写成媒体报道的现象，并提醒开机时选好文字大小，不写成 Apple 确认的限制。论坛用户转述客服“只能抹掉重设”的说法不写入。放在购买指南「下单前」清单末尾，不并进内屏裂纹那段。
+
+首页 “When can you get one?” 卡片写入上面这句供货原话，以及 1 月 / 1 月下旬的区分；卡片是纯文本，来源链接放在购买指南和上市时间页。首页 “Another 28 markets follow on October 30” 改为过去时 “followed”。上市时间页里仍用现在时转述 9 月 9 日新闻稿日程的句子这次不改。
+
+来源：
+
+- [MacRumors，2026-11-02，供货](https://www.macrumors.com/2026/11/02/iphone-duo-shortages-no-end/)：Ternus 对 Reuters 的供货原话；“a very small percentage” 被退回且 Apple 提供更换；当天订单交期在 1 月；9 月季度营收纪录 $114.5 billion，Duo 销量不在该季度。
+- [9to5Mac，2026-11-02，供货与内屏](https://9to5mac.com/2026/11/02/john-ternus-addresses-iphone-duo-supply-constraints-display-issue/)：同一原话；交期仍是 1 月下旬，自 10 月 16 日预购售罄后未变；“Apple is replacing those units with new models.”
+- [MacRumors，2026-11-02，Display Zoom](https://www.macrumors.com/2026/11/02/iphone-duo-missing-display-zoom-option/)：Appearance 的 Default / Medium / Large；设置中没有 Display Zoom；iOS 27.2 上仍缺失；已联系 Apple，截至报道未回应。

@@ -18,7 +18,7 @@ const topics = {
     [
       'release-date',
       'When can you get one?',
-      'Preorders sold out on October 16. New US orders were quoted for late January 2027.',
+      'Preorders sold out on October 16. New US orders were quoted for late January 2027. On November 2, 2026, Apple CEO John Ternus told Reuters after that day’s earnings, as reported by MacRumors and 9to5Mac: “Duo is constrained as of today. The ramp is going well, and we’re working hard to get it to as many customers as quickly as possible, but at this point, we’re not able to predict when supply and demand will be in balance.” New orders placed that day were still quoted for January (MacRumors) or late January (9to5Mac).',
     ],
     [
       'specs',
@@ -40,7 +40,7 @@ const topics = {
     [
       'release-date',
       '什么时候能买到？',
-      '10 月 16 日预购很快售罄。美国商店的新订单预计 2027 年 1 月下旬送达。',
+      '10 月 16 日预购很快售罄。美国商店的新订单预计 2027 年 1 月下旬送达。2026 年 11 月 2 日，Apple CEO John Ternus 在当天财报后接受 Reuters 采访，经 MacRumors 与 9to5Mac 转述，原话是：“Duo is constrained as of today. The ramp is going well, and we’re working hard to get it to as many customers as quickly as possible, but at this point, we’re not able to predict when supply and demand will be in balance.” 当天新下的订单，MacRumors 仍写 1 月，9to5Mac 仍写 1 月下旬。',
     ],
     [
       'specs',
@@ -107,7 +107,7 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻买到吗？',
-          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场在 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
+          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
           '/release-date',
         ],
         [
@@ -143,7 +143,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets follow on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
+            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
           ),
           '/release-date',
         ],
