@@ -307,3 +307,17 @@ Display Zoom。MacRumors 2026 年 11 月 2 日报道：开机设置的 Appearanc
 - [MacRumors，2026-11-02，供货](https://www.macrumors.com/2026/11/02/iphone-duo-shortages-no-end/)：Ternus 对 Reuters 的供货原话；“a very small percentage” 被退回且 Apple 提供更换；当天订单交期在 1 月；9 月季度营收纪录 $114.5 billion，Duo 销量不在该季度。
 - [9to5Mac，2026-11-02，供货与内屏](https://9to5mac.com/2026/11/02/john-ternus-addresses-iphone-duo-supply-constraints-display-issue/)：同一原话；交期仍是 1 月下旬，自 10 月 16 日预购售罄后未变；“Apple is replacing those units with new models.”
 - [MacRumors，2026-11-02，Display Zoom](https://www.macrumors.com/2026/11/02/iphone-duo-missing-display-zoom-option/)：Appearance 的 Default / Medium / Large；设置中没有 Display Zoom；iOS 27.2 上仍缺失；已联系 Apple，截至报道未回应。
+
+# 2026-11-04：iOS 27.3 开发者测试版的 Reachability，以及 10 月 30 日第二批改为过去时
+
+核查时间：2026-11-04 02:00 UTC。购买指南与上市时间页的 title、headline、description、summary 不改。新闻 `iphone-duo-announced*` 不改。价格、模拟器、路由和组件结构不改。没有在真机上打开 iOS 27.3。
+
+Reachability。2026 年 11 月 3 日，MacRumors 报道 iOS 27.3 beta 把 Reachability 扩展到 iPhone Duo：合上时，在左边缘向左短滑，或在右边缘向右短滑，外屏内容向左或向右平移，让那一侧更容易用拇指够到。路径是 Settings > Accessibility > Touch > Reachability，更新后默认开启。9to5Mac 称这是当天发布的开发者测试版 beta 1；与其他 iPhone 纵向下移不同，Duo 是横向。9to5Mac 写 Apple has said that iOS 27.3 will ship to all users next month，并称 mid-December 是最可能的窗口。后半句是 9to5Mac 的判断，不是 Apple 公布的日期。公开测试版“几天内”也是 9to5Mac 的预计。正文放在购买指南「合上之后 / 触及键盘」一段之后，写明尚未进入正式版，且本站未在真机核实。不写成已经解决外屏单手问题。9to5Mac 的路径少了 Touch（Settings ⇾ Accessibility ⇾ Reachability），页面采用 MacRumors 的完整路径，不把两种写法并成已核实的菜单。规格页只有 Safari 外屏宽度和方向锁定，没有单手使用说明，不加。体验页的外屏文字是音乐和桌面一瞥，不是单手使用，不加。首批评测抱怨外屏过宽、Apple 当时说会在后续更新加入，这两句不写入正文，避免读成这个问题已经被解决。
+
+10 月 30 日。上市时间页里、页面自己叙述第二批 28 个市场的将来或现在时，改为与首页一致的过去时。9 月 9 日新闻稿对 10 月 16 日预购和 10 月 23 日首发的转述保持原句。里程碑表格的日期格子不改。不补充这 28 个市场已经开售之外的新事实。
+
+来源：
+
+- [MacRumors，2026-11-03，Reachability](https://www.macrumors.com/2026/11/03/iphone-duo-reachability-ios-27-3/)：iOS 27.3 beta；外屏左右平移；Settings > Accessibility > Touch > Reachability；更新后默认开启；合上后左缘向左短滑或右缘向右短滑。
+- [9to5Mac，2026-11-03，Reachability](https://9to5mac.com/2026/11/03/ios-27-3-introduces-new-iphone-duo-feature-for-one-handed-use/)：beta 1 于 11 月 3 日发布；横向，不同于其他 iPhone 的纵向下移；目前只有开发者测试版，公开测试版预计几天内；Apple 称下个月面向所有用户推出；mid-December 是 9to5Mac 的判断。路径写法少了 Touch。
+- [Apple 新闻稿，2026-09-09](https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/)：当时的日程原文仍是 “will be available in 28 other countries and regions beginning Friday, October 30.” 上市时间页只改自己的叙述时态，不回写这句原文。
