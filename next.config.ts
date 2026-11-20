@@ -6,5 +6,17 @@ const nextConfig: NextConfig = {
   ...(process.env.DOCKER_BUILD === 'true' && { output: 'standalone' }),
   devIndicators: false,
   poweredByHeader: false,
+  async rewrites() {
+    return {
+      // After robots.txt, before the [locale] dynamic page. The key file
+      // must stay at the host root so IndexNow can authorize every URL.
+      afterFiles: [
+        {
+          source: '/:key([A-Za-z0-9-]{8,128})\\.txt',
+          destination: '/api/indexnow/key/:key',
+        },
+      ],
+    };
+  },
 };
 export default createMDX()(createNextIntlPlugin()(nextConfig));

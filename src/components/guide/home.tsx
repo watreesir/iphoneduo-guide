@@ -1,4 +1,4 @@
-import { languageInfo } from '@/lib/guide/locales/config';
+import { isLanguage, languageInfo } from '@/lib/guide/locales/config';
 import { localizeData } from '@/lib/guide/locales/text';
 
 import { getText } from '@/lib/guide/locales/server';
@@ -88,6 +88,9 @@ const topicImages = [
 
 export function Home({ locale }: { locale: Language }) {
   const t = getText(locale);
+  const numberFormat = isLanguage(locale)
+    ? languageInfo[locale].format
+    : 'en-US';
 
   const c = localizeData(t, copy[locale === 'zh' ? 'zh' : 'en']);
   const zh = locale === 'zh';
@@ -130,12 +133,8 @@ export function Home({ locale }: { locale: Language }) {
             // biome-ignore lint/suspicious/noTemplateCurlyInString: Dollar currency symbol followed by our numbered translation placeholder.
             'Yes. The 256GB model starts at HK${0} in Hong Kong and RMB {1} in mainland China. Compare all storage tiers across four regions on our price page.',
             [
-              startingPrice.hkd.toLocaleString(
-                locale === 'en' ? 'en-US' : languageInfo[locale].format
-              ),
-              startingPrice.cny.toLocaleString(
-                locale === 'en' ? 'en-US' : languageInfo[locale].format
-              ),
+              startingPrice.hkd.toLocaleString(numberFormat),
+              startingPrice.cny.toLocaleString(numberFormat),
             ]
           ),
           '/price',
