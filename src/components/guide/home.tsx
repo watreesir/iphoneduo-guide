@@ -18,7 +18,7 @@ const topics = {
     [
       'release-date',
       'When can you get one?',
-      'Preorders sold out on October 16. New US orders were quoted for late January 2027. On November 2, 2026, Apple CEO John Ternus told Reuters after that day’s earnings, as reported by MacRumors and 9to5Mac: “Duo is constrained as of today. The ramp is going well, and we’re working hard to get it to as many customers as quickly as possible, but at this point, we’re not able to predict when supply and demand will be in balance.” New orders placed that day were still quoted for January (MacRumors) or late January (9to5Mac).',
+      'Apple Store estimates checked November 24, 2026. US ZIP 10001: Dec 23, 2026 – Jan 5, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 23 Dec 2026 – 6 Jan 2027 for free express delivery on Star White 256GB. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.',
     ],
     [
       'specs',
@@ -40,7 +40,7 @@ const topics = {
     [
       'release-date',
       '什么时候能买到？',
-      '10 月 16 日预购很快售罄。美国商店的新订单预计 2027 年 1 月下旬送达。2026 年 11 月 2 日，Apple CEO John Ternus 在当天财报后接受 Reuters 采访，经 MacRumors 与 9to5Mac 转述，原话是：“Duo is constrained as of today. The ramp is going well, and we’re working hard to get it to as many customers as quickly as possible, but at this point, we’re not able to predict when supply and demand will be in balance.” 当天新下的订单，MacRumors 仍写 1 月，9to5Mac 仍写 1 月下旬。',
+      '2026 年 11 月 24 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 23 日至 2027 年 1 月 5 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2026 年 12 月 23 日至 2027 年 1 月 6 日。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
     ],
     [
       'specs',
@@ -107,12 +107,12 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻买到吗？',
-          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。截至 10 月 16 日，苹果美国商店的新订单预计 2027 年 1 月下旬送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。',
+          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。2026 年 11 月 24 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 23 日至 2027 年 1 月 5 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2026 年 12 月 23 日至 2027 年 1 月 6 日。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
           '/release-date',
         ],
         [
           '它能替代手机和平板吗？',
-          '支持 Split View 分屏，但仍运行 iOS。Apple 已于 2026 年 10 月 26 日发布 iOS 27.2。MacRumors 引述的 iPhone Duo 发布说明原文是：“iPhone Duo gets support for Apple Pencil, as well as Edge Light to illuminate your face during video calls.”。Apple 只写了 “Apple Pencil”，没有写型号；Edge Light 用于在视频通话中照亮面部。分析师 Max Weinbach 在 10 月 19 日候选发布版上的上手测试发现，USB-C 款可以在内屏和外屏上使用；这不是苹果的正式宣布，也不能确认 Apple Pencil Pro。首发随附的 iOS 不包含这项支持。请在“设置 > 通用 > 软件更新”中安装 iOS 27.2，再判断它能否替代现有 iPad 工作流。现有 App 可以在 Duo 上运行。Apple 说明，用 iOS 26 SDK 或更早版本构建的应用，在展开后会显示在内屏中央，窗口周围留有空白；用 iOS 27 SDK 构建的会铺满内屏的大部分；用 iOS 27.1 SDK 或更新版本构建的才会延伸到整个内屏。某个日常 App 在开售时是否已为铺满内屏而重新构建，取决于各自的开发者。在 App Store 可以查看 “Made for iPhone Duo” 标签，Apple 说明该标签用于以 iOS 27.1 SDK 或更新版本构建、并为 Duo 优化的 App。Apple 点名 Netflix、Prime Video、Zoom 和 Slack，称已有超过 50 款 App 已经或即将为 iPhone Duo 完成优化，并表示 Microsoft Word 和 Outlook 将在未来几周提供桌面级体验。',
+          '支持 Split View 分屏，但仍运行 iOS。Apple 已于 2026 年 10 月 26 日发布 iOS 27.2。MacRumors 引述的 iPhone Duo 发布说明原文是：“iPhone Duo gets support for Apple Pencil, as well as Edge Light to illuminate your face during video calls.”。Apple 只写了 “Apple Pencil”，没有写型号；Edge Light 用于在视频通话中照亮面部。分析师 Max Weinbach 在 10 月 19 日候选发布版上的上手测试发现，USB-C 款可以在内屏和外屏上使用；这不是苹果的正式宣布，也不能确认 Apple Pencil Pro。首发随附的 iOS 不包含这项支持。请在“设置 > 通用 > 软件更新”中安装 iOS 27.2，再判断它能否替代现有 iPad 工作流。现有 App 可以在 Duo 上运行。Apple 说明，用 iOS 26 SDK 或更早版本构建的应用，在展开后会显示在内屏中央，窗口周围留有空白；用 iOS 27 SDK 构建的会铺满内屏的大部分；用 iOS 27.1 SDK 或更新版本构建的才会延伸到整个内屏。某个日常 App 在开售时是否已为铺满内屏而重新构建，取决于各自的开发者。在 App Store 可以查看 “Made for iPhone Duo” 标签，Apple 说明该标签用于以 iOS 27.1 SDK 或更新版本构建、并为 Duo 优化的 App。Apple 的 Greg Joswiak 于 11 月 16 日表示，已有超过 20 万款 App 为 iPhone Duo 优化，较一周多前翻倍。统计包含已适配的现有 App，Microsoft Word 已完成优化。',
           '/buying-guide',
         ],
       ]
@@ -143,14 +143,14 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. As of October 16, new orders on the US Apple Store were quoted for late January 2027. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale.'
+            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 24, 2026. US ZIP 10001: Dec 23, 2026 – Jan 5, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 23 Dec 2026 – 6 Jan 2027 for free express delivery on Star White 256GB. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
           ),
           '/release-date',
         ],
         [
           t('Can it replace a phone and a tablet?'),
           t(
-            'Split View is supported, but this is still iOS. Apple released iOS 27.2 on October 26, 2026. MacRumors quotes Apple’s iPhone Duo release notes: “iPhone Duo gets support for Apple Pencil, as well as Edge Light to illuminate your face during video calls.” Apple writes “Apple Pencil” and does not name a model. Hands-on testing by analyst Max Weinbach on the October 19 release candidate found that the USB-C model works on both the inner and outer displays; that testing is not an Apple announcement and does not confirm Apple Pencil Pro. The launch version of iOS did not include Pencil support. Install iOS 27.2 in Settings > General > Software Update before treating an iPad handwriting workflow as available. Existing apps run on Duo. Apple says a build made with the iOS 26 SDK or earlier appears in the center of the open display with empty space around the window, a build with the iOS 27 SDK fills most of the inner display, and the iOS 27.1 SDK or later extends an app across the full display. Whether a given everyday app is rebuilt for that full display at launch depends on each developer. In the App Store, look for the “Made for iPhone Duo” label, which Apple says is for apps built with the iOS 27.1 SDK or later and optimized for Duo. Apple highlighted Netflix, Prime Video, Zoom, and Slack among more than 50 apps that are already optimized or soon to be optimized, and said Microsoft Word and Outlook will get a desktop-class experience in the coming weeks.'
+            'Split View is supported, but this is still iOS. Apple released iOS 27.2 on October 26, 2026. MacRumors quotes Apple’s iPhone Duo release notes: “iPhone Duo gets support for Apple Pencil, as well as Edge Light to illuminate your face during video calls.” Apple writes “Apple Pencil” and does not name a model. Hands-on testing by analyst Max Weinbach on the October 19 release candidate found that the USB-C model works on both the inner and outer displays; that testing is not an Apple announcement and does not confirm Apple Pencil Pro. The launch version of iOS did not include Pencil support. Install iOS 27.2 in Settings > General > Software Update before treating an iPad handwriting workflow as available. Existing apps run on Duo. Apple says a build made with the iOS 26 SDK or earlier appears in the center of the open display with empty space around the window, a build with the iOS 27 SDK fills most of the inner display, and the iOS 27.1 SDK or later extends an app across the full display. Whether a given everyday app is rebuilt for that full display at launch depends on each developer. In the App Store, look for the “Made for iPhone Duo” label, which Apple says is for apps built with the iOS 27.1 SDK or later and optimized for Duo. On November 16, Apple’s Greg Joswiak said that more than 200,000 apps were optimized for iPhone Duo, roughly double the count just over a week earlier. The count includes adapted existing apps, and Microsoft Word is already optimized.'
           ),
           '/buying-guide',
         ],
@@ -216,7 +216,7 @@ export function Home({ locale }: { locale: Language }) {
         ))}
       </div>
       <p className="fact-note">
-        <a href={sources.announcement}>{c.note}</a>
+        <a href={href('/release-date')}>{c.note}</a>
       </p>
       <p className="fact-note">
         {zh ? '按地区查价格：' : t('Find your regional price: ')}
@@ -311,8 +311,8 @@ export function Home({ locale }: { locale: Language }) {
           <p className="eyebrow">{c.article} · 10.16.2026</p>
           <h2>
             {zh
-              ? '预购已售罄。\n美国新订单：1 月下旬。'
-              : t('Preorders sold out.\nNew US orders: late January.')}
+              ? '预购已售罄。\n10 月 16 日美国新订单：1 月下旬。'
+              : t('Preorders sold out.\nUS new orders on October 16: late January.')}
           </h2>
           <p>
             {zh
