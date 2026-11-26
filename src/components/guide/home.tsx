@@ -18,7 +18,7 @@ const topics = {
     [
       'release-date',
       'When can you get one?',
-      'Apple Store estimates checked November 24, 2026. US ZIP 10001: Dec 23, 2026 – Jan 5, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 23 Dec 2026 – 6 Jan 2027 for free express delivery on Star White 256GB. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.',
+      'Apple Store estimates checked November 26, 2026. US ZIP 10001: Dec 29, 2026 – Jan 7, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 30 Dec 2026 – 8 Jan 2027 for Star White 256GB, with free express delivery or £7 pre-noon delivery. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.',
     ],
     [
       'specs',
@@ -40,7 +40,7 @@ const topics = {
     [
       'release-date',
       '什么时候能买到？',
-      '2026 年 11 月 24 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 23 日至 2027 年 1 月 5 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2026 年 12 月 23 日至 2027 年 1 月 6 日。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
+      '2026 年 11 月 26 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 29 日至 2027 年 1 月 7 日。英国邮编 SW1A 1AA 的星白色 256GB 预计于 2026 年 12 月 30 日至 2027 年 1 月 8 日送达，可选免费快递或 £7 的中午前配送。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
     ],
     [
       'specs',
@@ -107,7 +107,7 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻买到吗？',
-          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。2026 年 11 月 24 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 23 日至 2027 年 1 月 5 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2026 年 12 月 23 日至 2027 年 1 月 6 日。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
+          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。2026 年 11 月 26 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 29 日至 2027 年 1 月 7 日。英国邮编 SW1A 1AA 的星白色 256GB 预计于 2026 年 12 月 30 日至 2027 年 1 月 8 日送达，可选免费快递或 £7 的中午前配送。交期可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
           '/release-date',
         ],
         [
@@ -143,7 +143,7 @@ export function Home({ locale }: { locale: Language }) {
         [
           t('Does announced mean available to buy?'),
           t(
-            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 24, 2026. US ZIP 10001: Dec 23, 2026 – Jan 5, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 23 Dec 2026 – 6 Jan 2027 for free express delivery on Star White 256GB. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
+            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 26, 2026. US ZIP 10001: Dec 29, 2026 – Jan 7, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 30 Dec 2026 – 8 Jan 2027 for Star White 256GB, with free express delivery or £7 pre-noon delivery. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
           ),
           '/release-date',
         ],
@@ -311,8 +311,10 @@ export function Home({ locale }: { locale: Language }) {
           <p className="eyebrow">{c.article} · 10.16.2026</p>
           <h2>
             {zh
-              ? '预购已售罄。\n10 月 16 日美国新订单：1 月下旬。'
-              : t('Preorders sold out.\nUS new orders on October 16: late January.')}
+              ? '10 月 16 日历史快照：预购售罄。\n当时美国新订单预计 1 月下旬送达。'
+              : t(
+                  'October 16 snapshot: preorders sold out.\nNew US orders showed late-January delivery.'
+                )}
           </h2>
           <p>
             {zh
