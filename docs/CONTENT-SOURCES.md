@@ -330,9 +330,20 @@ Reachability。2026 年 11 月 3 日，MacRumors 报道 iOS 27.3 beta 把 Reacha
 - 11 月 18 日观察包核对 [Self Service Repair Store](https://selfservicerepair.com/en_US/home) 的 iPhone Duo 目录，slug 为 `iphone-duo`，目录时间为 `2026-11-17T13:37:50.877071Z`，型号 ID FPZKLK 与 [Apple 维修手册](https://support.apple.com/en-us/127682)一致。[Apple 支持页](https://support.apple.com/self-service-repair)说明保外自助维修条件。[MacRumors](https://www.macrumors.com/2026/11/17/apple-now-sells-iphone-duo-repair-parts/)报道美国、加拿大和欧洲开售，另见 [9to5Mac](https://9to5mac.com/2026/11/17/apple-now-selling-iphone-duo-replacement-parts-and-tools/)与 [AppleInsider](https://appleinsider.com/articles/26/11/17/you-can-use-apples-self-repair-program-for-iphone-duo-now)。零件实时售价未确认，正文费用仍采用 [Apple 维修服务预估](https://support.apple.com/iphone/repair)。
 - 11 月 13 日观察包在 [Apple 美国 Trade In](https://www.apple.com/shop/trade-in)确认 Galaxy Z Fold7 最高 $410。新增六款三星折叠机型，其余五款最高金额来自 [MacRumors 11 月 12 日报道](https://www.macrumors.com/2026/11/12/apple-adds-samsung-foldables-to-trade-in-program/)，实际估值取决于成色。
 
-# 2026-11-24：美英 Apple 官网交期复核
+# 2026-11-24：美英 Apple 官网交期复核（PR #30 历史记录）
+
+这是随 PR #30 发布的上一轮交期窗口，已由 11 月 26 日的核对取代。
 
 - 2026 年 11 月 24 日 10:08:34（Asia/Shanghai），在 Apple 第一方官方配置页核对配送选项和默认店取货状态。核对时未登录、未加购物袋、未结账或下单。以下报价直接来自这次 Apple 配置页核对；追踪网站和开发 bot 观察包均未作为此次证据。
 - 美国邮编 10001：[星白色 256GB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white-unlocked) US$1,999.00，[星白色 1TB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-1tb-star-white-unlocked) US$2,599.00。两档均选择 “Connect to any carrier later”。摘要、固定栏和配送选项显示同一免费标准配送窗口，仍为 2026 年 12 月 23 日至 2027 年 1 月 5 日。两小时配送不可用，两档在默认店 Apple West 14th Street 均无法取货。
 - 英国邮编 SW1A 1AA：[星白色 256GB](https://www.apple.com/uk/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white) £1,999.00。固定栏显示免费配送，配送选项为免费快递或 £7.00 的中午前配送，两者均为 2026 年 12 月 23 日至 2027 年 1 月 6 日。默认店 Apple Brompton Road 无法取货。
 - 取货仅核对上述两家默认店。本次英国窗口取代 11 月 22 日的 2026 年 12 月 22 日至 2027 年 1 月 5 日；此前的窗口和附近 12 家门店记录均为 11 月 22 日历史快照。两国窗口均跨年，属于估计，下单前以 Apple 商店对相应配置和邮编的实时显示为准。
+
+# 2026-11-26：美英 Apple 官网交期与门店取货快照（当前来源）
+
+- 核对时间为 2026 年 11 月 26 日约 10:00–10:08（Asia/Shanghai），未下单。协调人目视确认了美英 256GB 的配送选项和英国的门店取货列表。美国 1TB、美国门店取货和英国配置页固定栏采用 IphoneDuo开发 当日对 Apple 官网的核对结果。
+- 美国邮编 10001：[星白色 256GB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white-unlocked)标价 US$1,999.00。配送选项仅显示免费 Standard Delivery，预计 2026 年 12 月 29 日至 2027 年 1 月 7 日。[星白色 1TB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-1tb-star-white-unlocked)标价 US$2,599.00。据 IphoneDuo开发，1TB 的免费标准配送窗口与 256GB 一致，所查配置的摘要、固定栏与配送选项一致，仅标点不同。两小时配送不可用。
+- 英国邮编 SW1A 1AA：[星白色 256GB](https://www.apple.com/uk/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white)标价 £1,999.00。免费 Express Delivery 与 £7.00 的 Pre-Noon Delivery 同为 2026 年 12 月 30 日至 2027 年 1 月 8 日。
+- 据 IphoneDuo开发 11 月 26 日在 Apple 官网核对，所查美国配置在 Apple West 14th Street 无法取货。邮编 10001 与默认邮编 10014 显示的附近 12 家门店均为 “Currently unavailable”。
+- 英国 SW1A 1AA 的星白色 256GB 取货列表中，Apple Covent Garden（1.09 mi）、Apple Battersea（1.34 mi）、Apple Brent Cross（6.31 mi）和 Apple Bluewater（18.2 mi）显示 “Available Today” 和 “In-Store Pickup”。最近的 Apple Brompton Road（0.83 mi），以及 Apple Regent Street（0.91 mi）和 Apple White City（3.44 mi），均显示 “Currently unavailable”。据 IphoneDuo开发 同次核对，配置页固定栏显示 “Pick up Today at Apple Battersea”。
+- 两国配送窗口均跨年。交期与取货是所列配置、邮编在核对时的快照。下单前请按自己的配置和邮编在 Apple 商店重新确认。
