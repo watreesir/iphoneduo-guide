@@ -6,7 +6,7 @@ import { reviewedAt } from '@/lib/guide/product';
 import { languageInfo } from '@/lib/guide/locales/config';
 // Actual editorial changes, not a build-time freshness timestamp.
 const pageUpdatedAt: Record<string, string> = {
-  '/': '2026-11-28T02:09:00Z',
+  '/': '2026-11-29T02:12:00Z',
   '/experience': '2026-09-22T05:30:00Z',
   '/privacy': '2026-09-22T05:30:00Z',
 };
