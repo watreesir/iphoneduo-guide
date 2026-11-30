@@ -1,0 +1,177 @@
+STOCKLINKS /stock: ['#iphone-duo-restock-log', '#is-the-iphone-duo-in-stock-right-now', '/stock', 'https://iphoneduo.io/stock'] -> ['#iphone-duo-restock-log', '#is-the-iphone-duo-in-stock-right-now', '#stock-cn', '#stock-hk', '#stock-uk', '/stock', 'https://iphoneduo.io/stock']
+TEXT /stock: 175 changed lines
+    -Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +United States
+    +Available to order — Apple quotes delivery Dec 31 – Jan 11. No same-day pickup at any of the 57 Apple Stores we checked.
+    +31 daysfrom our check to Apple’s earliest delivery date (Dec 31)
+    +Order and wait
+    +United Kingdom Order and wait · 36 days
+    +Mainland China Pickup today · 256GB Star White
+    +Hong Kong Pickup today · 3 configurations
+    +Stock data last checked: November 30, 2026 (UTC) · Updates every 2–3 days
+    +We check Apple’s store pages by hand every 2–3 days, so this page is not real-time: stock can change between checks. This site is independent and not affiliated with Apple. Checked Nov 30, 2026, 16:58–17:04 UTC: Dec 1, 00:58–01:04 in Beijing and Hong Kong; Nov 30, 16:59 in London; Nov 30, 11:58 a.m. in New York.
+    -Stock data last checked: November 30, 2026 (UTC) · Updates every 2–3 days
+    -Checked Nov 30, 2026, 16:58–17:04 UTC: Dec 1, 00:58–01:04 in Beijing and Hong Kong; Nov 30, 16:59 in London; Nov 30, 11:58 a.m. in New York.
+    -Country
+    -Configurations
+    -Apple online delivery estimate
+    -Apple Store pickup
+    +RegionAllUSUKCNHKStorageAll256GB512GB1TB2TB
+    +Market
+    +Apple online delivery
+    +Apple Store pickup today
+    -Checked
+    -United States
+    -All 8: 256GB, 512GB, 1TB, 2TB in Star White and Night Sky, unlocked
+    +Apple store link
+    +United StatesOrder and waitChecked 2026-11-30 11:58 a.m. ET
+    -None. 0 of 57 Apple Stores near New York (10001), Los Angeles (90001), Chicago (60601), San Francisco (94103) and Seattle (98101)
+    +256GB: none
+    +512GB: none
+    +1TB: none
+    +2TB: none
+    +57 Apple Stores near New York (10001), Los Angeles (90001), Chicago (60601), San Francisco (94103) and Seattle (98101)
+    -2026-11-30 11:58 a.m. ET
+    -United Kingdom
+    -All 8: 256GB to 2TB in Star White and Night Sky
+    +Check at Apple (United States, opens in a new tab)
+    +United KingdomOrder and waitChecked 2026-11-30 16:59 GMT
+    -None. 0 of 29 Apple Stores near London (SW1A 1AA), Manchester (M1 1AE) and Edinburgh (EH1 1YZ)
+    +256GB: none
+    +512GB: none
+    +1TB: none
+    +2TB: none
+    +29 Apple Stores near London (SW1A 1AA), Manchester (M1 1AE) and Edinburgh (EH1 1YZ)
+    -2026-11-30 16:59 GMT
+    -Mainland China
+    -All 8: 256GB to 2TB in 星光白色 and 夜空色
+    +Check at Apple (United Kingdom, opens in a new tab)
+    +Mainland ChinaPickup todayChecked 2026-12-01 01:01 Beijing
+    -256GB Star White only: “今天可取货” (pickup today) at 20 of 26 stores near Shanghai, Beijing and Shenzhen. Other 7 configurations: 0 of 26
+    -Not available at four central Shanghai stores, including 南京东路 and 香港广场. Apple’s China page lists iPhone Duo as online-only, with delivery or store pickup (checked 2026-10-26)
+    -2026-12-01 01:01 Beijing
+    -Hong Kong
+    -All 8: 256GB to 2TB in Star White and Night Sky
+    +256GB: Star White 20 of 26 stores · Night Sky none
+    +512GB: none
+    +1TB: none
+    +2TB: none
+    +26 Apple Stores near Shanghai (黄浦区), Beijing (朝阳区) and Shenzhen (福田区)
+    +Apple shows pickup as “今天可取货”. Not available at four central Shanghai stores, including 南京东路 and 香港广场. Apple’s China page lists iPhone Duo as online-only, with delivery or store pickup (checked 2026-10-26)
+    +Check at Apple (Mainland China, opens in a new tab)
+    +Hong KongPickup todayChecked 2026-12-01 01:03 HKT
+    -“Available Today” at all 6 Apple Stores for 256GB Star White, 256GB Night Sky and 512GB Star White. 512GB Night Sky, 1TB and 2TB: 0 of 6
+    +256GB: both colors, 6 of 6 stores
+    +512GB: Star White 6 of 6 stores · Night Sky none
+    +1TB: none
+    +2TB: none
+    +All 6 Apple Stores in Hong Kong
+    -2026-12-01 01:03 HKT
+    +Check at Apple (Hong Kong, opens in a new tab)
+    +Pickup today: Same-day Apple Store pickup for at least one configuration at a store we checked.
+    +Order and wait: No pickup at the stores we checked; Apple quotes online delivery.
+    +Hard to get: No pickup and no online delivery estimate on Apple’s store.
+    -This is a dated record of what Apple’s store showed at each check. A row is one observation. “How long it lasted” only states what the checks before and after it can prove; we cannot see stock between checks.
+    -Date (local)
+    -Region
+    -Configuration
+    -What Apple showed
+    -How long it lasted
+    -Time seen
+    -Source
+    -2026-12-01
+    +This is a dated record of what Apple’s store showed at each check. Each entry is one observation. “How long it lasted” only states what the checks before and after it can prove; we cannot see stock between checks.
+    +2026-12-0101:03 HKT
+    -First Hong Kong pickup check by this site; duration not yet known
+    -01:03 HKT
+    -Apple Hong Kong store
+    -2026-12-01
+    +How long it lasted: First Hong Kong pickup check by this site; duration not yet known
+    +Our check Apple Hong Kong store
+    +2026-12-0101:01 Beijing
+    -First mainland pickup check by this site; duration not yet known
+    -01:01 Beijing
+    -Apple China store
+    -2026-11-30
+    +How long it lasted: First mainland pickup check by this site; duration not yet known
+    +Our check Apple China store
+    +2026-11-3016:59 GMT
+    -—
+    -16:59 GMT
+    -Apple UK store
+    -2026-11-30
+    +Our check Apple UK store
+    +2026-11-3011:58 a.m. ET
+    -—
+    -11:58 a.m. ET
+    -Apple US store
+    -2026-11-29
+    +Our check Apple US store
+    +2026-11-299:13 p.m. ET
+    -Seen at two checks 24 hours apart; gone at the next check, about 15 hours later
+    -9:13 p.m. ET
+    -Apple US store
+    -2026-11-28
+    +How long it lasted: Seen at two checks 24 hours apart; gone at the next check, about 15 hours later
+    +Our check Apple US store
+    +2026-11-289:12 p.m. ET
+    -Not seen at the previous check, 24 hours earlier
+    -9:12 p.m. ET
+    -Apple US store
+    -2026-11-28
+    +How long it lasted: Not seen at the previous check, 24 hours earlier
+    +Our check Apple US store
+    +2026-11-2802:09 GMT
+    -—
+    -02:09 GMT
+    -Apple UK store
+    -2026-11-27
+    +Our check Apple UK store
+    +2026-11-279:09 p.m. ET
+    -—
+    -9:09 p.m. ET
+    -Apple US store
+    -2026-11-26
+    +Our check Apple US store
+    +2026-11-2602:00 GMT
+    -Seen at one check; all four unavailable at the next published check, 48 hours later
+    -02:00 GMT
+    -Apple UK store
+    -2026-11-25
+    +How long it lasted: Seen at one check; all four unavailable at the next published check, 48 hours later
+    +Our check Apple UK store
+    +2026-11-259:00 p.m. ET
+    -—
+    -9:00 p.m. ET
+    -Apple US store
+    -2026-11-21
+    +Our check Apple US store
+    +2026-11-21time not recorded
+    -Gone by the next check on Nov 22
+    -not recorded
+    -Apple UK store
+    -2026-10-24
+    +How long it lasted: Gone by the next check on Nov 22
+    +Our check Apple UK store
+    +2026-10-245:10–5:15 a.m. PT
+    -not reported
+    -5:10–5:15 a.m. PT
+    -MacRumors
+    -2026-10-23
+    +How long it lasted: not reported
+    +News report MacRumors
+    +2026-10-23time not reported
+    -not reported
+    -not reported
+    -MacRumors
+    -2026-10-16
+    +How long it lasted: not reported
+    +News report MacRumors
+    +2026-10-165:00–5:30 a.m. PT
+    -October 23 delivery slipped within minutes of opening
+    -5:00–5:30 a.m. PT
+    -MacRumors
+    +How long it lasted: October 23 delivery slipped within minutes of opening
+    +News report MacRumors
+    -Rows prior to November 21 come from news reports, linked in the Source column. From November 21, rows come from our own checks of Apple’s pages.
+    +Entries before November 21 come from news reports and are marked “News report”, with a link to the report. From November 21, entries marked “Our check” come from our own checks of Apple’s pages.
