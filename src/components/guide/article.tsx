@@ -2,11 +2,12 @@ import { articleToolsCopy } from '@/lib/guide/article-tools-copy';
 import { AnimationExample } from './animation-example';
 import { SizeComparison } from './size-comparison';
 import { StoragePriceSteps } from './storage-price-steps';
+import type { ReactNode } from 'react';
+import { StockFilterBar } from './stock-filter';
 import {
   DeliveryHistoryTable,
   DeliveryTimesTable,
-  RestockLogTable,
-  StockStamp,
+  RestockTimeline,
 } from './stock-tables';
 import { isPageAvailable } from '@/lib/guide/availability';
 import { localizeData } from '@/lib/guide/locales/text';
@@ -86,10 +87,15 @@ export function Article({
   locale,
   slug,
   isNews = false,
+  lead,
+  className,
 }: {
   locale: Language;
   slug: string;
   isNews?: boolean;
+  // Rendered directly under the H1 in place of the summary paragraph.
+  lead?: ReactNode;
+  className?: string;
 }) {
   const t = getText(locale);
 
@@ -132,7 +138,10 @@ export function Article({
   const showCheckedNote =
     Boolean(breadcrumbParent || offerRegion) || slug === 'emulator';
   return (
-    <main id="main" className="article-main">
+    <main
+      id="main"
+      className={className ? `article-main ${className}` : 'article-main'}
+    >
       {canIndex &&
         jsonLd.map((data) => <JsonLd data={data} key={data['@type']} />)}
       <Link
@@ -156,7 +165,7 @@ export function Article({
         )}
         <p className="eyebrow">{page.data.section}</p>
         <h1>{headline}</h1>
-        <p className="article-deck">{page.data.summary}</p>
+        {lead ?? <p className="article-deck">{page.data.summary}</p>}
         {slug === 'price' && (
           <nav
             className="price-region-links"
@@ -240,9 +249,9 @@ export function Article({
               HongKongPriceDetail,
               ChinaPriceDetail,
               SpecsTable: () => <SpecsTable locale={locale} />,
-              StockStamp,
+              StockFilterBar,
               DeliveryTimesTable,
-              RestockLogTable,
+              RestockTimeline,
               DeliveryHistoryTable,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (

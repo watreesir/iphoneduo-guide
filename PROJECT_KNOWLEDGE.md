@@ -4,6 +4,8 @@
 
 新增 `/stock`，站内唯一的库存 / 到货页，承接 `iphone duo availability / in stock / stock`。数据集中在 `src/lib/guide/stock.ts`，表格组件在 `src/components/guide/stock-tables.tsx`，正文在 `content/guide/stock.mdx`；结构化数据只有 Article + FAQPage。四地数据来自 2026-11-30 16:58–17:04 UTC 的 Apple 官网只读核对（见 `docs/CONTENT-SOURCES.md` 同日一节与 `docs/evidence/stock-2026-12-01/`），未核对项写 not checked。暂只发布英文，`publishedLanguages` 中 `/stock` 为 `['en']`，进入 sitemap 的英文部分。6 处内链：buying-guide、price、release-date、预购售罄新闻、emulator、experience（仅英文）、首页（仅英文）。维护流程见 [STOCK-PAGE-SOP.md](docs/STOCK-PAGE-SOP.md)。阶段 A（上线前必修）已把英文首页、buying-guide、release-date 中的 11 月 30 日美英交期快照缩为一句话并链到 /stock，其他语言版本仍保留各自快照。数据戳按 UTC 日期显示，单一来源为 `stock.ts` 的 `stockCheck.checkedAt`。逐项验证记录见 `docs/evidence/stock-2026-12-01/phase-a-*`。
 
+阶段 B（形态改造）只改模块和样式：H1 下的状态卡（`StockStatusCard`，经 `Article` 的 `lead` 插入），颜色由 `stock.ts` 的 `markets` 自动算出；`stock-filter.tsx` 的地区 × 容量筛选只在前端用 data 属性隐藏行，不改 URL，无 JS 时全部可见；补货记录改为时间线；每行 Check at Apple；手机端每国一张卡。样式变量和圆角只作用于 `main.stock-page`。验证记录见 `phase-b-checks.md`。
+
 ## 2026-09-22：七姿态独立开源版
 
 用户确认七姿态导览与 MIT，并授权实现、审核测试、公开仓库和主站上线。本轮新写原创程序化模型、屏幕图案和 Three.js 控件，独立目录为 `open-source/duo-web-simulator/`，公开仓库为 `watreesir/duo-web-simulator`。主站六语 `/experience` 增加源码及同源演示入口；Apple 资源版原导览保留且不在公开范围内。独立演示不进入 sitemap，原 102 个可索引 URL 和核心 SEO 元数据保持。
