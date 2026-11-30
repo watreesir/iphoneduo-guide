@@ -1,0 +1,70 @@
+{
+  "checkedAtUtc": "2026-11-30T16:58:31Z/2026-11-30T17:04:10Z",
+  "method": "Read-only. Each Apple store page was opened in a browser; the page's own same-origin /shop/fulfillment-messages request was repeated for every part number and postcode below. No sign-in, bag, checkout or order. US and UK delivery, the mainland China pickup list (Shanghai Huangpu) and the Hong Kong pickup list (Central) were also read in Apple's visible dialogs.",
+  "us": {
+    "page": "https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white-unlocked",
+    "parts": {
+      "MK1E4LL/A": "256GB Star White",
+      "MK1F4LL/A": "256GB Night Sky",
+      "MK1G4LL/A": "512GB Star White",
+      "MK1H4LL/A": "512GB Night Sky",
+      "MK1J4LL/A": "1TB Star White",
+      "MK1L4LL/A": "1TB Night Sky",
+      "MK1Q4LL/A": "2TB Star White",
+      "MK1R4LL/A": "2TB Night Sky"
+    },
+    "prices": ["$1,999.00", "$2,199.00", "$2,599.00", "$3,199.00"],
+    "delivery": {
+      "10001 (all 8 parts, expanded)": "Standard Delivery: Dec 31 – Jan 11 (Free); no other option listed",
+      "90001, 60601, 99501 (MK1E4, MK1Q4)": "Dec 31 – Jan 11 — Free"
+    },
+    "pickup": {
+      "10001": "12 stores, all 8 parts 'Currently unavailable': West 14th Street, Grand Central, SoHo, Fifth Avenue, Upper West Side, Upper East Side, World Trade Center, Williamsburg, Downtown Brooklyn, American Dream, Queens Center, The Mall at Bay Plaza",
+      "90001": "12 stores, all 8 parts unavailable",
+      "60601": "12 stores, all 8 parts unavailable",
+      "94103": "12 stores, all 8 parts unavailable",
+      "98101": "9 stores, all 8 parts unavailable"
+    }
+  },
+  "uk": {
+    "page": "https://www.apple.com/uk/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white",
+    "parts": {
+      "MK2D4QN/A": "256GB Star White",
+      "MK2E4QN/A": "256GB Night Sky",
+      "MK2F4QN/A": "512GB Star White",
+      "MK2G4QN/A": "512GB Night Sky",
+      "MK2H4QN/A": "1TB Star White",
+      "MK2J4QN/A": "1TB Night Sky",
+      "MK2K4QN/A": "2TB Star White",
+      "MK2L4QN/A": "2TB Night Sky"
+    },
+    "deliveryWithoutPostcode": "Dispatched: 4-5 weeks; Standard delivers within 2-7 business days after shipping",
+    "delivery": {
+      "SW1A 1AA (all 8 parts; also seen in the dialog for 256GB Star White)": "Express Delivery 5 Jan – 12 Jan (Free); Pre-Noon Delivery 5 Jan – 12 Jan (£7.00); Sunday Delivery 10 Jan – 17 Jan (Free)",
+      "M1 1AE (all 8 parts)": "Express Delivery 5 Jan – 12 Jan (Free); Sunday Delivery 10 Jan – 17 Jan (Free)"
+    },
+    "pickup": {
+      "SW1A 1AA": "12 stores, all 8 parts unavailable: Brompton Road, Regent Street, Covent Garden, Battersea, White City, Brent Cross, Stratford City, Bentall Centre, Bromley, Watford, Bluewater, Lakeside",
+      "M1 1AE": "12 stores, all 8 parts unavailable: Manchester Arndale, Trafford Centre, Liverpool, Meadowhall, Trinity Leeds, Birmingham, Highcross, Touchwood Centre, Metrocentre, Eldon Square, Milton Keynes, Grand Arcade",
+      "EH1 1YZ": "12 stores (5 not in the lists above: Edinburgh, Glasgow, Braehead, Union Square, Belfast), all 8 parts unavailable",
+      "uniqueStores": 29
+    }
+  },
+  "mainlandChina": {
+    "page": "https://www.apple.com.cn/shop/buy-iphone/iphone-duo/mk2m4ch/a",
+    "delivery": "All 8 parts: 4-5 周; 标准送货 发货之后的 4 个工作日内 免费; page sticky bar: 不提供 3 小时快送服务",
+    "pickup": {
+      "上海 上海 黄浦区": "MK2M4CH/A (256GB 星光白色) 今天可取货 at 浦东, 静安, 五角场, 七宝, 苏州, 无锡恒隆广场, 天一广场, 杭州万象城; 暂无供应 at 香港广场, 南京东路, 上海环贸 iapm, 环球港. Other 7 parts unavailable at all 12. Confirmed in Apple's visible dialog.",
+      "北京 北京 朝阳区": "MK2M4CH/A 今天可取货 at 朝阳大悦城, 华贸购物中心, 王府井, 西单大悦城, 北京荟聚, 天津大悦城, 天津恒隆广场, 天津万象城; not at 三里屯. Other 7 parts unavailable at all 9.",
+      "广东 深圳 福田区": "MK2M4CH/A 今天可取货 at 深圳万象城, 深圳益田假日广场, 珠江新城, 天环广场; not at 前海壹方城. Other 7 parts unavailable at all 5.",
+      "summary": "256GB Star White at 20 of 26 stores; other configurations at 0 of 26"
+    }
+  },
+  "hongKong": {
+    "page": "https://www.apple.com/hk/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white",
+    "delivery": "All 8 parts: Standard Shipping 31/12/2026 – 08/01/2027 Free (dialog: Delivers: 31/12/2026 – 08/01/2027)",
+    "pickup": {
+      "Central, Kowloon, Hong Kong (same 6 stores)": "Available Today at ifc mall, Canton Road, Causeway Bay, Festival Walk, apm Hong Kong, New Town Plaza for MK2D4ZA/A (256GB Star White), MK2E4ZA/A (256GB Night Sky), MK2F4ZA/A (512GB Star White). MK2G4ZA/A (512GB Night Sky), 1TB and 2TB unavailable at all 6. 256GB Star White list confirmed in Apple's visible dialog for district Central."
+    }
+  }
+}

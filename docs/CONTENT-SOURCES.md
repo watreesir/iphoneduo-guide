@@ -361,6 +361,16 @@ Reachability。2026 年 11 月 3 日，MacRumors 报道 iOS 27.3 beta 把 Reacha
 - 英国取货（以邮编 SW1A 1AA、星白色 256GB 为准）：协调人目视确认浮层标题 `Not available today at 12 nearest stores.`，以及 Apple Brompton Road、Apple Regent Street、Apple Covent Garden、Apple Battersea、Apple White City、Apple Watford、Apple Bluewater、Apple Lakeside 均为 `Currently unavailable`；配置页固定栏为 `Unavailable at Apple Brompton Road`。按 IphoneDuo开发 11 月 28 日对 Apple 官网的核对，Apple Brent Cross、Apple Stratford City、Apple Bentall Centre 与 Apple Bromley 也不可取（其中 Bromley 在 more-stores 截图顶部被裁，状态未由协调人独立看清）。上述门店包含 11 月 26 日曾显示 Available Today 的 Covent Garden、Battersea、Brent Cross 与 Bluewater。默认邮编 SW1X 9LF 浮层同样标示 12 家门店不可取，其中协调人已目视确认 Apple Brompton Road、Apple Regent Street、Apple Battersea、Apple Covent Garden 为 `Currently unavailable`。more-stores 截图底部提示 `Similar models available: No iPhone Duo models are available for pickup today`，仅记录当次所查快照，不作为全英国或全部配置的普遍取货结论。
 - 美国窗口跨年，英国窗口全部落在 2027 年 1 月。交期与取货仅为所列配置、邮编在核对时的快照，不保证持续有货或年内送达；下单前请按自己的配置和邮编在 Apple 商店重新确认。
 
+# 2026-12-01：/stock 页面四地 Apple 官网交期与取货核对（/stock 当前来源）
+
+- 核对时间：2026-11-30 16:58–17:04 UTC（北京、香港 12 月 1 日 00:58–01:04；伦敦 11 月 30 日 16:58；纽约 11 月 30 日 11:58 EST）。只读：打开 Apple 配置页后，在页面内重复该页自身同源的 `/shop/fulfillment-messages` 请求，逐一查询全部 8 个零件号与下列邮编；未登录、未加购物袋、未下单。美英交期、上海黄浦区取货列表、香港 Central 取货列表另在 Apple 可见浮层中目视核对一致。原始结果见 `docs/evidence/stock-2026-12-01/apple-store-check.json`。
+- 美国：8 个配置（256GB–2TB，星白色/夜空色，无锁版）在 10001 均为 `Standard Delivery: Dec 31 – Jan 11 (Free)`，无其他配送选项；90001、60601、99501 抽查 256GB 与 2TB 星白色窗口相同。取货：10001、90001、60601、94103 各 12 家，98101 共 9 家，合计 57 家门店 8 个配置全部 `Currently unavailable`，含前两次曾显示 Available Today 的 Fifth Avenue。
+- 英国：8 个配置在 SW1A 1AA 均为 Express Delivery `5 Jan – 12 Jan`（免费）、Pre-Noon Delivery `5 Jan – 12 Jan`（£7.00，11 月 28–30 日曾消失后重新出现）、Sunday Delivery `10 Jan – 17 Jan`（免费，首次记录）；M1 1AE 同窗口但无 Pre-Noon。未输入邮编时显示 `Dispatched: 4-5 weeks`。取货：SW1A 1AA、M1 1AE、EH1 1YZ 共 29 家不重复门店，8 个配置全部不可取。
+- 中国大陆：8 个配置交期均为 `4-5 周`，`标准送货 发货之后的 4 个工作日内 免费`，固定栏 `不提供 3 小时快送服务`。取货仅 256GB 星光白色（MK2M4CH/A）显示 `今天可取货`：上海黄浦区 12 家中 8 家（浦东、静安、五角场、七宝、苏州、无锡恒隆广场、天一广场、杭州万象城；香港广场、南京东路、上海环贸 iapm、环球港为 `暂无供应`）；北京朝阳区 9 家中 8 家（三里屯除外）；深圳福田区 5 家中 4 家（前海壹方城除外）；合计 26 家中 20 家。其余 7 个配置 26 家全部不可取。北京时间约 01:01，“今天”指 12 月 1 日。
+- 香港：8 个配置交期均为 `Standard Shipping 31/12/2026 – 08/01/2027 Free`。全部 6 家 Apple Store（ifc mall、Canton Road、Causeway Bay、Festival Walk、apm Hong Kong、New Town Plaza）对 256GB 星白色（MK2D4ZA/A）、256GB 夜空色（MK2E4ZA/A）、512GB 星白色（MK2F4ZA/A）显示 `Available Today`；512GB 夜空色与 1TB、2TB 六家均不可取。这是本站首次核对香港取货。
+- 未核对：运营商、Best Buy、京东/天猫等第三方渠道的现货与交期；到店未预约购买（walk-in）。页面写明 not checked，不引用 10 月中旬以后没有的数据。
+- 补货记录（/stock restock log）的 11 月 21–30 日行来自本文件 2026-11-22 至 2026-11-30 各节已发布的核对；10 月 16、23、24 日行来自对应 MacRumors 报道。“持续时长”只写前后两次核对能证明的范围，例如 Fifth Avenue 256GB 星白色在纽约 11 月 28 日、29 日 21:1x 两次核对可取，11 月 30 日 11:58 不可取。
+
 # 2026-11-30：美英 Apple 官网交期与取货核对（当前取货来源）
 
 - 2026 年 11 月 30 日约 10:13–10:23（Asia/Shanghai；纽约当地仍为 11 月 29 日 21:13–21:23 EST，伦敦当地已是 11 月 30 日）只读核对三份 Apple 官网配置页，未下单。美英交期与 11 月 29 日已发布窗口相同：美国 10001 的星白色无锁版 256GB 和 1TB 仅免费 Standard Delivery（Dec 31, 2026 – Jan 11, 2027），无两小时配送；英国 SW1A 1AA 的星白色 256GB 仅免费 Express Delivery（5 Jan 2027 – 12 Jan 2027），无 Pre-Noon 选项。

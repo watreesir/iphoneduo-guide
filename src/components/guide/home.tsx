@@ -3,6 +3,7 @@ import { localizeData } from '@/lib/guide/locales/text';
 
 import { getText } from '@/lib/guide/locales/server';
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { EventVideo } from './event-video';
 import { product, sources } from '@/lib/guide/product';
 import { Plus } from 'lucide-react';
@@ -55,6 +56,20 @@ const topics = {
   ],
 };
 
+// Delivery estimates live only on /stock (English). Other languages keep
+// their own translated snapshot until /stock is translated.
+const enReleaseTopic =
+  'Preorders opened October 16 and iPhone Duo went on sale October 23. Regional dates and the launch timeline.';
+const enAvailabilityAnswer = (
+  <>
+    Preorders opened October 16 and sold out quickly. iPhone Duo launched
+    October 23, and first-wave preorders were delivered. Another 28 markets
+    followed on October 30. Get Ready opened October 12 as store setup, not an
+    earlier sale. Delivery estimates and store pickup change every few days; see{' '}
+    <Link href="/stock">current delivery times</Link>.
+  </>
+);
+
 const topicImages = [
   {
     src: '/guide/iphone-duo-colors.webp',
@@ -93,7 +108,8 @@ export function Home({ locale }: { locale: Language }) {
   const zh = locale === 'zh';
   const startingPrice = product.prices[0];
   const href = (p: string) => localPath(locale, p);
-  const faqs = zh
+  const en = locale === 'en';
+  const faqs: [string, ReactNode, string][] = zh
     ? [
         [
           '苹果首款折叠屏叫什么？',
@@ -142,9 +158,11 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           t('Does announced mean available to buy?'),
-          t(
-            'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery on Star White 256GB. In the November 30 Shanghai-time snapshot for US ZIP 10001, only Apple Fifth Avenue showed “Available Today” for Star White 256GB (still the evening of November 29 in New York, EST). The 1TB model at the same ZIP code and Star White 256GB at UK postcode SW1A 1AA showed no pickup at their 12 nearest stores. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
-          ),
+          en
+            ? enAvailabilityAnswer
+            : t(
+                'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery on Star White 256GB. In the November 30 Shanghai-time snapshot for US ZIP 10001, only Apple Fifth Avenue showed “Available Today” for Star White 256GB (still the evening of November 29 in New York, EST). The 1TB model at the same ZIP code and Star White 256GB at UK postcode SW1A 1AA showed no pickup at their 12 nearest stores. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
+              ),
           '/release-date',
         ],
         [
@@ -206,18 +224,30 @@ export function Home({ locale }: { locale: Language }) {
         {c.facts.map((label, i) => (
           <Link
             href={href(
-              ['/price', '/release-date', '/release-date', '/specs'][i]
+              [
+                '/price',
+                '/release-date',
+                en ? '/stock' : '/release-date',
+                '/specs',
+              ][i]
             )}
             key={label}
           >
             <span>{label}</span>
-            <strong>{c.factValues[i]}</strong>
+            <strong>{en && i === 2 ? 'Check stock' : c.factValues[i]}</strong>
           </Link>
         ))}
       </div>
-      <p className="fact-note">
-        <a href={href('/release-date')}>{c.note}</a>
-      </p>
+      {en ? (
+        <p className="fact-note">
+          Delivery estimates change every few days. Ordering now?{' '}
+          <Link href="/stock">Stock & delivery times</Link>
+        </p>
+      ) : (
+        <p className="fact-note">
+          <a href={href('/release-date')}>{c.note}</a>
+        </p>
+      )}
       <p className="fact-note">
         {zh ? '按地区查价格：' : t('Find your regional price: ')}
         <Link href={href('/price#hong-kong')}>
@@ -272,7 +302,7 @@ export function Home({ locale }: { locale: Language }) {
                 </div>
                 <div className="topic-content">
                   <h3>{title}</h3>
-                  <p>{desc}</p>
+                  <p>{en && slug === 'release-date' ? enReleaseTopic : desc}</p>
                 </div>
               </Link>
             )

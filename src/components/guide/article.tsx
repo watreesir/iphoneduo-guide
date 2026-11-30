@@ -2,6 +2,12 @@ import { articleToolsCopy } from '@/lib/guide/article-tools-copy';
 import { AnimationExample } from './animation-example';
 import { SizeComparison } from './size-comparison';
 import { StoragePriceSteps } from './storage-price-steps';
+import {
+  DeliveryHistoryTable,
+  DeliveryTimesTable,
+  RestockLogTable,
+  StockStamp,
+} from './stock-tables';
 import { isPageAvailable } from '@/lib/guide/availability';
 import { localizeData } from '@/lib/guide/locales/text';
 
@@ -234,6 +240,10 @@ export function Article({
               HongKongPriceDetail,
               ChinaPriceDetail,
               SpecsTable: () => <SpecsTable locale={locale} />,
+              StockStamp,
+              DeliveryTimesTable,
+              RestockLogTable,
+              DeliveryHistoryTable,
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
                   <Link
