@@ -17,6 +17,7 @@ const publishedLanguages: Partial<Record<string, readonly Language[]>> = {
   '/price/hong-kong': ['en'],
   '/price/china-price': ['en'],
   '/emulator': ['en'],
+  '/stock': ['en'],
 };
 
 export function availableLanguages(path: string): readonly Language[] {

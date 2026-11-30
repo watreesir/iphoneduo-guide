@@ -10,7 +10,7 @@ import {
   sources,
   specRows,
 } from '@/lib/guide/product';
-function Table({
+export function Table({
   children,
   label,
   className,

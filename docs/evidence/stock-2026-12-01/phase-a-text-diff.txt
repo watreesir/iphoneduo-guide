@@ -1,0 +1,199 @@
+# Rendered text diff: HEAD ecaf3e9 (before) vs phase A working tree (after)
+# Both built with VERCEL_ENV=production NEXT_PUBLIC_BASE_URL=https://iphoneduo.io, next build --webpack.
+# 132 paths fetched (22 paths x 6 languages). Pages not listed are byte-identical in visible text and
+# title/H1/canonical/robots/description/hreflang. Lines 1-6 of each English page diff are the header
+# search list gaining the /stock entry.
+
+STOCKLINKS /: [] -> ['/stock']
+TEXT /: 14 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -US starting priceUS$1,999PreordersSold outNew US ordersDec 31 – Jan 11Inner / outer display7.6″ / 5.4″
+    -Updated November 30, 2026 · US estimate for ZIP 10001. Recheck with Apple before ordering. US ZIP 10001: only Fifth Avenue showed “Available Today” for Star White 256GB (still November 29 evening in New York, EST; November 30 in Shanghai). The 1TB at the same ZIP and UK SW1A 1AA Star White 256GB had no pickup at their 12 nearest stores.
+    +US starting priceUS$1,999PreordersSold outNew US ordersCheck stockInner / outer display7.6″ / 5.4″
+    +Delivery estimates change every few days. Ordering now? Stock & delivery times
+    -Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery on Star White 256GB. In the November 30 Shanghai-time snapshot for US ZIP 10001, only Apple Fifth Avenue showed “Available Today” for Star White 256GB (still the evening 
+    +Preorders opened October 16 and iPhone Duo went on sale October 23. Regional dates and the launch timeline.
+    -Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode 
+    +Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Delivery estimates and store pickup change every few days; see current delivery times.
+STOCKLINKS /price: [] -> ['/stock']
+TEXT /price: 7 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    +Before you order, check stock and delivery times for your region.
+STOCKLINKS /price/hong-kong: [] -> ['/stock']
+TEXT /price/hong-kong: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /price/china-price: [] -> ['/stock']
+TEXT /price/china-price: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /release-date: ['https://appleinsider.com/articles/26/10/21/there-will-be-extremely-limited-iphone-duo-stock-in-store-on-friday'] -> ['/stock', 'https://appleinsider.com/articles/26/10/21/there-will-be-extremely-limited-iphone-duo-stock-in-store-on-friday']
+TEXT /release-date: 19 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple Store estimates checked November 30, 2026 (10:13–10:23 Asia/Shanghai)Release date by regionWhen did iPhone Duo preorders open?When is the release date?Why do some reports mention September 12 or September 18?Will an order arrive on release day?
+    -Apple Store estimates checked November 30, 2026 (10:13–10:23 Asia/Shanghai)
+    -Apple Store configuration
+    -Estimated delivery
+    -US · ZIP 10001 · unlocked Star White · 256GB / 1TB
+    -Dec 31 – Jan 11 · free standard delivery
+    -UK · SW1A 1AA · Star White · 256GB
+    -5 Jan – 12 Jan · free express delivery
+    -The US estimate runs from December 31, 2026 into January 11, 2027 (free standard delivery only; two-hour delivery was unavailable), and the UK estimate falls entirely in January 2027 (5 Jan 2027 – 12 Jan 2027, free express delivery only, with no pre-noon option). Only these listed configurations were checked, neither window promises delivery in 2026 or before the holidays, and estimates can chang
+    -In the November 30 snapshot for US ZIP 10001, store pickup varied by storage capacity. For unlocked Star White 256GB, the sticky bar showed “Pick up Today at Apple Fifth Avenue” (with “Delivers: Dec 31 – Jan 11” in the modal footer). Only Apple Fifth Avenue (1.8 mi) showed “Available Today,” referring to the evening of November 29 in New York (EST), while it was already November 30 in Shanghai. T
+    -For UK postcode SW1A 1AA and Star White 256GB on November 30, the sticky bar showed “Unavailable at Apple Brompton Road,” and Apple’s pickup modal showed “Not available today at 12 nearest stores.” All 12 nearest stores listed — Apple Brompton Road (0.83 mi), Apple Regent Street (0.91 mi), Apple Covent Garden (1.09 mi), Apple Battersea (1.34 mi), Apple White City (3.44 mi), Apple Brent Cross (6.3
+    +Release date by regionWhen did iPhone Duo preorders open?When is the release date?Why do some reports mention September 12 or September 18?Will an order arrive on release day?
+    +It is on sale now. Apple’s delivery estimates and store pickup change every few days, so check whether it's in stock now and the current delivery times for your region before you order.
+STOCKLINKS /specs: [] -> ['/stock']
+TEXT /specs: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /size-comparison: [] -> ['/stock']
+TEXT /size-comparison: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /storage: [] -> ['/stock']
+TEXT /storage: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /buying-guide: ['https://appleinsider.com/articles/26/10/21/there-will-be-extremely-limited-iphone-duo-stock-in-store-on-friday', 'https://www.investing.com/news/stock-market-news/apple-says-it-will-replace-iphone-duo-units-showing-screen-problems-4973703'] -> ['/stock', 'https://appleinsider.com/articles/26/10/21/there-will-be-extremely-limited-iphone-duo-stock-in-store-on-friday', 'https://www.investing.com/news/stock-market-news/apple-says-it-will-replace-iphone-duo-units-showing-screen-problems-4973703']
+TEXT /buying-guide: 12 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -A larger working area is useful when it helps with the documents, maps, messages or apps you actually use. Apple’s film shows the new form factor; a demonstration is still different from living with the phone. This is a decision guide, not a hands-on review.
+    +A larger working area is useful when it helps with the documents, maps, messages or apps you actually use. Apple’s film shows the new form factor; a demonstration is still different from living with the phone. This is a decision guide, not a hands-on review. If you have already decided, check the current iPhone Duo stock and delivery times.
+    -Apple Store estimates checked November 30, 2026 (10:13–10:23 Asia/Shanghai). US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. Two-hour delivery was unavailable. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery only (with no pre-noon option) on Star White 256GB. Only these listed configurations were checked; estimate
+    -In the November 30 snapshot for US ZIP 10001, store pickup varied by capacity. For unlocked Star White 256GB, the sticky bar showed “Pick up Today at Apple Fifth Avenue” (with “Delivers: Dec 31 – Jan 11” in the modal footer). Only Apple Fifth Avenue (1.8 mi) showed “Available Today,” referring to the evening of November 29 in New York (EST), while it was already November 30 in Shanghai. The other
+    -For UK postcode SW1A 1AA and Star White 256GB on November 30, the sticky bar showed “Unavailable at Apple Brompton Road,” and Apple’s pickup modal showed “Not available today at 12 nearest stores.” All 12 nearest stores listed — Apple Brompton Road (0.83 mi), Apple Regent Street (0.91 mi), Apple Covent Garden (1.09 mi), Apple Battersea (1.34 mi), Apple White City (3.44 mi), Apple Brent Cross (6.3
+    +Apple’s delivery estimates and store pickup for new orders change every few days. See current delivery times for the US, UK, mainland China and Hong Kong, and recheck your configuration and postcode on Apple’s store before ordering.
+STOCKLINKS /name: [] -> ['/stock']
+TEXT /name: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /hong-kong-vs-china: ['#launch-day-walk-in-stock'] -> ['#launch-day-walk-in-stock', '/stock']
+TEXT /hong-kong-vs-china: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /make-iphone-duo-animation: [] -> ['/stock']
+TEXT /make-iphone-duo-animation: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /emulator: [] -> ['/stock']
+TEXT /emulator: 7 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    +iPhone Duo stock tracker
+STOCKLINKS /experience: [] -> ['/stock']
+TEXT /experience: 7 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    +iPhone Duo stock tracker
+STOCKLINKS /news: [] -> ['/stock']
+TEXT /news: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /news/iphone-duo-announced: [] -> ['/stock']
+TEXT /news/iphone-duo-announced: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /news/iphone-duo-preorders-sold-out: [] -> ['/stock']
+TEXT /news/iphone-duo-preorders-sold-out: 7 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    +This article records October 16. We track the latest stock and restock situation on a separate page.
+STOCKLINKS /about: [] -> ['/stock']
+TEXT /about: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /editorial-policy: [] -> ['/stock']
+TEXT /editorial-policy: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STOCKLINKS /privacy: [] -> ['/stock']
+TEXT /privacy: 6 changed lines
+    +iPhone Duo In Stock: Delivery Times & Restock Tracker
+    +Is iPhone Duo in stock? Apple delivery times and store pickup in the US, UK, China and Hong Kong, checked by hand every 2–3 days. Not a real-time tracker.
+    +Apple September 2026 event: replay & iPhone Duo highlights
+    +Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+    -Apple September 2026 event: replay & iPhone Duo highlights
+    -Watch Apple’s official event and separate the Duo launch schedule from the iPhone 18 Pro announcements.
+STATUS /stock: 404 -> 200
+

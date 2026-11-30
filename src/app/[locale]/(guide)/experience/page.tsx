@@ -259,6 +259,11 @@ export default async function Page({ params }: Props) {
             </Link>
           </p>
         )}
+        {locale === 'en' && (
+          <p>
+            <Link href="/stock">iPhone Duo stock tracker</Link>
+          </p>
+        )}
       </section>
     </main>
   );
