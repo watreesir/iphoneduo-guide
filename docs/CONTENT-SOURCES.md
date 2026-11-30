@@ -361,7 +361,13 @@ Reachability。2026 年 11 月 3 日，MacRumors 报道 iOS 27.3 beta 把 Reacha
 - 英国取货（以邮编 SW1A 1AA、星白色 256GB 为准）：协调人目视确认浮层标题 `Not available today at 12 nearest stores.`，以及 Apple Brompton Road、Apple Regent Street、Apple Covent Garden、Apple Battersea、Apple White City、Apple Watford、Apple Bluewater、Apple Lakeside 均为 `Currently unavailable`；配置页固定栏为 `Unavailable at Apple Brompton Road`。按 IphoneDuo开发 11 月 28 日对 Apple 官网的核对，Apple Brent Cross、Apple Stratford City、Apple Bentall Centre 与 Apple Bromley 也不可取（其中 Bromley 在 more-stores 截图顶部被裁，状态未由协调人独立看清）。上述门店包含 11 月 26 日曾显示 Available Today 的 Covent Garden、Battersea、Brent Cross 与 Bluewater。默认邮编 SW1X 9LF 浮层同样标示 12 家门店不可取，其中协调人已目视确认 Apple Brompton Road、Apple Regent Street、Apple Battersea、Apple Covent Garden 为 `Currently unavailable`。more-stores 截图底部提示 `Similar models available: No iPhone Duo models are available for pickup today`，仅记录当次所查快照，不作为全英国或全部配置的普遍取货结论。
 - 美国窗口跨年，英国窗口全部落在 2027 年 1 月。交期与取货仅为所列配置、邮编在核对时的快照，不保证持续有货或年内送达；下单前请按自己的配置和邮编在 Apple 商店重新确认。
 
-# 2026-11-29：美英 Apple 官网交期、按容量区分的取货快照与 MacRumors 维修报道（当前来源）
+# 2026-11-30：美英 Apple 官网交期与取货核对（当前取货来源）
+
+- 2026 年 11 月 30 日约 10:13–10:23（Asia/Shanghai；纽约当地仍为 11 月 29 日 21:13–21:23 EST，伦敦当地已是 11 月 30 日）只读核对三份 Apple 官网配置页，未下单。美英交期与 11 月 29 日已发布窗口相同：美国 10001 的星白色无锁版 256GB 和 1TB 仅免费 Standard Delivery（Dec 31, 2026 – Jan 11, 2027），无两小时配送；英国 SW1A 1AA 的星白色 256GB 仅免费 Express Delivery（5 Jan 2027 – 12 Jan 2027），无 Pre-Noon 选项。
+- 美国 10001 星白色无锁版 256GB：仅 Apple Fifth Avenue（1.8 mi）显示 `Available Today`，与固定栏 `Pick up Today at Apple Fifth Avenue` 一致。这里的 Today 指纽约当地 11 月 29 日晚间，不是北京时间 11 月 30 日，也不是纽约 11 月 30 日的复查。其余 11 家均为 `Currently unavailable`，含 Apple Downtown Brooklyn 与 Apple The Mall at Bay Plaza；此次列表没有 `Available Tomorrow`，取代 11 月 29 日已发布快照。浮层脚部仍为 `Delivers: Dec 31 – Jan 11`。
+- 美国同邮编的星白色无锁版 1TB：固定栏 `Unavailable at Apple West 14th Street`，附近 12 家均为 `Currently unavailable`，含 Fifth Avenue。Similar models 的 Fifth Avenue `Available Today` 只指类似机型。英国 SW1A 1AA 星白色 256GB：固定栏 `Unavailable at Apple Brompton Road`，附近 12 家均不可取，Similar models 也未显示附近门店当天可取；不代表全英国。仅记录指定邮编和配置，取货变化很快；下单前按自己的邮编和配置在 Apple 商店重新确认。
+
+# 2026-11-29：美英 Apple 官网交期、按容量区分的取货快照与 MacRumors 维修报道（上一次已发布，PR #33；交期与取货为历史记录）
 
 - 官网配置页核查时间为 2026 年 11 月 29 日约 10:12–10:21（Asia/Shanghai；对应 02:12 UTC），未下单。交期与取货数据来自 IphoneDuo开发 当日在 Apple 官方配置页的独立核查，以及协调人对截图的目视确认。11 月 27 日未发布的核对（英国曾见 31 Dec – 11 Jan）与 PR #32（11 月 28 日窗口：美国 Dec 30 – Jan 8、美英最近 12 家全不可取）及更早窗口均为非现行历史或未发布核对，不再作为当前报价。
 - 美国邮编 10001：[星白色 256GB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white-unlocked)标价 $1,999.00；[星白色 1TB 无锁版](https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-1tb-star-white-unlocked)标价 $2,599.00。协调人目视确认两档配置的 Delivery Options 浮层均仅显示 Standard Delivery 一行：`Dec 31 – Jan 11, Free`（即 2026 年 12 月 31 日至 2027 年 1 月 11 日）。256GB 顶栏同为 `Dec 31 – Jan 11 (Free)` 且 `Unavailable for 2-hr delivery`；1TB 履约/固定栏为 `Dec 31 – Jan 11 — Free`，`Unavailable at Apple West 14th Street`。两小时配送不可用；未核对所有容量与配色。
