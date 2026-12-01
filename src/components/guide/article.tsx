@@ -42,6 +42,17 @@ import {
   type Language,
 } from '@/lib/guide/site';
 
+function localizeInternalHref(locale: Language, href: string) {
+  // en/zh already write locale prefixes by hand when needed; leave them as-is.
+  if (locale === 'en' || locale === 'zh') return href;
+  const unprefixed = href.replace(/^\/(en|zh|es|ru|ko|ja)(?=\/|$)/, '') || '/';
+  const pathOnly = unprefixed.split(/[?#]/, 1)[0] || '/';
+  // English-only pages such as /stock must keep an unprefixed href.
+  return isPageAvailable(pathOnly, locale)
+    ? localPath(locale, unprefixed)
+    : unprefixed;
+}
+
 function JsonLd({ data }: { data: { '@type': string } }) {
   return (
     <script
@@ -256,17 +267,7 @@ export function Article({
               a: ({ href, children, ...props }) =>
                 href?.startsWith('/') ? (
                   <Link
-                    href={
-                      locale !== 'en' && locale !== 'zh'
-                        ? localPath(
-                            locale,
-                            href.replace(
-                              /^\/(en|zh|es|ru|ko|ja)(?=\/|$)/,
-                              ''
-                            ) || '/'
-                          )
-                        : href
-                    }
+                    href={localizeInternalHref(locale, href)}
                     {...props}
                   >
                     {children}
