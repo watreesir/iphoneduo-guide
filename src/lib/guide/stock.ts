@@ -82,11 +82,19 @@ const appleHk: StockSource = {
   label: 'Apple Hong Kong store',
   href: 'https://www.apple.com/hk/shop/buy-iphone/iphone-duo',
 };
+const appleHk256: StockSource = {
+  label: 'Apple Hong Kong store',
+  href: 'https://www.apple.com/hk/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white',
+};
+const appleCn256: StockSource = {
+  label: 'Apple China store',
+  href: 'https://www.apple.com.cn/shop/buy-iphone/iphone-duo/mk2m4ch/a',
+};
 export const stockCheck: StockCheck = {
-  checkedAt: '2026-11-30T17:04:00Z',
+  checkedAt: '2026-12-01T02:23:00Z',
   detail:
-    'Checked Nov 30, 2026, 16:58–17:04 UTC: Dec 1, 00:58–01:04 in Beijing ' +
-    'and Hong Kong; Nov 30, 16:59 in London; Nov 30, 11:58 a.m. in New York.',
+    'Checked Dec 1, 2026, 02:11–02:23 UTC: Dec 1, 10:11–10:23 in Beijing ' +
+    'and Hong Kong; Dec 1, 02:11–02:23 GMT in London; Nov 30, 9:11–9:23 p.m. EST in New York.',
   updateCadence: 'Updates every 2–3 days',
 };
 
@@ -99,19 +107,27 @@ export function formatUtcDate(iso: string) {
   }).format(new Date(iso));
 }
 
-// Every one of the 8 configurations was checked at every listed store.
-// Configurations missing from `available` showed no pickup at any of them.
+type ConfigAvailability = Partial<
+  Record<`${Capacity} ${(typeof colors)[number]}`, number | null>
+>;
+
+// Configurations missing from `available` default to `missing` (0 when all
+// 8 configurations were checked, or null when only selected configs were checked).
 function pickupCounts(
   checked: number,
-  available: Partial<Record<`${Capacity} ${(typeof colors)[number]}`, number>>
+  available: ConfigAvailability,
+  missing: number | null = 0
 ): PickupCount[] {
   return capacities.flatMap((capacity) =>
-    colors.map((color) => ({
-      capacity,
-      color,
-      checked,
-      available: available[`${capacity} ${color}`] ?? 0,
-    }))
+    colors.map((color) => {
+      const key = `${capacity} ${color}` as const;
+      return {
+        capacity,
+        color,
+        checked,
+        available: key in available ? (available[key] ?? null) : missing,
+      };
+    })
   );
 }
 
@@ -119,76 +135,68 @@ export const markets: readonly MarketStock[] = [
   {
     id: 'us',
     market: 'United States',
-    checkedDate: '2026-11-30',
-    checked: '2026-11-30 11:58 a.m. ET',
-    deliveryWindow: 'Dec 31 – Jan 11',
+    checkedDate: '2026-12-01',
+    checked: '2026-12-01 Beijing (Nov 30, 9:11–9:16 p.m. ET)',
+    deliveryWindow: 'Dec 15 – Dec 22',
     delivery:
-      'Dec 31, 2026 – Jan 11, 2027 · free standard delivery · no faster option listed',
-    earliestDelivery: '2026-12-31',
-    pickup: pickupCounts(57, {}),
+      'Dec 15 – Dec 22, 2026 · free Standard Delivery (Star White 256GB and 1TB, unlocked) · 2-hr delivery unavailable',
+    earliestDelivery: '2026-12-15',
+    pickup: pickupCounts(
+      12,
+      { '256GB Star White': 0, '1TB Star White': 0 },
+      null
+    ),
     storesChecked:
-      '57 Apple Stores near New York (10001), Los Angeles (90001), ' +
-      'Chicago (60601), San Francisco (94103) and Seattle (98101)',
+      '12 nearest Apple Stores to ZIP 10001 (New York area, including Fifth Avenue)',
     notes:
-      'The 256GB and 2TB Star White windows were identical at ZIPs 90001, ' +
-      '60601 and 99501',
+      'Default ZIP 10014 showed the same Dec 15 – Dec 22 window. Earlier 57-store / 8-configuration scan (0 of 57 pickup, Dec 31 – Jan 11) was Nov 30, 11:58 a.m. ET; see restock log',
     source: appleUs,
   },
   {
     id: 'uk',
     market: 'United Kingdom',
-    checkedDate: '2026-11-30',
-    checked: '2026-11-30 16:59 GMT',
-    deliveryWindow: '5 Jan – 12 Jan',
+    checkedDate: '2026-12-01',
+    checked: '2026-12-01 02:17–02:18 GMT',
+    deliveryWindow: '6 Jan – 13 Jan',
     delivery:
-      '5 Jan – 12 Jan 2027 · free Express Delivery · Sunday Delivery 10 Jan – 17 Jan',
-    earliestDelivery: '2027-01-05',
-    pickup: pickupCounts(29, {}),
-    storesChecked:
-      '29 Apple Stores near London (SW1A 1AA), Manchester (M1 1AE) ' +
-      'and Edinburgh (EH1 1YZ)',
+      '6 Jan – 13 Jan 2027 · free Express Delivery (Star White 256GB) · Pre-Noon £7 (6 Jan – 13 Jan) · Sunday Delivery 10 Jan – 17 Jan (free)',
+    earliestDelivery: '2027-01-06',
+    pickup: pickupCounts(12, { '256GB Star White': 0 }, null),
+    storesChecked: '12 nearest Apple Stores to SW1A 1AA (London area)',
     notes:
-      '£7 Pre-Noon Delivery (5 Jan – 12 Jan) was offered for SW1A 1AA, ' +
-      'not M1 1AE. Without a postcode, Apple shows “Dispatched: 4-5 weeks”',
+      'Default postcode SW1X 9LF showed the same delivery options. Pre-Noon and Sunday appear only in Delivery Options. Earlier 29-store / 8-configuration scan (0 of 29, 5 Jan – 12 Jan) was Nov 30, 16:59 GMT; see restock log',
     source: appleUk,
   },
   {
     id: 'cn',
     market: 'Mainland China',
     checkedDate: '2026-12-01',
-    checked: '2026-12-01 01:01 Beijing',
+    checked: '2026-12-01 01:01 & 10:21 Beijing',
     deliveryWindow: 'Ships in 4–5 weeks',
     delivery:
-      'Ships in 4–5 weeks (“4-5 周”), then delivered within 4 business days · free · 3-hour delivery not offered',
+      'Ships in 4–5 weeks (“4-5 周”, 01:01 check), then within 4 business days · free · 3-hour delivery not offered; Beijing Dongcheng supplement (10:21, 256GB Star White): 2026/12/30 – 2027/01/07',
     earliestDelivery: null,
-    pickup: pickupCounts(26, { '256GB Star White': 20 }),
+    pickup: pickupCounts(26, { '256GB Star White': 20 }, null),
     storesChecked:
-      '26 Apple Stores near Shanghai (黄浦区), Beijing (朝阳区) and Shenzhen (福田区)',
+      '26 Apple Stores near Shanghai (黄浦区), Beijing (朝阳区) and Shenzhen (福田区) at 01:01; plus 9 Beijing/Tianjin stores at 10:21',
     notes:
-      'Apple shows pickup as “今天可取货”. Not available at four central ' +
-      'Shanghai stores, including 南京东路 and 香港广场. Apple’s China page ' +
-      'lists iPhone Duo as online-only, with delivery or store pickup ' +
-      '(checked 2026-10-26)',
-    source: appleCn,
+      'Apple shows “今天可取货” (Dec 1 local). 10:21 Beijing-area supplement (256GB Star White only): all 9 listed stores (6 Beijing + 3 Tianjin) showed 今天可取货, and Beijing Dongcheng quoted 2026/12/30 – 2027/01/07. Other 7 configs were not rechecked at 10:21 (all 0 of 26 at 01:01; see restock log). Online-only on Apple China (checked 2026-10-26)',
+    source: appleCn256,
   },
   {
     id: 'hk',
     market: 'Hong Kong',
     checkedDate: '2026-12-01',
-    checked: '2026-12-01 01:03 HKT',
+    checked: '2026-12-01 10:20 HKT',
     deliveryWindow: '31 Dec – 8 Jan',
-    delivery: '31 Dec 2026 – 8 Jan 2027 · free standard shipping',
+    delivery:
+      '31 Dec 2026 – 8 Jan 2027 · free standard shipping (unchanged; 256GB Star White checked)',
     earliestDelivery: '2026-12-31',
-    pickup: pickupCounts(6, {
-      '256GB Star White': 6,
-      '256GB Night Sky': 6,
-      '512GB Star White': 6,
-    }),
-    storesChecked: 'All 6 Apple Stores in Hong Kong',
+    pickup: pickupCounts(6, { '256GB Star White': 6 }, null),
+    storesChecked: 'All 6 Apple Stores in Hong Kong (Central search)',
     notes:
-      'Hong Kong models use eSIM and cannot install a mainland Chinese ' +
-      'carrier eSIM; see Hong Kong vs China before buying for use there',
-    source: appleHk,
+      'Only 256GB Star White was rechecked at 10:20 HKT (6 of 6 Available Today, Dec 1 local). 256GB Night Sky and 512GB Star White also showed 6 of 6 at 01:03 HKT (not rechecked at 10:20; see restock log). Hong Kong models use eSIM and cannot install a mainland Chinese carrier eSIM',
+    source: appleHk256,
   },
 ];
 
@@ -250,6 +258,56 @@ const macRumors1024: StockSource = {
 // Newest first. Each row is one observation; "lasted" only states what the
 // checks before and after it can prove.
 export const restockLog: readonly RestockEntry[] = [
+  {
+    date: '2026-12-01',
+    region: 'Mainland China · Beijing area (supplement)',
+    regions: ['cn'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status:
+      'Pickup today (“今天可取货”) at all 9 listed stores (6 Beijing, 3 Tianjin); other configurations not rechecked',
+    lasted:
+      'Beijing-area supplement to the 01:01 scan of 26 Shanghai/Beijing/Shenzhen stores (20 of 26); does not replace that count',
+    timeSeen: '10:21 Beijing',
+    source: appleCn256,
+  },
+  {
+    date: '2026-12-01',
+    region: 'Hong Kong · all 6 stores',
+    regions: ['hk'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status: 'Available Today at all 6 stores; other configurations not rechecked',
+    lasted: 'Still shown about 9 hours after the 01:03 HKT check',
+    timeSeen: '10:20 HKT',
+    source: appleHk256,
+  },
+  {
+    date: '2026-12-01',
+    region: 'United Kingdom · SW1A 1AA',
+    regions: ['uk'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status: 'No pickup at the 12 nearest stores',
+    lasted: '—',
+    timeSeen: '02:17–02:18 GMT',
+    source: appleUk,
+  },
+  {
+    date: '2026-11-30',
+    region: 'United States · ZIP 10001',
+    regions: ['us'],
+    configuration: '256GB and 1TB Star White, unlocked',
+    capacities: ['256GB', '1TB'],
+    origin: 'check',
+    status: 'No pickup at the 12 nearest stores, including Fifth Avenue',
+    lasted: '—',
+    timeSeen: '9:11–9:16 p.m. ET (Dec 1, 10:11–10:16 Beijing)',
+    source: appleUs,
+  },
   {
     date: '2026-12-01',
     region: 'Hong Kong · all 6 stores',
@@ -428,10 +486,19 @@ export const restockLog: readonly RestockEntry[] = [
   },
 ];
 
-// US: ZIP 10001, Star White 256GB and 1TB (all 8 from Dec 1).
-// UK: SW1A 1AA, Star White 256GB (all 8 from Dec 1). First free option.
+// US: ZIP 10001, Star White 256GB and 1TB (all 8 checked only in the Dec 1 00:58–01:04 Beijing scan).
+// UK: SW1A 1AA, Star White 256GB (all 8 checked only in the Dec 1 00:58–01:04 Beijing scan). First free option.
 export const deliveryHistory: readonly DeliveryHistoryRow[] = [
-  { checked: '2026-12-01', us: 'Dec 31 – Jan 11', uk: '5 Jan – 12 Jan' },
+  {
+    checked: '2026-12-01 10:11–10:23',
+    us: 'Dec 15 – Dec 22',
+    uk: '6 Jan – 13 Jan',
+  },
+  {
+    checked: '2026-12-01 00:58–01:04',
+    us: 'Dec 31 – Jan 11',
+    uk: '5 Jan – 12 Jan',
+  },
   { checked: '2026-11-30', us: 'Dec 31 – Jan 11', uk: '5 Jan – 12 Jan' },
   { checked: '2026-11-29', us: 'Dec 31 – Jan 11', uk: '5 Jan – 12 Jan' },
   { checked: '2026-11-28', us: 'Dec 30 – Jan 8', uk: '5 Jan – 12 Jan' },

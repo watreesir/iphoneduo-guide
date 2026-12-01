@@ -19,7 +19,7 @@ const topics = {
     [
       'release-date',
       'When can you get one?',
-      'Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery on Star White 256GB. In the November 30 Shanghai-time snapshot for US ZIP 10001, only Apple Fifth Avenue showed “Available Today” for Star White 256GB (still the evening of November 29 in New York, EST). The 1TB model at the same ZIP code and Star White 256GB at UK postcode SW1A 1AA showed no pickup at their 12 nearest stores. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.',
+      'Preorders opened October 16 and iPhone Duo launched October 23. Apple Store delivery estimates and store pickup change every few days; see /stock (English) and recheck Apple’s store before ordering.',
     ],
     [
       'specs',
@@ -41,7 +41,7 @@ const topics = {
     [
       'release-date',
       '什么时候能买到？',
-      '2026 年 11 月 30 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 31 日至 2027 年 1 月 11 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2027 年 1 月 5 日至 1 月 12 日。北京时间 11 月 30 日的快照中，美国邮编 10001 的星白色 256GB 只有 Apple Fifth Avenue 显示“Available Today”（当时纽约当地仍是 11 月 29 日晚间，EST）。同邮编的 1TB 与英国 SW1A 1AA 的星白色 256GB 各自附近 12 家门店均不可取。交期与取货可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
+      '预购于 10 月 16 日开启，iPhone Duo 已于 10 月 23 日上市。Apple 商店配送预计与门店取货每隔几天就会变化；当前交期请看英文页 /stock，下单前请在 Apple 商店重新确认。',
     ],
     [
       'specs',
@@ -56,8 +56,7 @@ const topics = {
   ],
 };
 
-// Delivery estimates live only on /stock (English). Other languages keep
-// their own translated snapshot until /stock is translated.
+// Delivery estimates live only on /stock (English); non-English pages point there.
 const enReleaseTopic =
   'Preorders opened October 16 and iPhone Duo went on sale October 23. Regional dates and the launch timeline.';
 const enAvailabilityAnswer = (
@@ -123,7 +122,10 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           '发布了就能立刻买到吗？',
-          '预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。2026 年 11 月 30 日 Apple 商店交期快照。美国邮编 10001 的星白色无锁版 256GB 和 1TB 免费标准配送预计为 2026 年 12 月 31 日至 2027 年 1 月 11 日。英国邮编 SW1A 1AA 的星白色 256GB 免费快递预计为 2027 年 1 月 5 日至 1 月 12 日。北京时间 11 月 30 日的快照中，美国邮编 10001 的星白色 256GB 只有 Apple Fifth Avenue 显示“Available Today”（当时纽约当地仍是 11 月 29 日晚间，EST）。同邮编的 1TB 与英国 SW1A 1AA 的星白色 256GB 各自附近 12 家门店均不可取。交期与取货可能变化，下单前请按所选配置和邮编在 Apple 商店重新确认。',
+          <>
+            预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。配送预计与门店取货每隔几天就会变化，下单前请在 Apple 商店重新确认，当前情况请看
+            <Link href="/stock">英文库存与交期页（/stock）</Link>。
+          </>,
           '/release-date',
         ],
         [
@@ -158,11 +160,17 @@ export function Home({ locale }: { locale: Language }) {
         ],
         [
           t('Does announced mean available to buy?'),
-          en
-            ? enAvailabilityAnswer
-            : t(
-                'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Apple Store estimates checked November 30, 2026. US ZIP 10001: Dec 31, 2026 – Jan 11, 2027 for free standard delivery on unlocked Star White 256GB and 1TB. UK postcode SW1A 1AA: 5 Jan 2027 – 12 Jan 2027 for free express delivery on Star White 256GB. In the November 30 Shanghai-time snapshot for US ZIP 10001, only Apple Fifth Avenue showed “Available Today” for Star White 256GB (still the evening of November 29 in New York, EST). The 1TB model at the same ZIP code and Star White 256GB at UK postcode SW1A 1AA showed no pickup at their 12 nearest stores. Recheck your configuration and postcode on Apple’s store before ordering, as estimates can change.'
-              ),
+          en ? (
+            enAvailabilityAnswer
+          ) : (
+            <>
+              {t(
+                'Preorders opened October 16 and sold out quickly. iPhone Duo launched October 23, and first-wave preorders were delivered. Another 28 markets followed on October 30. Get Ready opened October 12 as store setup, not an earlier sale. Delivery estimates and store pickup change every few days; recheck Apple’s store before ordering, and see '
+              )}
+              <Link href="/stock">{t('current delivery times (English)')}</Link>
+              .
+            </>
+          ),
           '/release-date',
         ],
         [
@@ -223,14 +231,18 @@ export function Home({ locale }: { locale: Language }) {
       <div className="fact-strip">
         {c.facts.map((label, i) => (
           <Link
-            href={href(
-              [
-                '/price',
-                '/release-date',
-                en ? '/stock' : '/release-date',
-                '/specs',
-              ][i]
-            )}
+            href={
+              i === 2
+                ? '/stock'
+                : href(
+                    [
+                      '/price',
+                      '/release-date',
+                      '/stock',
+                      '/specs',
+                    ][i]
+                  )
+            }
             key={label}
           >
             <span>{label}</span>
@@ -245,7 +257,7 @@ export function Home({ locale }: { locale: Language }) {
         </p>
       ) : (
         <p className="fact-note">
-          <a href={href('/release-date')}>{c.note}</a>
+          <Link href="/stock">{c.note}</Link>
         </p>
       )}
       <p className="fact-note">
