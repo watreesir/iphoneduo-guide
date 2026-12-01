@@ -175,7 +175,7 @@ export function RestockTimeline() {
       <ol className="restock-timeline">
         {restockLog.map((entry) => (
           <li
-            key={`${entry.date}-${entry.region}`}
+            key={`${entry.date}-${entry.region}-${entry.timeSeen}`}
             data-region={entry.regions.join(' ')}
             data-capacity={entry.capacities.join(' ')}
             className={`is-${entry.origin}`}
@@ -219,7 +219,7 @@ export function DeliveryHistoryTable() {
     >
       <thead>
         <tr>
-          <th>Checked (Beijing date)</th>
+          <th>Checked (Beijing time)</th>
           <th>US · ZIP 10001</th>
           <th>UK · SW1A 1AA</th>
         </tr>
@@ -227,7 +227,7 @@ export function DeliveryHistoryTable() {
       <tbody>
         {deliveryHistory.map((row) => (
           <tr key={row.checked}>
-            <th scope="row" data-label="Checked (Beijing date)">
+            <th scope="row" data-label="Checked (Beijing time)">
               {row.checked}
             </th>
             <td data-label="US · ZIP 10001">{row.us}</td>
