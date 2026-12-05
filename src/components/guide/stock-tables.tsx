@@ -253,6 +253,10 @@ function statusSentence(market: MarketStock) {
     return hasUnchecked
       ? `${order} No same-day pickup found at the ${stores} Apple Stores we checked; some configurations not checked.`
       : `${order} No same-day pickup at any of the ${stores} Apple Stores we checked.`;
+  if (pickup.length === 1) {
+    const only = pickup[0];
+    return `${order} Store-local “Available Today” pickup for ${only.capacity} ${only.color} at ${only.available} of ${stores} stores.`;
+  }
   return `${order} Same-day pickup for ${pickup.map((count) => `${count.capacity} ${count.color}`).join(', ')} at up to ${Math.max(...pickup.map((count) => count.available ?? 0))} of ${stores} stores.`;
 }
 
