@@ -257,7 +257,14 @@ function statusSentence(market: MarketStock) {
     const only = pickup[0];
     return `${order} Store-local “Available Today” pickup for ${only.capacity} ${only.color} at ${only.available} of ${stores} stores.`;
   }
-  return `${order} Same-day pickup for ${pickup.map((count) => `${count.capacity} ${count.color}`).join(', ')} at up to ${Math.max(...pickup.map((count) => count.available ?? 0))} of ${stores} stores.`;
+  const counts = pickup.map((count) => count.available ?? 0);
+  const maxAvailable = Math.max(...counts);
+  const minAvailable = Math.min(...counts);
+  const range =
+    maxAvailable === minAvailable
+      ? `${maxAvailable} of ${stores}`
+      : `up to ${maxAvailable} of ${stores}`;
+  return `${order} Store-local “Available Today” pickup for ${pickup.map((count) => `${count.capacity} ${count.color}`).join(', ')} at ${range} stores.`;
 }
 
 function numberCaption(

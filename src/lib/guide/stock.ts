@@ -91,10 +91,10 @@ const appleCn256: StockSource = {
   href: 'https://www.apple.com.cn/shop/buy-iphone/iphone-duo/mk2m4ch/a',
 };
 export const stockCheck: StockCheck = {
-  checkedAt: '2026-12-05T02:23:44Z',
+  checkedAt: '2026-12-06T02:22:21Z',
   detail:
-    'Checked Dec 5, 2026, 02:13–02:23 UTC: Dec 5, 10:13–10:23 in Beijing ' +
-    'and Hong Kong; Dec 5, 02:13–02:23 GMT in London; Dec 4, 9:13–9:23 p.m. EST in New York.',
+    'Checked Dec 6, 2026, 02:09–02:22 UTC: Dec 6, 10:09–10:22 in Beijing ' +
+    'and Hong Kong; Dec 6, 02:09–02:22 GMT in London; Dec 5, 9:09–9:22 p.m. EST in New York.',
   updateCadence: 'Updates every 2–3 days',
 };
 
@@ -135,69 +135,69 @@ export const markets: readonly MarketStock[] = [
   {
     id: 'us',
     market: 'United States',
-    checkedDate: '2026-12-05',
-    checked: '2026-12-05 Beijing (Dec 4, 9:13–9:23 p.m. EST)',
+    checkedDate: '2026-12-06',
+    checked: '2026-12-06 Beijing (Dec 5, 9:09–9:22 p.m. EST)',
     deliveryWindow: 'Tue, Dec 22',
     delivery:
-      'Tue, Dec 22, 2026 (year inferred) · free Express Delivery only (Star White 256GB and 1TB, unlocked) · no Standard range · 2-hr delivery unavailable',
+      'Tue, Dec 22, 2026 (year inferred; unchanged from Dec 5) · free Express Delivery only (Star White 256GB and 1TB, unlocked) · no Standard range · 2-hr delivery unavailable',
     earliestDelivery: '2026-12-22',
     pickup: pickupCounts(
       12,
-      { '256GB Star White': 1, '1TB Star White': 0 },
+      { '256GB Star White': 1, '1TB Star White': 1 },
       null
     ),
     storesChecked:
-      '12 nearest Apple Stores to ZIP 10001 (New York area; NY local date Dec 4)',
+      '12 nearest Apple Stores to ZIP 10001 (New York area; NY local date Dec 5)',
     notes:
-      'New York local date was Dec 4, 2026 (“Available Today” = Dec 4 local, not Dec 5 Beijing; “Available Tomorrow” = Dec 5 local). Overlay trusted over sticky (“SoHo tomorrow” only): 256GB Star White Available Today at Apple Fifth Avenue (1 of 12), Available Tomorrow at 10 stores (Grand Central, SoHo, Upper West Side, Upper East Side, World Trade Center, Williamsburg, Downtown Brooklyn, American Dream, Queens Center, The Mall at Bay Plaza), Currently unavailable at West 14th Street; 1TB Star White had 0 Available Today, Available Tomorrow at 7 stores (Grand Central, SoHo, Upper West Side, World Trade Center, Downtown Brooklyn, American Dream, The Mall at Bay Plaza), Currently unavailable at 5 (West 14th Street, Fifth Avenue, Upper East Side, Williamsburg, Queens Center). Default ZIP 10014 also showed Express Delivery Tue, Dec 22',
+      'New York local date was Dec 5, 2026 (“Available Today” = Dec 5 local, not Dec 6 Beijing; “Available Tomorrow” = Dec 6 local). Overlay trusted over sticky (256GB sticky said West 14th Street Tomorrow; 1TB sticky said SoHo Tomorrow): 256GB Star White Available Today only at Apple Fifth Avenue (1 of 12), Available Tomorrow at 9 stores (West 14th Street, Grand Central, SoHo, Upper West Side, Upper East Side, Williamsburg, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza), Available Mon Dec 7 (year unprinted, inferred 2026-12-07) at American Dream, Currently unavailable only at World Trade Center; 1TB Star White independently showed Available Today at Apple Fifth Avenue (1 of 12), Available Tomorrow at 6 stores (Grand Central, SoHo, Upper West Side, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza), Currently unavailable at 5 (West 14th Street, Upper East Side, World Trade Center, Williamsburg, American Dream). Default ZIP 10014 on 256GB also showed Express Delivery Tue, Dec 22',
     source: appleUs,
   },
   {
     id: 'uk',
     market: 'United Kingdom',
-    checkedDate: '2026-12-05',
-    checked: '2026-12-05 02:13–02:23 GMT',
+    checkedDate: '2026-12-06',
+    checked: '2026-12-06 02:09–02:22 GMT',
     deliveryWindow: 'Tue 22 Dec',
     delivery:
-      'Tue 22 Dec 2026 (year inferred) · free Express Delivery (Star White 256GB) · Pre-Noon £7 (Tue 22 Dec) · Saturday Delivery free (Tue 22 Dec) · Sunday Delivery free (Tue 22 Dec)',
+      'Tue 22 Dec 2026 (year inferred; unchanged from Dec 5) · free Express Delivery (Star White 256GB) · Pre-Noon £7.00 (Tue 22 Dec) · Saturday Delivery free (Tue 22 Dec) · Sunday Delivery free (Tue 22 Dec)',
     earliestDelivery: '2026-12-22',
     pickup: pickupCounts(12, { '256GB Star White': 0 }, null),
     storesChecked:
-      '12 nearest Apple Stores to SW1A 1AA (London area; London local date Dec 5)',
+      '12 nearest Apple Stores to SW1A 1AA (London area; London local date Dec 6)',
     notes:
-      'Default postcode SW1X 9LF showed the same four Delivery Options rows (all printed Tue 22 Dec; Saturday and Sunday rows quoted exactly as printed). All 12 stores nearest SW1A 1AA (Brompton Road, Regent Street, Covent Garden, Battersea, White City, Brent Cross, Stratford City, Bentall Centre, Bromley, Watford, Bluewater, Lakeside) were Currently unavailable for Star White 256GB (London local Dec 5). A “Similar models” note for 256GB Night Sky (“Available at 1 store”) is not this SKU',
+      'Default postcode SW1X 9LF showed the same four Delivery Options rows (all printed Tue 22 Dec; Saturday and Sunday rows quoted exactly as printed). All 12 stores nearest SW1A 1AA (Brompton Road, Regent Street, Covent Garden, Battersea, White City, Brent Cross, Stratford City, Bentall Centre, Bromley, Watford, Bluewater, Lakeside) were Currently unavailable for Star White 256GB (London local Dec 6). A “Similar models” note (“No iPhone Duo models are available for pickup today at nearby Apple Store locations”) is not treated as a SKU-specific conclusion',
     source: appleUk,
   },
   {
     id: 'cn',
     market: 'Mainland China',
-    checkedDate: '2026-12-05',
-    checked: '2026-12-05 10:13–10:23 Beijing',
+    checkedDate: '2026-12-06',
+    checked: '2026-12-06 10:09–10:22 Beijing',
     deliveryWindow: '周二 2026/12/22',
     delivery:
-      '周二 2026/12/22 (year printed, 北京/东城区) · free Standard Delivery (“标准送货 周二 2026/12/22 免费”, 256GB 星光白色) · 3-hour delivery not offered (“不提供 3 小时快送服务”)',
+      '周二 2026/12/22 (year printed, 北京/东城区; unchanged from Dec 5) · free Standard Delivery (“标准送货 周二 2026/12/22 免费”, 256GB 星光白色) · 3-hour delivery not offered (“不提供 3 小时快送服务”)',
     earliestDelivery: '2026-12-22',
     pickup: pickupCounts(9, { '256GB Star White': 5 }, null),
     storesChecked:
-      '9 nearby Apple Stores (6 Beijing + 3 Tianjin; Beijing overlay, local date Dec 5)',
+      '9 nearby Apple Stores (6 Beijing + 3 Tianjin; Beijing overlay, local date Dec 6)',
     notes:
-      'Overlay trusted over sticky (sticky named only Apple 王府井): 今天可取货 at 5 of 9 stores (王府井, 西单大悦城, 北京荟聚, 天津恒隆广场, 天津万象城) and 暂无供应 at 4 (三里屯, 华贸购物中心, 朝阳大悦城, 天津大悦城). Not a nationwide or 26-store scan (Shanghai and Shenzhen were not searched; the Dec 1 01:01 20-of-26 scan stays in the dated restock log). “4–5 周” was not shown on this visit (clearing 省份 triggered only a required-field error and left a stale prior row). Online-only on Apple China (checked 2026-10-26); eSIM with in-person carrier ID check; limit 2 per customer',
+      'Overlay trusted over sticky (sticky named only Apple 王府井): 今天可取货 at 5 of 9 stores (王府井, 西单大悦城, 北京荟聚, 天津恒隆广场, 天津万象城) and 暂无供应 at 4 (三里屯, 华贸购物中心, 朝阳大悦城, 天津大悦城). Not a nationwide or 26-store scan (Shanghai and Shenzhen were not searched; the Dec 1 01:01 20-of-26 scan stays in the dated restock log). “4–5 周” was not shown on this visit (not treated as an official withdrawal). Online-only on Apple China (checked 2026-10-26); eSIM with in-person carrier ID check; limit 2 per customer',
     source: appleCn256,
   },
   {
     id: 'hk',
     market: 'Hong Kong',
-    checkedDate: '2026-12-05',
-    checked: '2026-12-05 10:13–10:23 HKT',
+    checkedDate: '2026-12-06',
+    checked: '2026-12-06 10:09–10:22 HKT',
     deliveryWindow: 'Tue 22/12/2026',
     delivery:
-      'Tue 22/12/2026 (year printed) · free shipping (256GB Star White checked)',
+      'Tue 22/12/2026 (year printed; unchanged from Dec 5) · free shipping (256GB Star White checked)',
     earliestDelivery: '2026-12-22',
     pickup: pickupCounts(6, { '256GB Star White': 6 }, null),
     storesChecked:
-      'All 6 Apple Stores in Hong Kong (Central search; local date Dec 5)',
+      'All 6 Apple Stores in Hong Kong (Central search; local date Dec 6)',
     notes:
-      '256GB Star White only checked: Available Today (Dec 5 local) at all 6 stores (ifc mall, Canton Road, Causeway Bay, Festival Walk, apm Hong Kong, New Town Plaza); other 7 configs not rechecked. Page notes eSIM Only and limit of two per customer; Hong Kong models cannot install a mainland Chinese carrier eSIM',
+      'Overlay trusted over sticky (sticky showed “Pick up from Store” / “Check availability” without naming a store). 256GB Star White only checked: Available Today (Dec 6 local) at all 6 stores (ifc mall, Canton Road, Causeway Bay, Festival Walk, apm Hong Kong, New Town Plaza); other 7 configs not rechecked. Page notes “eSIM Only.” and “Limit of two iPhone Duo per customer.”; Hong Kong models cannot install a mainland Chinese carrier eSIM',
     source: appleHk256,
   },
 ];
@@ -260,6 +260,60 @@ const macRumors1024: StockSource = {
 // Newest first. Each row is one observation; "lasted" only states what the
 // checks before and after it can prove.
 export const restockLog: readonly RestockEntry[] = [
+  {
+    date: '2026-12-06',
+    region: 'Mainland China · Beijing area (9 nearby stores)',
+    regions: ['cn'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status:
+      '今天可取货 at 5 of 9 stores (王府井, 西单大悦城, 北京荟聚, 天津恒隆广场, 天津万象城); 暂无供应 at 4 (三里屯, 华贸购物中心, 朝阳大悦城, 天津大悦城). Other 7 configs not checked',
+    lasted:
+      'Same 5-of-9 Beijing/Tianjin stores as the Dec 5 10:13–10:23 Beijing check; not a nationwide or 26-store scan (Shanghai and Shenzhen not searched; Dec 1 01:01 20-of-26 scan stays historical)',
+    timeSeen: '10:09–10:22 Beijing',
+    source: appleCn256,
+  },
+  {
+    date: '2026-12-06',
+    region: 'Hong Kong · all 6 stores',
+    regions: ['hk'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status:
+      'Available Today at all 6 stores (ifc mall, Canton Road, Causeway Bay, Festival Walk, apm Hong Kong, New Town Plaza); other 7 configs not checked',
+    lasted: 'Still 6 of 6 about 24 hours after the Dec 5 10:13–10:23 HKT check',
+    timeSeen: '10:09–10:22 HKT',
+    source: appleHk256,
+  },
+  {
+    date: '2026-12-06',
+    region: 'United Kingdom · SW1A 1AA',
+    regions: ['uk'],
+    configuration: '256GB Star White',
+    capacities: ['256GB'],
+    origin: 'check',
+    status:
+      'No pickup at the 12 nearest stores (Brompton Road, Regent Street, Covent Garden, Battersea, White City, Brent Cross, Stratford City, Bentall Centre, Bromley, Watford, Bluewater, Lakeside). “Similar models” line printed no iPhone Duo models available today nearby',
+    lasted: '—',
+    timeSeen: '02:09–02:22 GMT',
+    source: appleUk,
+  },
+  {
+    date: '2026-12-06',
+    region: 'United States · ZIP 10001',
+    regions: ['us'],
+    configuration: '256GB and 1TB Star White, unlocked',
+    capacities: ['256GB', '1TB'],
+    origin: 'check',
+    status:
+      '256GB: Fifth Avenue Available Today (Dec 5 NY local); 9 stores Available Tomorrow (West 14th Street, Grand Central, SoHo, Upper West Side, Upper East Side, Williamsburg, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza); American Dream Available Mon Dec 7 (inferred 2026-12-07); World Trade Center Currently unavailable. 1TB: Fifth Avenue Available Today (Dec 5 NY local, independently seen on this visit); 6 stores Available Tomorrow (Grand Central, SoHo, Upper West Side, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza); 5 Currently unavailable (West 14th Street, Upper East Side, World Trade Center, Williamsburg, American Dream)',
+    lasted:
+      '256GB Fifth Avenue Available Today still seen about 24 hours after the Dec 5 Beijing check (Dec 4 evening EST); first site check showing 1TB Available Today at Fifth Avenue (after 0 Available Today on Dec 5 Beijing / Dec 4 EST)',
+    timeSeen: 'Dec 6, 10:09–10:22 Beijing (Dec 5, 9:09–9:22 p.m. EST in New York)',
+    source: appleUs,
+  },
   {
     date: '2026-12-05',
     region: 'Mainland China · Beijing area (9 nearby stores)',
@@ -546,6 +600,11 @@ export const restockLog: readonly RestockEntry[] = [
 // US: ZIP 10001, Star White 256GB and 1TB (all 8 checked only in the Dec 1 00:58–01:04 Beijing scan).
 // UK: SW1A 1AA, Star White 256GB (all 8 checked only in the Dec 1 00:58–01:04 Beijing scan). First free option.
 export const deliveryHistory: readonly DeliveryHistoryRow[] = [
+  {
+    checked: '2026-12-06 10:09–10:22',
+    us: 'Tue, Dec 22',
+    uk: 'Tue 22 Dec',
+  },
   {
     checked: '2026-12-05 10:13–10:23',
     us: 'Tue, Dec 22',
