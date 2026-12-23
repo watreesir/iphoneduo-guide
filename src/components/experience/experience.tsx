@@ -150,8 +150,12 @@ export function Experience({ locale }: { locale: Language }) {
     setAngle(Math.max(0, Math.min(180, value)));
   }, []);
   const fold = async () => {
-    // Preserve the exact app and personal photo while the live screen bends.
-    await refresh();
+    // Preserve the exact app and personal photo while the live screen bends,
+    // but on a slow phone do not keep the button waiting for it.
+    await Promise.race([
+      refresh(),
+      new Promise((resolve) => setTimeout(resolve, 600)),
+    ]);
     setAngle(angle < 90 ? 180 : 0);
     system.playSystemSound();
     changeView('hero');
