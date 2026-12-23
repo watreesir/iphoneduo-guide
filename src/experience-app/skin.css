@@ -16,6 +16,12 @@
   min-height: 70svh;
   color: var(--soft);
 }
+.experience-root > h1 {
+  margin: 0;
+  padding: 24px 0;
+  font-size: 32px;
+  line-height: 1.2;
+}
 .experience-root {
   --stage: #ece8e0;
   --stage-raised: #ddd8cd;
