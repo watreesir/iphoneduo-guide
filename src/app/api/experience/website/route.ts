@@ -1,5 +1,7 @@
+import { isAllowedOrigin, responseHeaders } from '@/lib/experience/cors';
 import { previewHtml } from '@/lib/experience/website-html';
 import { readWebsite } from '@/lib/experience/read-website';
+export { preflight as OPTIONS } from '@/lib/experience/cors';
 export const runtime = 'nodejs';
 export const maxDuration = 30;
 function plain(html: string) {
@@ -17,8 +19,7 @@ function plain(html: string) {
 export async function POST(request: Request) {
   if (Number(request.headers.get('content-length') || 0) > 4096)
     return Response.json({ error: 'Request too large.' }, { status: 413 });
-  const origin = request.headers.get('origin');
-  if (origin && origin !== new URL(request.url).origin)
+  if (!isAllowedOrigin(request))
     return Response.json({ error: 'Invalid origin.' }, { status: 403 });
   try {
     const reader = request.body?.getReader();
@@ -72,7 +73,7 @@ export async function POST(request: Request) {
       );
     return Response.json(
       { title, hostname: url.hostname, sections, html },
-      { headers: { 'Cache-Control': 'no-store' } }
+      { headers: responseHeaders(request) }
     );
   } catch (error) {
     return Response.json(
@@ -82,7 +83,7 @@ export async function POST(request: Request) {
             ? error.message
             : 'Unable to read this webpage.',
       },
-      { status: 400, headers: { 'Cache-Control': 'no-store' } }
+      { status: 400, headers: responseHeaders(request) }
     );
   }
 }

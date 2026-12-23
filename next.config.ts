@@ -6,5 +6,21 @@ const nextConfig: NextConfig = {
   ...(process.env.DOCKER_BUILD === 'true' && { output: 'standalone' }),
   devIndicators: false,
   poweredByHeader: false,
+  // The /experience app is loaded by the public site, which has another host.
+  async headers() {
+    const cors = { key: 'Access-Control-Allow-Origin', value: '*' };
+    return [
+      { source: '/experience-app/:file*', headers: [cors] },
+      {
+        source: '/experience-app/chunk-:hash.js',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+    ];
+  },
 };
 export default createMDX()(createNextIntlPlugin()(nextConfig));

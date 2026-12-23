@@ -1,4 +1,5 @@
 'use client';
+import { websiteApi } from './website-api';
 import { useText } from '@/lib/guide/locales/provider';
 
 import {
@@ -558,7 +559,7 @@ export function CreatorStudio({
     setMessage('');
     abort.current = new AbortController();
     try {
-      const response = await fetch('/api/experience/website', {
+      const response = await fetch(websiteApi('/api/experience/website'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ url: websiteUrl }),
