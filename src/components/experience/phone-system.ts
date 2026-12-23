@@ -20,8 +20,7 @@ export type PhoneApp =
   | 'settings'
   | 'camera';
 export type PhoneMode = 'sleep' | 'lock' | 'home' | 'app';
-export const DEFAULT_WALLPAPER_URL =
-  '/experience/wallpaper/dune_close_3k_cropped-wallpaper_png.png';
+export const DEFAULT_WALLPAPER_URL = '/experience/own/wall-hinge.svg';
 export type PhonePhoto = {
   id: string;
   name: string;

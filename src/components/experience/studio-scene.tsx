@@ -209,7 +209,7 @@ function World(props: SceneProps) {
     if (phone.current) {
       currentFold.current = MathUtils.lerp(currentFold.current, angle, rate);
       const rotY =
-        (-(1 - currentFold.current / 180) * Math.PI) / 2 -
+        ((1 - currentFold.current / 180) * Math.PI) / 2 +
         0.04 +
         (props.cinema?.turn ?? 0);
       const rotX = props.cinema?.tilt ?? (props.resting ? 0 : 0.03);

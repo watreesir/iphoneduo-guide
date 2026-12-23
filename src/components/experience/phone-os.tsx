@@ -87,39 +87,13 @@ function useIds() {
 }
 
 function PhoneWallpaper({ system }: { system: PhoneSystem }) {
-  if (system.wallpaperUrl) {
-    return (
-      <div
-        className="phone-wallpaper-layers phone-wallpaper-personal"
-        aria-hidden="true"
-      >
-        <img src={system.wallpaperUrl} alt="" draggable={false} />
-      </div>
-    );
-  }
   return (
-    <div className="phone-wallpaper-layers" aria-hidden="true">
+    <div
+      className="phone-wallpaper-layers phone-wallpaper-personal"
+      aria-hidden="true"
+    >
       <img
-        className="phone-wallpaper-sky"
-        src="/experience/wallpaper/sky_3k_cropped-wallpaper_png.png"
-        alt=""
-        draggable={false}
-      />
-      <img
-        className="phone-wallpaper-hills"
-        src="/experience/wallpaper/hills_5k_cropped-wallpaper_png.png"
-        alt=""
-        draggable={false}
-      />
-      <img
-        className="phone-wallpaper-far"
-        src="/experience/wallpaper/dune_far_3k_cropped-wallpaper_png.png"
-        alt=""
-        draggable={false}
-      />
-      <img
-        className="phone-wallpaper-near"
-        src={DEFAULT_WALLPAPER_URL}
+        src={system.wallpaperUrl || DEFAULT_WALLPAPER_URL}
         alt=""
         draggable={false}
       />
