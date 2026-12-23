@@ -1,5 +1,6 @@
 'use client';
 
+import { sceneBackground } from './scene-background';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import {
   ContactShadows,
@@ -25,7 +26,7 @@ import type { ScreenCanvases } from './use-screen-capture';
 
 const RAD = Math.PI / 180;
 const FOV = 30;
-const BACKGROUND = '#ece8e0';
+const BACKGROUND = sceneBackground('#ffffff', '#ece8e0');
 
 interface Pose {
   /** Hinge opening in degrees; the first pose follows the slider instead. */
