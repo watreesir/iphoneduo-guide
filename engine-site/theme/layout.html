@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ page.locale }}">
+<head>
+{{@head}}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+</head>
+<body>
+{{#if page.locale == "zh-CN"}}<a class="skip-link" href="#main">跳到正文</a>{{> partials/header-zh}}{{else}}{{#if page.locale == "es"}}<a class="skip-link" href="#main">Ir al contenido</a>{{> partials/header-es}}{{else}}{{#if page.locale == "ru"}}<a class="skip-link" href="#main">Перейти к содержанию</a>{{> partials/header-ru}}{{else}}{{#if page.locale == "ko"}}<a class="skip-link" href="#main">본문으로 건너뛰기</a>{{> partials/header-ko}}{{else}}{{#if page.locale == "ja"}}<a class="skip-link" href="#main">本文へ移動</a>{{> partials/header-ja}}{{else}}<a class="skip-link" href="#main">Skip to content</a>{{> partials/header-en}}{{/if}}{{/if}}{{/if}}{{/if}}{{/if}}
+{{@content}}
+{{#if page.locale == "zh-CN"}}{{> partials/footer-zh}}{{else}}{{#if page.locale == "es"}}{{> partials/footer-es}}{{else}}{{#if page.locale == "ru"}}{{> partials/footer-ru}}{{else}}{{#if page.locale == "ko"}}{{> partials/footer-ko}}{{else}}{{#if page.locale == "ja"}}{{> partials/footer-ja}}{{else}}{{> partials/footer-en}}{{/if}}{{/if}}{{/if}}{{/if}}{{/if}}
+{{@body_end}}
+</body>
+</html>

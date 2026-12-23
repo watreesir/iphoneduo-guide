@@ -1,0 +1,154 @@
+[
+ {
+  "id": "misty-forest",
+  "name": {
+   "en": "Misty forest",
+   "zh": "晨雾山林",
+   "es": "Bosque con niebla",
+   "ru": "Туманный лес",
+   "ko": "안개 낀 숲",
+   "ja": "朝霧の森"
+  },
+  "alt": {
+   "en": "Pine hills at dawn with mist in the valleys",
+   "zh": "清晨的松林山谷，雾气停在山间",
+   "es": "Colinas de pinos al amanecer con niebla en los valles",
+   "ru": "Сосновые холмы на рассвете, в долинах туман",
+   "ko": "새벽 소나무 언덕과 골짜기에 깔린 안개",
+   "ja": "夜明けの松林の丘と谷に漂う霧"
+  }
+ },
+ {
+  "id": "black-sand",
+  "name": {
+   "en": "Black sand",
+   "zh": "黑沙滩",
+   "es": "Arena negra",
+   "ru": "Чёрный песок",
+   "ko": "검은 모래 해변",
+   "ja": "黒い砂浜"
+  },
+  "alt": {
+   "en": "White surf on a black sand beach, seen from above",
+   "zh": "俯瞰黑沙滩，白色浪花漫上岸边",
+   "es": "Espuma blanca sobre una playa de arena negra, vista desde arriba",
+   "ru": "Белый прибой на пляже с чёрным песком, вид сверху",
+   "ko": "위에서 내려다본 검은 모래 해변과 흰 파도",
+   "ja": "真上から見た黒い砂浜と白い波"
+  }
+ },
+ {
+  "id": "handmade-paper",
+  "name": {
+   "en": "Handmade paper",
+   "zh": "手工纸",
+   "es": "Papel artesanal",
+   "ru": "Бумага ручной работы",
+   "ko": "수제 종이",
+   "ja": "手すき紙"
+  },
+  "alt": {
+   "en": "Curved sheets of green, cream and plum handmade paper",
+   "zh": "层层卷起的手工纸，墨绿、米白和梅紫色",
+   "es": "Hojas curvadas de papel artesanal en verde, crema y ciruela",
+   "ru": "Изогнутые листы бумаги ручной работы: зелёный, кремовый, сливовый",
+   "ko": "초록, 크림, 자두색 수제 종이가 겹겹이 말린 모습",
+   "ja": "緑、生成り、梅色の手すき紙が重なって曲線を描く様子"
+  }
+ },
+ {
+  "id": "ribbed-glass",
+  "name": {
+   "en": "Ribbed glass",
+   "zh": "棱纹玻璃",
+   "es": "Vidrio estriado",
+   "ru": "Рифлёное стекло",
+   "ko": "골진 유리",
+   "ja": "リブガラス"
+  },
+  "alt": {
+   "en": "Red and green shapes seen through ribbed glass",
+   "zh": "透过棱纹玻璃看到的红色和绿色",
+   "es": "Formas rojas y verdes vistas a través de vidrio estriado",
+   "ru": "Красные и зелёные формы за рифлёным стеклом",
+   "ko": "골진 유리 너머로 보이는 빨강과 초록",
+   "ja": "リブガラス越しに見える赤と緑"
+  }
+ },
+ {
+  "id": "ink-water",
+  "name": {
+   "en": "Ink in water",
+   "zh": "水中墨",
+   "es": "Tinta en agua",
+   "ru": "Чернила в воде",
+   "ko": "물속의 잉크",
+   "ja": "水中のインク"
+  },
+  "alt": {
+   "en": "Violet and red ink spreading through clear water",
+   "zh": "紫色和红色墨水在清水中散开",
+   "es": "Tinta violeta y roja que se expande en agua clara",
+   "ru": "Фиолетовые и красные чернила расходятся в прозрачной воде",
+   "ko": "맑은 물속에 퍼지는 보라색과 빨간색 잉크",
+   "ja": "澄んだ水に広がる紫と赤のインク"
+  }
+ },
+ {
+  "id": "star-lake",
+  "name": {
+   "en": "Starry lake",
+   "zh": "星空湖",
+   "es": "Lago estrellado",
+   "ru": "Звёздное озеро",
+   "ko": "별빛 호수",
+   "ja": "星空の湖"
+  },
+  "alt": {
+   "en": "Snowy peaks and stars reflected in a still lake",
+   "zh": "雪山和星空倒映在平静的湖面",
+   "es": "Picos nevados y estrellas reflejados en un lago en calma",
+   "ru": "Снежные вершины и звёзды отражаются в спокойном озере",
+   "ko": "잔잔한 호수에 비친 눈 덮인 봉우리와 별",
+   "ja": "静かな湖面に映る雪山と星空"
+  }
+ },
+ {
+  "id": "autumn-river",
+  "name": {
+   "en": "Autumn river",
+   "zh": "秋林河流",
+   "es": "Río en otoño",
+   "ru": "Осенняя река",
+   "ko": "가을 강",
+   "ja": "秋の川"
+  },
+  "alt": {
+   "en": "A river winding through autumn forest, seen from above",
+   "zh": "俯瞰一条河蜿蜒穿过秋天的树林",
+   "es": "Un río que serpentea por un bosque otoñal, visto desde arriba",
+   "ru": "Река петляет по осеннему лесу, вид сверху",
+   "ko": "위에서 내려다본, 가을 숲을 굽이쳐 흐르는 강",
+   "ja": "上空から見た、秋の森を蛇行する川"
+  }
+ },
+ {
+  "id": "leaf-veins",
+  "name": {
+   "en": "Leaf veins",
+   "zh": "逆光叶脉",
+   "es": "Nervios de hoja",
+   "ru": "Прожилки листа",
+   "ko": "잎맥",
+   "ja": "葉脈"
+  },
+  "alt": {
+   "en": "Close-up of a green leaf with light behind its veins",
+   "zh": "逆光下绿叶的叶脉特写",
+   "es": "Primer plano de una hoja verde con los nervios a contraluz",
+   "ru": "Крупный план зелёного листа с прожилками на просвет",
+   "ko": "역광에 잎맥이 드러난 초록 잎 클로즈업",
+   "ja": "逆光に葉脈が浮かぶ緑の葉のクローズアップ"
+  }
+ }
+]
