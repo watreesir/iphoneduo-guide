@@ -361,6 +361,14 @@ Reachability。2026 年 11 月 3 日，MacRumors 报道 iOS 27.3 beta 把 Reacha
 - 英国取货（以邮编 SW1A 1AA、星白色 256GB 为准）：协调人目视确认浮层标题 `Not available today at 12 nearest stores.`，以及 Apple Brompton Road、Apple Regent Street、Apple Covent Garden、Apple Battersea、Apple White City、Apple Watford、Apple Bluewater、Apple Lakeside 均为 `Currently unavailable`；配置页固定栏为 `Unavailable at Apple Brompton Road`。按 IphoneDuo开发 11 月 28 日对 Apple 官网的核对，Apple Brent Cross、Apple Stratford City、Apple Bentall Centre 与 Apple Bromley 也不可取（其中 Bromley 在 more-stores 截图顶部被裁，状态未由协调人独立看清）。上述门店包含 11 月 26 日曾显示 Available Today 的 Covent Garden、Battersea、Brent Cross 与 Bluewater。默认邮编 SW1X 9LF 浮层同样标示 12 家门店不可取，其中协调人已目视确认 Apple Brompton Road、Apple Regent Street、Apple Battersea、Apple Covent Garden 为 `Currently unavailable`。more-stores 截图底部提示 `Similar models available: No iPhone Duo models are available for pickup today`，仅记录当次所查快照，不作为全英国或全部配置的普遍取货结论。
 - 美国窗口跨年，英国窗口全部落在 2027 年 1 月。交期与取货仅为所列配置、邮编在核对时的快照，不保证持续有货或年内送达；下单前请按自己的配置和邮编在 Apple 商店重新确认。
 
+# 2026-12-23：/stock 与首页改用 12 月中旬的媒体报道（没有重新核对 Apple 官网）
+
+- 美国门店：[Android Headlines](https://www.androidheadlines.com/2026/12/iphone-duo-is-now-in-stock-at-almost-every-us-apple-store.html) 引用 PickupChecker。文中总数有 266 和 268 两个说法（共 269 家），页面写“至少 266 家”。12 月 9 日分型号：256GB 星白 241、512GB 星白 245、256GB 夜空 32、512GB 夜空 45。
+- 美国交期：[TUAW，2026-12-18](https://www.tuaw.com/2026/12/18/apple-announces-christmas-2026-order-deadlines-for-holiday-delivery)，12 月 22 日至 28 日。
+- 英国：[Macworld](https://www.macworld.com/article/2629813/iphone-duo-folding-design-guide-problems-price-specs.html) 12 月 15 日核对，256GB 星白，12 月 18 日至 22 日送达，Lakeside 次日可取。
+- 到店现货：[Macfolio，2026-12-11](https://macfolio.com/news/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-arrives-ef88eb87) 引用 9to5Mac。
+- 香港与中国大陆仍是本站 12 月 6 日的核对结果。
+
 # 2026-12-01（10:11–10:23 北京时间 / 02:11–02:23 UTC）：/stock 页面四地 Apple 官网交期与取货核对（PR #36 历史记录）
 
 - 核对时间：2026-12-01 10:11–10:23 Asia/Shanghai（02:11–02:23 UTC；纽约当地仍为 2026-11-30 21:11–21:23 EST；伦敦为 2026-12-01 02:11–02:23 GMT）。只读核对 Apple 官方配置页、固定栏、Delivery Options 浮层及取货浮层截图；未登录、未加购物袋、未下单。

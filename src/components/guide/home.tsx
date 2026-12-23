@@ -123,7 +123,11 @@ export function Home({ locale }: { locale: Language }) {
         [
           '发布了就能立刻买到吗？',
           <>
-            预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10 月 12 日开放的 Get Ready 是预购设置，不是提前开售。配送预计与门店取货每隔几天就会变化，下单前请在 Apple 商店重新确认，当前情况请看
+            预购已于 10 月 16 日开始，并很快售罄。iPhone Duo 已于 10 月 23
+            日上市，首批预购订单已经送达。另有 28 个市场已于 10 月 30 日开售。10
+            月 12 日开放的 Get Ready
+            是预购设置，不是提前开售。配送预计与门店取货每隔几天就会变化，下单前请在
+            Apple 商店重新确认，当前情况请看
             <Link href="/stock">英文库存与交期页（/stock）</Link>。
           </>,
           '/release-date',
@@ -234,14 +238,7 @@ export function Home({ locale }: { locale: Language }) {
             href={
               i === 2
                 ? '/stock'
-                : href(
-                    [
-                      '/price',
-                      '/release-date',
-                      '/stock',
-                      '/specs',
-                    ][i]
-                  )
+                : href(['/price', '/release-date', '/stock', '/specs'][i])
             }
             key={label}
           >
@@ -327,7 +324,7 @@ export function Home({ locale }: { locale: Language }) {
       </section>
       <section className="news-feature">
         <figure className="news-photo">
-          <Link href={href('/news/iphone-duo-preorders-sold-out')}>
+          <Link href="/stock">
             <img
               src="/guide/iphone-duo-launch.webp"
               alt={
@@ -350,19 +347,17 @@ export function Home({ locale }: { locale: Language }) {
           </figcaption>
         </figure>
         <div className="news-feature-copy">
-          <p className="eyebrow">{c.article} · 10.16.2026</p>
+          <p className="eyebrow">{c.article}</p>
           <h2>
             {zh
-              ? '10 月 16 日历史快照：预购售罄。\n当时美国新订单预计 1 月下旬送达。'
-              : t(
-                  'October 16 snapshot: preorders sold out.\nNew US orders showed late-January delivery.'
-                )}
+              ? '美国大多数 Apple Store 已有现货。'
+              : t('Now in stock at most US Apple Stores.')}
           </h2>
           <p>
             {zh
-              ? '美国时间 10 月 16 日上午约 5:30，苹果美国商店的全部配置都显示 2027 年 1 月 25 日送达。iPhone Duo 已于 10 月 23 日上市，首批预购订单已经送达。'
+              ? '据 12 月 9 日至 12 日的报道，美国 269 家 Apple Store 中至少 266 家有一款或多款可以取货，星白色比夜空色好买得多。各店库存随时会变，出发前请先在 Apple 商店确认。'
               : t(
-                  'By about 5:30 a.m. Pacific Time on October 16, every US configuration on Apple’s store showed January 25, 2027. iPhone Duo launched October 23, and first-wave preorders were delivered.'
+                  'Reports from December 9–12 found at least one model ready for pickup at 266 or more of 269 US Apple Stores. Star White was far easier to find than Night Sky. Stock changes daily, so check with Apple before you go.'
                 )}
           </p>
           {locale === 'en' && (
@@ -370,13 +365,15 @@ export function Home({ locale }: { locale: Language }) {
               Compare the <Link href="/specs">iPhone Duo specs</Link> and the{' '}
               <Link href="/storage">iPhone Duo storage options</Link>, then
               check the{' '}
-              <Link href="/release-date">iPhone Duo release date</Link>.
+              <Link href="/release-date">iPhone Duo release date</Link>. Looking
+              back:{' '}
+              <Link href="/news/iphone-duo-preorders-sold-out">
+                the October 16 preorder sellout
+              </Link>
+              .
             </p>
           )}
-          <Link
-            className="text-link"
-            href={href('/news/iphone-duo-preorders-sold-out')}
-          >
+          <Link className="text-link" href="/stock">
             {c.latest}
           </Link>
         </div>

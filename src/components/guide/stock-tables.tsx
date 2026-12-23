@@ -1,75 +1,50 @@
 import {
   capacities,
-  daysToEarliestDelivery,
   deliveryHistory,
   formatUtcDate,
   type MarketStock,
   markets,
   marketStatus,
   type PickupCount,
-  pickupConfigurations,
+  type RestockEntry,
   restockLog,
   type StockSource,
-  type StockStatus,
   stockCheck,
   stockStatusInfo,
+  stockSummary,
 } from '@/lib/guide/stock';
 import { Table } from './product-tables';
 import { StockFilterNote } from './stock-filter';
 
 export function StockStatusCard() {
-  const [primary, ...others] = markets;
-  const status = marketStatus(primary);
-  const days = daysToEarliestDelivery(primary);
   return (
     <>
-      <section className="stock-status" aria-label="Stock status">
-        <div className="stock-status-main">
-          <div className="stock-status-answer">
-            <p className="stock-status-market">{primary.market}</p>
-            <p className="stock-status-sentence">{statusSentence(primary)}</p>
-          </div>
-          <div className="stock-status-number">
-            {status === 'easy' ? (
-              <strong>Today</strong>
-            ) : (
-              <strong>
-                {days ?? '—'}
-                {days !== null && <span> days</span>}
-              </strong>
-            )}
-            <span>{numberCaption(primary, status, days)}</span>
-          </div>
-          <p className={`stock-status-block is-${status}`}>
-            {stockStatusInfo[status].label}
-          </p>
-        </div>
-        <ul className="stock-status-others" aria-label="Other markets">
-          {others.map((market) => (
-            <li key={market.id}>
-              <a href={`#stock-${market.id}`}>
-                <span
-                  className={`stock-dot is-${marketStatus(market)}`}
-                  aria-hidden="true"
-                />
-                <strong>{market.market}</strong>{' '}
-                {stockStatusInfo[marketStatus(market)].label} ·{' '}
-                {marketShortStatus(market)}
-              </a>
+      <section className="stock-summary" aria-label="Stock status">
+        <ul>
+          {stockSummary.map((item) => (
+            <li key={item.id}>
+              <p className="stock-summary-market">{item.market}</p>
+              <p className="stock-summary-headline">{item.headline}</p>
+              <p>{item.detail}</p>
+              <p className="stock-summary-source">
+                {item.origin === 'check' ? 'Our check' : 'News reports'},{' '}
+                {item.asOf}:{' '}
+                {item.sources.map((source, index) => (
+                  <span key={source.href}>
+                    {index > 0 && ', '}
+                    <SourceLink source={source}>{source.label}</SourceLink>
+                  </span>
+                ))}
+              </p>
             </li>
           ))}
         </ul>
-        <p className="stock-status-stamp">
-          <strong>
-            Stock data last checked: {formatUtcDate(stockCheck.checkedAt)} (UTC)
-          </strong>{' '}
-          · {stockCheck.updateCadence}
-        </p>
       </section>
       <p className="stock-note">
-        We check Apple’s store pages by hand every 2–3 days, so this page is not
-        real-time: stock can change between checks. This site is independent and
-        not affiliated with Apple. {stockCheck.detail}
+        Stock changes between checks, so confirm your model and postcode at
+        Apple before you travel or order. Our own last check of Apple’s store
+        was {formatUtcDate(stockCheck.checkedAt)}. This site is independent and
+        not affiliated with Apple.
       </p>
     </>
   );
@@ -127,7 +102,12 @@ export function DeliveryTimesTable() {
                   </ul>
                   <span className="stock-stores">{market.storesChecked}</span>
                 </td>
-                <td data-label="Notes">{market.notes}</td>
+                <td data-label="Notes">
+                  <details>
+                    <summary>Store-by-store notes</summary>
+                    {market.notes}
+                  </details>
+                </td>
                 <td className="stock-action">
                   <a
                     className="stock-apple-link"
@@ -172,42 +152,50 @@ export function RestockTimeline() {
         items={restockLog}
         emptyText="No restock log entries match this filter yet"
       />
-      <ol className="restock-timeline">
-        {restockLog.map((entry) => (
-          <li
-            key={`${entry.date}-${entry.region}-${entry.timeSeen}`}
-            data-region={entry.regions.join(' ')}
-            data-capacity={entry.capacities.join(' ')}
-            className={`is-${entry.origin}`}
-          >
-            <p className="restock-when">
-              <time dateTime={entry.date}>{entry.date}</time>
-              <span>
-                {/^not /.test(entry.timeSeen)
-                  ? `time ${entry.timeSeen}`
-                  : entry.timeSeen}
-              </span>
-            </p>
-            <p className="restock-where">{entry.region}</p>
-            <p className="restock-config">{entry.configuration}</p>
-            <p className="restock-status">{entry.status}</p>
-            {entry.lasted !== '—' && (
-              <p className="restock-lasted">
-                <span>How long it lasted:</span> {entry.lasted}
-              </p>
-            )}
-            <p className="restock-source">
-              <span className="restock-origin">
-                {entry.origin === 'check' ? 'Our check' : 'News report'}
-              </span>{' '}
-              <SourceLink source={entry.source}>
-                {entry.source.label}
-              </SourceLink>
-            </p>
-          </li>
-        ))}
-      </ol>
+      <RestockEntries entries={restockLog.slice(0, 4)} />
+      <details className="restock-older">
+        <summary>Show {restockLog.length - 4} earlier entries</summary>
+        <RestockEntries entries={restockLog.slice(4)} />
+      </details>
     </>
+  );
+}
+
+function RestockEntries({ entries }: { entries: readonly RestockEntry[] }) {
+  return (
+    <ol className="restock-timeline">
+      {entries.map((entry) => (
+        <li
+          key={`${entry.date}-${entry.region}-${entry.timeSeen}`}
+          data-region={entry.regions.join(' ')}
+          data-capacity={entry.capacities.join(' ')}
+          className={`is-${entry.origin}`}
+        >
+          <p className="restock-when">
+            <time dateTime={entry.date}>{entry.date}</time>
+            <span>
+              {/^not /.test(entry.timeSeen)
+                ? `time ${entry.timeSeen}`
+                : entry.timeSeen}
+            </span>
+          </p>
+          <p className="restock-where">{entry.region}</p>
+          <p className="restock-config">{entry.configuration}</p>
+          <p className="restock-status">{entry.status}</p>
+          {entry.lasted !== '—' && (
+            <p className="restock-lasted">
+              <span>How long it lasted:</span> {entry.lasted}
+            </p>
+          )}
+          <p className="restock-source">
+            <span className="restock-origin">
+              {entry.origin === 'check' ? 'Our check' : 'News report'}
+            </span>{' '}
+            <SourceLink source={entry.source}>{entry.source.label}</SourceLink>
+          </p>
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -239,46 +227,6 @@ export function DeliveryHistoryTable() {
   );
 }
 
-function statusSentence(market: MarketStock) {
-  const pickup = pickupConfigurations(market);
-  const stores = market.pickup[0].checked;
-  const order =
-    market.delivery === 'not checked'
-      ? 'Online delivery not checked.'
-      : market.delivery
-        ? `Available to order — Apple quotes delivery ${market.deliveryWindow}.`
-        : 'Apple shows no online delivery estimate.';
-  const hasUnchecked = market.pickup.some((count) => count.available === null);
-  if (pickup.length === 0)
-    return hasUnchecked
-      ? `${order} No same-day pickup found at the ${stores} Apple Stores we checked; some configurations not checked.`
-      : `${order} No same-day pickup at any of the ${stores} Apple Stores we checked.`;
-  if (pickup.length === 1) {
-    const only = pickup[0];
-    return `${order} Store-local “Available Today” pickup for ${only.capacity} ${only.color} at ${only.available} of ${stores} stores.`;
-  }
-  const counts = pickup.map((count) => count.available ?? 0);
-  const maxAvailable = Math.max(...counts);
-  const minAvailable = Math.min(...counts);
-  const range =
-    maxAvailable === minAvailable
-      ? `${maxAvailable} of ${stores}`
-      : `up to ${maxAvailable} of ${stores}`;
-  return `${order} Store-local “Available Today” pickup for ${pickup.map((count) => `${count.capacity} ${count.color}`).join(', ')} at ${range} stores.`;
-}
-
-function numberCaption(
-  market: MarketStock,
-  status: StockStatus,
-  days: number | null
-) {
-  if (status === 'easy') return 'store pickup';
-  if (days !== null)
-    return `from our check to Apple’s earliest delivery date (${market.deliveryWindow.split(' – ')[0]})`;
-  if (market.delivery === 'not checked') return 'delivery not checked';
-  return market.delivery ? `Apple quotes: ${market.deliveryWindow}` : '';
-}
-
 function capacityPickupText(counts: readonly PickupCount[]) {
   const texts = counts.map(pickupText);
   if (texts.every((text) => text === texts[0]))
@@ -295,14 +243,6 @@ function pickupText(count: PickupCount) {
   return count.available
     ? `${count.available} of ${count.checked} stores`
     : 'none';
-}
-
-function marketShortStatus(market: MarketStock) {
-  const pickup = pickupConfigurations(market);
-  if (pickup.length === 1) return `${pickup[0].capacity} ${pickup[0].color}`;
-  if (pickup.length > 1) return `${pickup.length} configurations`;
-  const days = daysToEarliestDelivery(market);
-  return days === null ? market.deliveryWindow : `${days} days`;
 }
 
 function SourceLink({

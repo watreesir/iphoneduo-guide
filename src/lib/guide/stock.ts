@@ -9,11 +9,10 @@ export interface StockSource {
 
 export interface StockCheck {
   // End of the latest check, ISO 8601 in UTC. The page stamp shows its UTC
-  // calendar date; keep stock.mdx reviewedAt equal to it.
+  // calendar date. stock.mdx reviewedAt is when the page text was last revised.
   checkedAt: string;
   // Exact window, with local times for the markets checked.
   detail: string;
-  updateCadence: string;
 }
 
 export const marketIds = ['us', 'uk', 'cn', 'hk'] as const;
@@ -95,8 +94,76 @@ export const stockCheck: StockCheck = {
   detail:
     'Checked Dec 6, 2026, 02:09–02:22 UTC: Dec 6, 10:09–10:22 in Beijing ' +
     'and Hong Kong; Dec 6, 02:09–02:22 GMT in London; Dec 5, 9:09–9:22 p.m. EST in New York.',
-  updateCadence: 'Updates every 2–3 days',
 };
+
+export interface StockSummary {
+  id: MarketId;
+  market: string;
+  headline: string;
+  detail: string;
+  // When the cited report or our own check was made, as shown to readers.
+  asOf: string;
+  origin: 'check' | 'report';
+  sources: readonly StockSource[];
+}
+
+// The short answer at the top of /stock. News reports are newer than our own
+// checks for the US and UK, so each row names its date and origin.
+export const stockSummary: readonly StockSummary[] = [
+  {
+    id: 'us',
+    market: 'United States',
+    headline: 'In stock at most Apple Stores',
+    detail:
+      'At least 266 of 269 stores had one or more models for pickup. Star White was far easier to find than Night Sky. Delivery was quoted for December 22–28.',
+    asOf: 'pickup Dec 9–12, delivery Dec 18',
+    origin: 'report',
+    sources: [
+      {
+        label: 'Android Headlines',
+        href: 'https://www.androidheadlines.com/2026/12/iphone-duo-is-now-in-stock-at-almost-every-us-apple-store.html',
+      },
+      {
+        label: 'TUAW',
+        href: 'https://www.tuaw.com/2026/12/18/apple-announces-christmas-2026-order-deadlines-for-holiday-delivery',
+      },
+    ],
+  },
+  {
+    id: 'uk',
+    market: 'United Kingdom',
+    headline: 'About a week, or next-day pickup in places',
+    detail:
+      'For 256GB Star White: delivery in 3–7 days to a Chelmsford postcode, and next-day pickup at Apple Lakeside.',
+    asOf: 'Dec 15',
+    origin: 'report',
+    sources: [
+      {
+        label: 'Macworld',
+        href: 'https://www.macworld.com/article/2629813/iphone-duo-folding-design-guide-problems-price-specs.html',
+      },
+    ],
+  },
+  {
+    id: 'hk',
+    market: 'Hong Kong',
+    headline: 'Same-day pickup at all 6 stores',
+    detail: 'For 256GB Star White, the only model we checked.',
+    asOf: 'Dec 6',
+    origin: 'check',
+    sources: [appleHk256],
+  },
+  {
+    id: 'cn',
+    market: 'Mainland China',
+    headline: 'Same-day pickup at 5 of 9 stores',
+    detail:
+      'For 256GB Star White at stores in Beijing and Tianjin, the only model and area we checked.',
+    asOf: 'Dec 6',
+    origin: 'check',
+    sources: [appleCn256],
+  },
+];
 
 export function formatUtcDate(iso: string) {
   return new Intl.DateTimeFormat('en-US', {
@@ -311,7 +378,8 @@ export const restockLog: readonly RestockEntry[] = [
       '256GB: Fifth Avenue Available Today (Dec 5 NY local); 9 stores Available Tomorrow (West 14th Street, Grand Central, SoHo, Upper West Side, Upper East Side, Williamsburg, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza); American Dream Available Mon Dec 7 (inferred 2026-12-07); World Trade Center Currently unavailable. 1TB: Fifth Avenue Available Today (Dec 5 NY local, independently seen on this visit); 6 stores Available Tomorrow (Grand Central, SoHo, Upper West Side, Downtown Brooklyn, Queens Center, The Mall at Bay Plaza); 5 Currently unavailable (West 14th Street, Upper East Side, World Trade Center, Williamsburg, American Dream)',
     lasted:
       '256GB Fifth Avenue Available Today still seen about 24 hours after the Dec 5 Beijing check (Dec 4 evening EST); first site check showing 1TB Available Today at Fifth Avenue (after 0 Available Today on Dec 5 Beijing / Dec 4 EST)',
-    timeSeen: 'Dec 6, 10:09–10:22 Beijing (Dec 5, 9:09–9:22 p.m. EST in New York)',
+    timeSeen:
+      'Dec 6, 10:09–10:22 Beijing (Dec 5, 9:09–9:22 p.m. EST in New York)',
     source: appleUs,
   },
   {
@@ -390,7 +458,8 @@ export const restockLog: readonly RestockEntry[] = [
     configuration: '256GB Star White',
     capacities: ['256GB'],
     origin: 'check',
-    status: 'Available Today at all 6 stores; other configurations not rechecked',
+    status:
+      'Available Today at all 6 stores; other configurations not rechecked',
     lasted: 'Still shown about 9 hours after the 01:03 HKT check',
     timeSeen: '10:20 HKT',
     source: appleHk256,
