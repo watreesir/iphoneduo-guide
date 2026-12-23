@@ -8,6 +8,7 @@ import '@/styles/experience.css';
 import '@/styles/creator-studio.css';
 import '@/styles/phone-os.css';
 import '@/styles/reference-showcase.css';
+import './skin.css';
 
 // One chunk per language, so a visitor downloads only their own text.
 const dictionaries: Record<string, () => Promise<{ default: Dictionary }>> = {

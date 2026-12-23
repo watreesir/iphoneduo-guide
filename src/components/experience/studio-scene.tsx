@@ -59,19 +59,19 @@ export type SceneProps = {
 
 const rooms = {
   studio: {
-    background: '#f5f5f7',
+    background: '#ece8e0',
     key: '#ffffff',
     fill: '#e6eef8',
     rim: '#fff9f0',
   },
   gallery: {
-    background: '#f8f4ed',
+    background: '#f1e3cf',
     key: '#fff0d9',
     fill: '#e4edf0',
     rim: '#ffe3b7',
   },
   night: {
-    background: '#111c25',
+    background: '#211f1b',
     key: '#d6e6f7',
     fill: '#83d6ea',
     rim: '#ffcc98',

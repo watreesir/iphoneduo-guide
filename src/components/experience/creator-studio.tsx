@@ -699,8 +699,8 @@ export function CreatorStudio({
                 ])}
                 screens={
                   assets.length ||
-                  title !== 'Hello, you.' ||
-                  subtitle !== 'A little surprise inside.' ||
+                  title !== t('Hello, you.') ||
+                  subtitle !== t('A little surprise inside.') ||
                   template === 'reveal'
                     ? canvases
                     : null
@@ -1113,8 +1113,8 @@ export function CreatorStudio({
             viewer,
             screens:
               shots[activeShot].assetId ||
-              title !== 'Hello, you.' ||
-              subtitle !== 'A little surprise inside.' ||
+              title !== t('Hello, you.') ||
+              subtitle !== t('A little surprise inside.') ||
               template === 'reveal'
                 ? canvases
                 : null,

@@ -1,0 +1,599 @@
+/* Site look for the hosted build: the page is dark, the stage stays light so
+   the dark phone reads clearly. Colours and sizes follow the site theme. */
+:root body:has(.experience-page) > .site-header {
+  display: block;
+}
+:root body:has(.experience-page) > .site-footer {
+  display: block;
+}
+:root .experience-page {
+  color: var(--text);
+  background: none;
+}
+.experience-loading {
+  display: grid;
+  place-items: center;
+  min-height: 70svh;
+  color: var(--soft);
+}
+.experience-root {
+  --stage: #ece8e0;
+  --stage-raised: #ddd8cd;
+  --stage-ink: #211f1b;
+  --stage-soft: #5d574c;
+}
+
+/* Tour */
+.experience-root .reference-showcase,
+.experience-root .creator.creator-integrated {
+  background: none;
+  color: var(--text);
+  font-family: inherit;
+}
+.experience-root .creator.creator-integrated {
+  --accent: #9fd8bd;
+  --ink: var(--text);
+  --muted: var(--soft);
+  --line: #37342e;
+}
+.experience-root .reference-showcase {
+  min-height: 0;
+  padding: 28px var(--gutter) 0;
+}
+.experience-root .reference-showcase :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.experience-root .reference-brand,
+.experience-root .reference-header .language-menu {
+  display: none;
+}
+.experience-root .reference-header {
+  padding: 0;
+  border: 0;
+}
+.experience-root .reference-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.experience-root .reference-header nav button {
+  min-height: 44px;
+  padding: 0 20px;
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--soft);
+  color: var(--text);
+  font-size: 16px !important;
+}
+.experience-root .reference-header nav .reference-primary {
+  background: var(--accent);
+  box-shadow: none;
+  color: #14201a;
+  font-weight: 600;
+}
+.experience-root .reference-stage {
+  height: calc(100svh - 230px);
+  border-radius: 14px;
+}
+.experience-root .reference-stage,
+.experience-root .reference-canvas {
+  background: var(--stage);
+  color: var(--stage-ink);
+}
+.experience-root .reference-stage :focus-visible {
+  outline-color: var(--stage-ink);
+}
+.experience-root .reference-pose,
+.experience-root .reference-panel,
+.experience-root .reference-round,
+.experience-root .reference-free-controls button,
+.experience-root .reference-loading button {
+  background: var(--stage-raised);
+  color: var(--stage-ink);
+  font-size: 16px !important;
+}
+.experience-root .reference-pose:hover {
+  background: #d0cabd;
+}
+.experience-root .reference-pose > span {
+  background: none;
+  color: inherit;
+}
+.experience-root .reference-panel label,
+.experience-root .reference-free-controls,
+.experience-root .reference-free-controls p,
+.experience-root .reference-loading {
+  color: var(--stage-soft);
+  font-size: 16px;
+}
+.experience-root .reference-round {
+  width: 44px;
+  height: 44px;
+}
+.experience-root .reference-slider input::-webkit-slider-runnable-track {
+  background: #b9b2a3;
+}
+.experience-root .reference-slider input::-moz-range-track {
+  background: #b9b2a3;
+}
+.experience-root .reference-slider input::-webkit-slider-thumb {
+  background: var(--stage-ink);
+  box-shadow: none;
+}
+.experience-root .reference-slider input::-moz-range-thumb {
+  background: var(--stage-ink);
+  box-shadow: none;
+}
+.experience-root .reference-footer {
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  color: var(--soft);
+  font-size: 16px;
+}
+.experience-root .reference-footer button {
+  flex: none;
+  min-height: 44px;
+  background: none;
+  color: var(--text);
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.experience-root .reference-slider > svg {
+  margin-top: 5px;
+}
+
+/* Editor and dialogs */
+.experience-root .creator {
+  --accent: #9fd8bd;
+  --ink: var(--text);
+  --muted: var(--soft);
+  --line: #37342e;
+  background: none;
+  font-family: inherit;
+}
+.experience-root .reference-editor,
+.experience-root .creator-modal,
+.experience-root .creator:not(.creator-integrated) .creator-editor {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: none;
+  color: var(--text);
+}
+.experience-root .creator-inline-workspace .creator-stage-column,
+.experience-root .creator-inline-workspace .creator-editor-title {
+  background: var(--card);
+}
+.experience-root
+  .creator
+  :is(
+    label,
+    legend,
+    small,
+    summary,
+    select,
+    input,
+    textarea,
+    .creator-help,
+    .creator-kicker,
+    .creator-edition,
+    .creator-back,
+    .creator-text-action,
+    .creator-primary,
+    .creator-stage-label,
+    .creator-stage-corner,
+    .creator-footer,
+    .creator-notice,
+    .creator-loading,
+    .creator-remove
+  ),
+.experience-root .creator .creator-playback,
+.experience-root .creator .creator-playback :is(button, span),
+.experience-root .creator .creator-template-options button,
+.experience-root .creator .creator-shots > button > span:last-child,
+.experience-root .creator .creator-heading p,
+.experience-root .creator .creator-modal > p {
+  font-size: 16px !important;
+  letter-spacing: 0;
+}
+.experience-root .creator legend,
+.experience-root .creator .creator-kicker,
+.experience-root .creator .creator-heading p {
+  color: var(--soft);
+  text-transform: none;
+}
+.experience-root .creator :is(select, input:not([type="range"]), textarea) {
+  min-height: 44px;
+  border: 1px solid var(--soft);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+}
+.experience-root .creator .creator-primary {
+  min-height: 44px;
+  background: var(--accent);
+  color: #14201a;
+  font-weight: 600;
+}
+.experience-root .creator .creator-primary:hover:not(:disabled) {
+  background: #b7e5d0;
+}
+.experience-root .creator .creator-template-options button {
+  min-height: 44px;
+}
+.experience-root
+  .creator
+  .creator-template-options
+  button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: none;
+  color: var(--accent);
+}
+.experience-root .creator .creator-text-action,
+.experience-root .creator .creator-remove {
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.experience-root .creator .creator-editor-title button {
+  width: 44px;
+  height: 44px;
+  background: none;
+  color: var(--text);
+}
+.experience-root .creator :is(.creator-modal h2, .creator-heading h1) {
+  font-family: inherit;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.experience-root .creator .creator-playback {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.experience-root .creator .creator-playback .creator-export {
+  line-height: 1.25;
+  white-space: normal;
+}
+.experience-root .creator .creator-editor-title {
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+}
+.experience-root .creator .creator-header button {
+  font-size: 16px;
+}
+.experience-root
+  .creator
+  .creator-editor-title
+  > span:last-child:not(:first-child) {
+  display: none;
+}
+.experience-root .creator .creator-heading h1 em {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  font-style: normal;
+}
+.experience-root .creator .creator-shots > button {
+  background: var(--card);
+  color: var(--text);
+}
+.experience-root .creator .creator-shots > button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.experience-root .creator-modal-backdrop {
+  background: rgb(12 11 9 / 0.8);
+  backdrop-filter: none;
+}
+.experience-root .creator-notice {
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+}
+
+/* Phone simulator */
+.experience-root .duo-studio {
+  --duo-ink: var(--stage-ink);
+  --duo-muted: var(--stage-soft);
+  --duo-line: #211f1b2b;
+  margin: 28px var(--gutter) 0;
+  overflow: clip;
+  height: max(760px, calc(100svh - 110px));
+  border-radius: 14px;
+  background: var(--stage);
+  font-family: inherit;
+  font-size: 16px;
+}
+.experience-root .duo-studio--gallery {
+  background: #f1e3cf;
+}
+.experience-root .duo-studio--night {
+  --duo-ink: var(--text);
+  --duo-muted: var(--soft);
+  --duo-line: var(--line);
+  background: var(--card);
+}
+.experience-root .duo-topbar {
+  height: 60px;
+  justify-content: flex-start;
+}
+.experience-root .duo-wordmark,
+.experience-root .duo-topbar .language-menu,
+.experience-root .duo-topbar-actions > a {
+  display: none;
+}
+.experience-root .duo-topbar-actions button {
+  font-size: 16px;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.experience-root .duo-studio :where(button, a, input):focus-visible {
+  outline: 2px solid currentColor;
+}
+.experience-root .duo-intro {
+  padding-left: 12%;
+}
+.experience-root .duo-intro h1 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  white-space: normal;
+}
+.experience-root .duo-intro h1 span,
+.experience-root .duo-studio--night .duo-intro h1 span {
+  color: var(--duo-muted);
+}
+.experience-root
+  .duo-studio
+  :is(
+    .duo-overline,
+    .duo-intro-copy,
+    .duo-primary,
+    .duo-start,
+    .duo-create-action,
+    .duo-website-entry,
+    .duo-private,
+    .duo-first-steps button,
+    .duo-first-steps span,
+    .duo-device-label,
+    .duo-device-hint,
+    .duo-angle label,
+    .duo-fold,
+    .duo-loading,
+    .duo-fallback > p,
+    .duo-exit-focus,
+    .duo-more-panel legend,
+    .duo-finish-options button,
+    .duo-light-options button,
+    .duo-panel-actions button,
+    .duo-reset
+  ),
+.duo-toast {
+  font-size: 16px !important;
+  letter-spacing: 0;
+}
+.experience-root .duo-overline {
+  margin-bottom: 8px;
+}
+.experience-root .duo-intro-copy {
+  margin: 14px 0 20px;
+  line-height: 1.5;
+}
+.experience-root .duo-studio .duo-primary {
+  min-height: 44px;
+  padding: 0 20px;
+  background: var(--duo-ink);
+  box-shadow: none;
+  color: var(--stage);
+  font-weight: 600;
+}
+.experience-root .duo-studio--night .duo-primary {
+  color: var(--card);
+}
+.experience-root .duo-studio .duo-primary:hover {
+  transform: none;
+}
+.experience-root .duo-studio .duo-create-action {
+  min-height: 44px;
+  background: none;
+  box-shadow: inset 0 0 0 1px currentColor;
+  color: inherit;
+}
+.experience-root
+  .duo-studio
+  :is(
+    .duo-start,
+    .duo-website-entry,
+    .duo-device-hint button,
+    .duo-first-steps button:hover,
+    .duo-fallback > a
+  ) {
+  color: var(--duo-ink) !important;
+}
+.experience-root .duo-studio :is(.duo-start, .duo-device-hint button) {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.experience-root .duo-first-steps {
+  margin-top: 20px;
+}
+.experience-root :is(.duo-live-dot, .duo-studio-footer) {
+  display: none;
+}
+.experience-root .duo-controls,
+.experience-root .duo-more-panel {
+  border: 0;
+  background: var(--stage-raised);
+  box-shadow: none;
+  color: var(--stage-ink);
+  backdrop-filter: none;
+}
+.experience-root .duo-icon-button {
+  width: 44px;
+  height: 44px;
+}
+.experience-root .duo-more-panel legend,
+.experience-root .duo-angle label,
+.experience-root .duo-reset {
+  color: var(--stage-soft) !important;
+}
+.experience-root .duo-light-options button {
+  background: none;
+}
+.experience-root .duo-finish-options button,
+.experience-root .duo-light-options button {
+  min-height: 44px;
+  border: 1px solid #211f1b2b;
+}
+.experience-root
+  .duo-studio
+  :is(.duo-finish-options, .duo-light-options)
+  button[aria-pressed="true"] {
+  border-color: var(--stage-ink);
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--stage-ink);
+  color: var(--stage-ink);
+}
+.experience-root .duo-panel-actions button[aria-pressed="true"] {
+  color: var(--stage-ink);
+  text-decoration: underline;
+}
+
+/* Text under the tour */
+.experience-page .experience-about,
+.experience-page .experience-open-source {
+  max-width: none;
+  margin: var(--gap) var(--gutter) 0;
+  font-family: inherit;
+}
+.experience-page .experience-about {
+  max-width: 46em;
+  padding: 0;
+}
+.experience-page .experience-about :is(.eyebrow, p, nav, a),
+.experience-page .experience-open-source :is(.eyebrow, p, nav, a) {
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+.experience-page .experience-about :is(.eyebrow, p),
+.experience-page .experience-open-source :is(.eyebrow, p) {
+  color: var(--soft);
+}
+.experience-page .experience-about a,
+.experience-page .experience-open-source a {
+  color: var(--text);
+}
+.experience-page .experience-about h2,
+.experience-page .experience-open-source h2 {
+  margin: 6px 0 20px;
+  font-size: 32px;
+  letter-spacing: -0.015em;
+}
+.experience-page .experience-about nav {
+  gap: 0 24px;
+  margin: 28px 0 8px;
+  padding: 0;
+  border: 0;
+}
+.experience-page .experience-about nav a,
+.experience-page .experience-open-source nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.experience-page .experience-open-source {
+  justify-content: space-between;
+  padding: 28px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 734px) {
+  .experience-root .reference-showcase {
+    padding: 20px var(--gutter) 0;
+  }
+  .experience-root .reference-stage {
+    height: auto;
+  }
+  .experience-root .reference-header nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .experience-root .reference-header nav button {
+    padding: 8px 12px;
+    line-height: 1.25;
+    white-space: normal;
+  }
+  .experience-root .reference-header nav .reference-primary {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .experience-root .creator-integrated .reference-header nav button span {
+    display: inline;
+  }
+  .has-editor .reference-controls {
+    display: none;
+  }
+  .experience-root .reference-footer button {
+    align-self: flex-start;
+    padding: 0;
+  }
+}
+@media (max-width: 760px) {
+  .experience-root .duo-studio {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+  }
+  .experience-root .duo-studio--focus {
+    height: calc(100svh - 32px);
+    min-height: 560px;
+  }
+  .experience-root .duo-studio:not(.duo-studio--focus) .duo-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 20px;
+    text-align: center;
+  }
+  .experience-root .duo-device-hint {
+    flex-direction: column;
+    gap: 0;
+    padding: 4px 0 12px;
+    text-align: center;
+  }
+  .experience-root .duo-controls {
+    flex-wrap: wrap;
+    gap: 0 6px;
+    padding: 8px 14px;
+  }
+  .experience-root .duo-fold {
+    margin-right: auto;
+  }
+  .experience-root .duo-control-divider {
+    display: none;
+  }
+  .experience-root .duo-angle {
+    order: 1;
+    width: 100%;
+  }
+  .experience-root .duo-angle input {
+    height: 32px;
+  }
+  .experience-root .duo-more-panel {
+    bottom: 150px;
+  }
+}
+.experience-root button > svg {
+  flex: none;
+}

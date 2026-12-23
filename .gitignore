@@ -92,3 +92,6 @@ logs/security/
 /.codex/
 /.agents/
 .env*.local
+
+# built by scripts/build-experience.mjs
+/public/experience-app/
