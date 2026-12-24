@@ -684,6 +684,7 @@ export function CreatorStudio({
           >
             {canvases && !failed && (
               <ReferenceCanvas
+                locale={locale}
                 ref={viewer}
                 view={view}
                 fold={frame.pose.angle / 180}

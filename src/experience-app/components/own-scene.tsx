@@ -48,7 +48,7 @@ const POSES: readonly Pose[] = [
     pitch: 5,
     roll: 0,
     face: 'inner',
-    frame: [10, 7.4],
+    frame: [11, 7.4],
   },
   { angle: 180, yaw: -7, pitch: 4, roll: 90, face: 'inner', frame: [6.6, 9.2] },
   { angle: 0, yaw: 20, pitch: 4, roll: 0, face: 'outer', frame: [5.4, 7.2] },
@@ -68,7 +68,7 @@ const POSES: readonly Pose[] = [
     face: 'outer',
     frame: [8.2, 6.6],
   },
-  { angle: 128, yaw: -14, pitch: 5, roll: 0, face: 'back', frame: [8.4, 7.4] },
+  { angle: 128, yaw: 20, pitch: 12, roll: 0, face: 'back', frame: [9.4, 7] },
 ];
 
 function faceTurn(face: Pose['face'], angle: number) {
@@ -209,16 +209,16 @@ function World(props: OwnSceneProps) {
   return (
     <>
       <color attach="background" args={[BACKGROUND]} />
-      <ambientLight intensity={0.8} />
+      <ambientLight intensity={0.3} />
       <spotLight
         position={[-7, 12, 8]}
         angle={0.65}
         penumbra={1}
-        intensity={140}
+        intensity={90}
       />
-      <directionalLight position={[-4, 1, 5]} intensity={1.3} />
-      <Environment frames={1} resolution={256} environmentIntensity={0.85}>
-        <color attach="background" args={['#444746']} />
+      <directionalLight position={[-4, 1, 5]} intensity={0.8} />
+      <Environment frames={1} resolution={256} environmentIntensity={0.8}>
+        <color attach="background" args={['#8f8b84']} />
         <Lightformer
           intensity={4}
           scale={[8, 5]}
