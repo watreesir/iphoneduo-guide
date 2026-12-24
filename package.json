@@ -5,7 +5,7 @@
   "packageManager": "pnpm@10.33.2",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/build-experience.mjs && next build",
     "build:analyze": "next experimental-analyze",
     "start": "next start",
     "e2e": "playwright test",
@@ -163,6 +163,7 @@
     "@types/three": "^0.185.4",
     "@vitest/coverage-v8": "4.1.10",
     "drizzle-kit": "^0.31.10",
+    "esbuild": "0.28.1",
     "knip": "^5.82.1",
     "postcss": "^8.5.23",
     "react-email": "6.9.1",

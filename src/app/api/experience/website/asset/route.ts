@@ -1,4 +1,6 @@
+import { isAllowedOrigin, responseHeaders } from '@/lib/experience/cors';
 import { readAsset, readClip } from '@/lib/experience/read-website';
+export { preflight as OPTIONS } from '@/lib/experience/cors';
 export const runtime = 'nodejs';
 export const maxDuration = 30;
 // Types a screen capture can embed. Anything else stays a blank frame.
@@ -13,8 +15,7 @@ const TYPES = [
   'video/webm',
 ];
 export async function POST(request: Request) {
-  const origin = request.headers.get('origin');
-  if (origin && origin !== new URL(request.url).origin)
+  if (!isAllowedOrigin(request))
     return Response.json({ error: 'Invalid origin.' }, { status: 403 });
   try {
     const body = await request.text();
@@ -29,7 +30,7 @@ export async function POST(request: Request) {
     if (!TYPES.includes(type)) throw new Error('This file cannot be shown.');
     return Response.json(
       { dataUrl: `data:${type};base64,${file.toString('base64')}` },
-      { headers: { 'Cache-Control': 'no-store' } }
+      { headers: responseHeaders(request) }
     );
   } catch (error) {
     return Response.json(
@@ -37,7 +38,7 @@ export async function POST(request: Request) {
         error:
           error instanceof Error ? error.message : 'Unable to read this file.',
       },
-      { status: 400, headers: { 'Cache-Control': 'no-store' } }
+      { status: 400, headers: responseHeaders(request) }
     );
   }
 }
