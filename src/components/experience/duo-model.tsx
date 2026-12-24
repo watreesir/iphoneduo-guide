@@ -28,8 +28,6 @@ export interface DuoModelProps {
   innerContent?: ScreenContent;
   outerContent?: ScreenContent;
   interactive?: boolean;
-  /** Draws the maker's logo on the rear glass. */
-  logo?: boolean;
   reducedMotion?: boolean;
   onPower?: () => void;
   onScreenTap?: (surface: Surface, uv: { x: number; y: number }) => void;
@@ -459,7 +457,6 @@ export function DuoModel({
   innerContent,
   outerContent,
   interactive = true,
-  logo = true,
   reducedMotion = false,
   onPower,
   onScreenTap,
@@ -644,7 +641,7 @@ export function DuoModel({
               position={[0, 0, -DEPTH - 0.005]}
             >
               <meshPhysicalMaterial
-                color={side === 'left' ? '#080c0d' : rear}
+                color={side === 'right' ? '#080c0d' : rear}
                 side={THREE.DoubleSide}
                 metalness={0.15}
                 roughness={0.31}
@@ -684,73 +681,69 @@ export function DuoModel({
                 <meshBasicMaterial color="#131719" />
               </mesh>
             ))}
-            {side === 'left' ? (
-              // The cover display backs the left half, so the phone opens like a
-              // book. The second flip undoes the group's mirroring.
-              <group
-                position={[PANEL_WIDTH / 2, 0, -DEPTH - 0.013]}
-                rotation={[0, Math.PI, 0]}
-                scale={[-1, 1, 1]}
-              >
-                {outerContent != null && (
-                  <group position={[0, 0, 0.014]}>
-                    <LiveScreen
-                      surface="outer"
-                      enabled={interactive && angle <= 0.5}
-                      angle={angle}
-                      currentAngle={currentAngle}
-                      device={moving}
-                      width={PANEL_WIDTH - 0.21}
-                      height={HEIGHT - 0.21}
-                      onVisibilityChange={setOuterLive}
-                    >
-                      {outerContent}
-                    </LiveScreen>
-                  </group>
-                )}
-                <mesh
-                  geometry={geometries.outer}
-                  onClick={(event) => tap('outer', event)}
-                >
-                  <meshBasicMaterial map={outerTexture} toneMapped={false} />
-                </mesh>
-                <mesh geometry={geometries.outer} position={[0, 0, 0.002]}>
-                  <meshPhysicalMaterial
-                    color="#c2d2da"
-                    metalness={1}
-                    roughness={0.19}
-                    transparent
-                    opacity={0.1}
-                    depthWrite={false}
-                  />
-                </mesh>
-                <mesh
-                  position={[
-                    (PANEL_WIDTH - 0.21) / 2 - 0.29,
-                    (HEIGHT - 0.21) / 2 - 0.28,
-                    0.006,
-                  ]}
-                >
-                  <circleGeometry args={[0.083, 32]} />
-                  <meshBasicMaterial color="#030609" />
-                </mesh>
-                <mesh
-                  position={[
-                    (PANEL_WIDTH - 0.21) / 2 - 0.295,
-                    (HEIGHT - 0.21) / 2 - 0.275,
-                    0.008,
-                  ]}
-                >
-                  <circleGeometry args={[0.032, 24]} />
-                  <meshPhysicalMaterial
-                    color="#101b2e"
-                    metalness={0.7}
-                    roughness={0.08}
-                  />
-                </mesh>
-              </group>
-            ) : (
+            {side === 'right' ? (
               <>
+                <group
+                  position={[PANEL_WIDTH / 2, 0, -DEPTH - 0.013]}
+                  rotation={[0, Math.PI, 0]}
+                >
+                  {outerContent != null && (
+                    <group position={[0, 0, 0.014]}>
+                      <LiveScreen
+                        surface="outer"
+                        enabled={interactive && angle <= 0.5}
+                        angle={angle}
+                        currentAngle={currentAngle}
+                        device={moving}
+                        width={PANEL_WIDTH - 0.21}
+                        height={HEIGHT - 0.21}
+                        onVisibilityChange={setOuterLive}
+                      >
+                        {outerContent}
+                      </LiveScreen>
+                    </group>
+                  )}
+                  <mesh
+                    geometry={geometries.outer}
+                    onClick={(event) => tap('outer', event)}
+                  >
+                    <meshBasicMaterial map={outerTexture} toneMapped={false} />
+                  </mesh>
+                  <mesh geometry={geometries.outer} position={[0, 0, 0.002]}>
+                    <meshPhysicalMaterial
+                      color="#c2d2da"
+                      metalness={1}
+                      roughness={0.19}
+                      transparent
+                      opacity={0.1}
+                      depthWrite={false}
+                    />
+                  </mesh>
+                  <mesh
+                    position={[
+                      (PANEL_WIDTH - 0.21) / 2 - 0.29,
+                      (HEIGHT - 0.21) / 2 - 0.28,
+                      0.006,
+                    ]}
+                  >
+                    <circleGeometry args={[0.083, 32]} />
+                    <meshBasicMaterial color="#030609" />
+                  </mesh>
+                  <mesh
+                    position={[
+                      (PANEL_WIDTH - 0.21) / 2 - 0.295,
+                      (HEIGHT - 0.21) / 2 - 0.275,
+                      0.008,
+                    ]}
+                  >
+                    <circleGeometry args={[0.032, 24]} />
+                    <meshPhysicalMaterial
+                      color="#101b2e"
+                      metalness={0.7}
+                      roughness={0.08}
+                    />
+                  </mesh>
+                </group>
                 <mesh
                   geometry={geometries.port}
                   position={[PANEL_WIDTH / 2, -HEIGHT / 2 - 0.002, -0.13]}
@@ -772,9 +765,12 @@ export function DuoModel({
                     <meshBasicMaterial color="#131719" />
                   </mesh>
                 ))}
+              </>
+            ) : (
+              <>
                 <mesh
                   geometry={geometries.bump}
-                  position={[PANEL_WIDTH - 1.69, 1.98, -0.298]}
+                  position={[1.69, 1.98, -0.298]}
                   castShadow
                 >
                   <meshPhysicalMaterial
@@ -785,10 +781,10 @@ export function DuoModel({
                     clearcoatRoughness={0.15}
                   />
                 </mesh>
-                <CameraLens x={PANEL_WIDTH - 0.71} y={1.98} night={night} />
-                <CameraLens x={PANEL_WIDTH - 1.7} y={1.98} night={night} />
+                <CameraLens x={0.71} y={1.98} night={night} />
+                <CameraLens x={1.7} y={1.98} night={night} />
                 <mesh
-                  position={[PANEL_WIDTH - 2.64, 1.78, -0.332]}
+                  position={[2.64, 1.78, -0.332]}
                   rotation={[0, Math.PI, 0]}
                 >
                   <circleGeometry args={[0.102, 32]} />
@@ -800,26 +796,24 @@ export function DuoModel({
                   />
                 </mesh>
                 <mesh
-                  position={[PANEL_WIDTH - 2.64, 2.21, -0.332]}
+                  position={[2.64, 2.21, -0.332]}
                   rotation={[0, Math.PI, 0]}
                   scale={[1.45, 0.65, 1]}
                 >
                   <circleGeometry args={[0.035, 16]} />
                   <meshBasicMaterial color="#434b4c" />
                 </mesh>
-                {logo && (
-                  <mesh
-                    geometry={geometries.mark}
-                    position={[PANEL_WIDTH / 2, -0.08, -DEPTH - 0.011]}
-                    rotation={[0, Math.PI, 0]}
-                  >
-                    <meshPhysicalMaterial
-                      color={night ? '#64717b' : '#c4c7c0'}
-                      metalness={0.53}
-                      roughness={0.38}
-                    />
-                  </mesh>
-                )}
+                <mesh
+                  geometry={geometries.mark}
+                  position={[PANEL_WIDTH / 2, -0.08, -DEPTH - 0.011]}
+                  rotation={[0, Math.PI, 0]}
+                >
+                  <meshPhysicalMaterial
+                    color={night ? '#64717b' : '#c4c7c0'}
+                    metalness={0.53}
+                    roughness={0.38}
+                  />
+                </mesh>
               </>
             )}
           </group>
@@ -854,13 +848,7 @@ export function DuoModel({
         geometry={display.geometry}
         onClick={(event) => tap('inner', event)}
       >
-        <meshBasicMaterial
-          map={innerTexture}
-          toneMapped={false}
-          polygonOffset
-          polygonOffsetFactor={-1}
-          polygonOffsetUnits={-8}
-        />
+        <meshBasicMaterial map={innerTexture} toneMapped={false} />
       </mesh>
       <mesh ref={glassMesh} geometry={glass.geometry}>
         <meshPhysicalMaterial

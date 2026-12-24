@@ -1,6 +1,5 @@
 'use client';
 
-import { sceneBackground } from './scene-background';
 import { useText } from '@/lib/guide/locales/provider';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import {
@@ -60,19 +59,19 @@ export type SceneProps = {
 
 const rooms = {
   studio: {
-    background: sceneBackground('#f5f5f7', '#ece8e0'),
+    background: '#f5f5f7',
     key: '#ffffff',
     fill: '#e6eef8',
     rim: '#fff9f0',
   },
   gallery: {
-    background: sceneBackground('#f8f4ed', '#f1e3cf'),
+    background: '#f8f4ed',
     key: '#fff0d9',
     fill: '#e4edf0',
     rim: '#ffe3b7',
   },
   night: {
-    background: sceneBackground('#111c25', '#211f1b'),
+    background: '#111c25',
     key: '#d6e6f7',
     fill: '#83d6ea',
     rim: '#ffcc98',
@@ -210,7 +209,7 @@ function World(props: SceneProps) {
     if (phone.current) {
       currentFold.current = MathUtils.lerp(currentFold.current, angle, rate);
       const rotY =
-        ((1 - currentFold.current / 180) * Math.PI) / 2 +
+        (-(1 - currentFold.current / 180) * Math.PI) / 2 -
         0.04 +
         (props.cinema?.turn ?? 0);
       const rotX = props.cinema?.tilt ?? (props.resting ? 0 : 0.03);

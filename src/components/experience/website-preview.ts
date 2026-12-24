@@ -1,4 +1,3 @@
-import { websiteApi } from './website-api';
 function wait(ms: number, signal?: AbortSignal) {
   return new Promise<void>((resolve, reject) => {
     const timer = window.setTimeout(resolve, ms);
@@ -303,7 +302,7 @@ async function readAsset(
   clip: 'head' | 'whole' | undefined,
   signal?: AbortSignal
 ) {
-  const response = await fetch(websiteApi('/api/experience/website/asset'), {
+  const response = await fetch('/api/experience/website/asset', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ url, clip }),

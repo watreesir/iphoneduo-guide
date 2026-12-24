@@ -11,30 +11,20 @@ async function ready(page: Page) {
     'true',
     { timeout: 60000 }
   );
-  const canvas = page.locator('.reference-canvas canvas');
-  await expect(canvas).toHaveCount(1);
-  return canvas;
-}
-
-async function hinge(page: Page) {
-  return Number(
-    await page.getByTestId('reference-viewer').getAttribute('data-hinge')
-  );
-}
-
-function pixels(page: Page) {
-  return page
-    .locator('.reference-canvas canvas')
-    .evaluate((canvas: HTMLCanvasElement) => canvas.toDataURL('image/png'));
+  const frame = page
+    .frames()
+    .find((frame) => frame.url().includes('/viewer/index.html'));
+  expect(frame).toBeTruthy();
+  return frame!;
 }
 
 test('media editing stays in the tour and preserves its canvas and folding state', async ({
   page,
 }, info) => {
   await page.goto('/experience');
-  const canvas = await ready(page);
-  await canvas.evaluate((element) => {
-    (element as any).__tourIdentity = 'same-canvas';
+  const frame = await ready(page);
+  await frame.evaluate(() => {
+    (window as any).__tourIdentity = 'same-canvas';
   });
   await page.getByTestId('reference-fold').fill('0.71');
   const chooser = page.waitForEvent('filechooser');
@@ -51,12 +41,16 @@ test('media editing stays in the tour and preserves its canvas and folding state
     'true'
   );
   await expect(page).toHaveURL(/\/experience$/);
-  await expect(page.locator('.reference-canvas canvas')).toHaveCount(1);
-  expect(
-    await canvas.evaluate((element) => (element as any).__tourIdentity)
-  ).toBe('same-canvas');
+  await expect(page.locator('iframe.reference-canvas')).toHaveCount(1);
+  expect(await frame.evaluate(() => (window as any).__tourIdentity)).toBe(
+    'same-canvas'
+  );
   await expect
-    .poll(() => hinge(page).then((value) => Math.abs(value - 0.71)))
+    .poll(() =>
+      frame.evaluate(() =>
+        Math.abs((window as any).duoViewer.getState().hinge - 0.71)
+      )
+    )
     .toBeLessThan(0.002);
   await page.getByLabel('Media zoom', { exact: true }).fill('1.3');
   await page.screenshot({ path: info.outputPath('inline-media.png') });
@@ -76,9 +70,9 @@ test('media editing stays in the tour and preserves its canvas and folding state
     'data-view',
     '5'
   );
-  expect(
-    await canvas.evaluate((element) => (element as any).__tourIdentity)
-  ).toBe('same-canvas');
+  expect(await frame.evaluate(() => (window as any).__tourIdentity)).toBe(
+    'same-canvas'
+  );
 });
 
 test('website dialog applies content in place and mobile settings keep a single scene', async ({
@@ -96,7 +90,7 @@ test('website dialog applies content in place and mobile settings keep a single 
     })
   );
   await page.goto('/experience');
-  const canvas = await ready(page);
+  const frame = await ready(page);
   await page.getByTestId('reference-website').click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');
@@ -110,9 +104,9 @@ test('website dialog applies content in place and mobile settings keep a single 
     'data-assets',
     '1'
   );
-  expect(await canvas.evaluate((element) => element.isConnected)).toBe(true);
+  expect(frame.isDetached()).toBe(false);
   await expect(page).toHaveURL(/\/experience$/);
-  await expect(page.locator('.reference-canvas canvas')).toHaveCount(1);
+  await expect(page.locator('iframe.reference-canvas')).toHaveCount(1);
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)
   ).toBe(false);
@@ -128,7 +122,7 @@ test('website dialog applies content in place and mobile settings keep a single 
     'data-playing',
     'false'
   );
-  expect(await canvas.evaluate((element) => element.isConnected)).toBe(true);
+  expect(frame.isDetached()).toBe(false);
 });
 
 test('the reference tour renders locally and the slider drives the actual hinge', async ({
@@ -143,21 +137,35 @@ test('the reference tour renders locally and the slider drives the actual hinge'
   });
   await page.goto('/experience');
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-  await ready(page);
+  const frame = await ready(page);
   const slider = page.getByTestId('reference-fold');
   await slider.focus();
   await slider.press('Home');
-  await expect.poll(() => hinge(page)).toBeLessThan(0.01);
+  await expect
+    .poll(() =>
+      frame.evaluate(() => (window as any).duoViewer.getState().hinge)
+    )
+    .toBeLessThan(0.01);
   await page.screenshot({ path: info.outputPath('closed.png') });
   await slider.press('End');
-  await expect.poll(() => hinge(page)).toBeGreaterThan(0.99);
+  await expect
+    .poll(() =>
+      frame.evaluate(() => (window as any).duoViewer.getState().hinge)
+    )
+    .toBeGreaterThan(0.99);
   await page.screenshot({ path: info.outputPath('open.png') });
   await slider.fill('0.776');
   await expect
-    .poll(() => hinge(page).then((value) => Math.abs(value - 0.776)))
+    .poll(() =>
+      frame.evaluate(() =>
+        Math.abs((window as any).duoViewer.getState().hinge - 0.776)
+      )
+    )
     .toBeLessThan(0.001);
   await page.screenshot({ path: info.outputPath('fold-0776.png') });
-  const data = await pixels(page);
+  const data = await frame.evaluate(() =>
+    (window as any).duoViewer.getCanvas().toDataURL('image/png')
+  );
   const bytes = Buffer.from(data.split(',')[1], 'base64');
   expect(bytes.length).toBeGreaterThan(70000);
   await writeFile(info.outputPath('rendered-canvas.png'), bytes);
@@ -169,21 +177,22 @@ test('seven poses render distinct screens and free rotation returns to the tour'
   page,
 }, info) => {
   await page.goto('/experience');
-  await ready(page);
+  const frame = await ready(page);
   const images: string[] = [];
   for (let view = 1; view <= 6; view++) {
     await page.getByTestId(`reference-view-${view}`).click();
     await expect
       .poll(() =>
-        page
-          .getByTestId('reference-viewer')
-          .getAttribute('data-view')
-          .then(Number)
+        frame.evaluate(() => (window as any).duoViewer.getState().selected)
       )
       .toBe(view);
     // Allow the reference spring camera and screen wipe to reach the shot.
     await page.waitForTimeout(1800);
-    images.push(await pixels(page));
+    images.push(
+      await frame.evaluate(() =>
+        (window as any).duoViewer.getCanvas().toDataURL()
+      )
+    );
     await page.screenshot({ path: info.outputPath(`pose-${view}.png`) });
   }
   expect(new Set(images).size).toBe(6);
@@ -193,8 +202,10 @@ test('seven poses render distinct screens and free rotation returns to the tour'
   await page.getByTestId('reference-free').click();
   await expect(page.getByTestId('reference-reopen')).toBeVisible();
   await page.waitForTimeout(1500);
-  const before = await pixels(page);
-  const box = (await page.getByTestId('reference-viewer').boundingBox())!;
+  const before = await frame.evaluate(() =>
+    (window as any).duoViewer.getCanvas().toDataURL()
+  );
+  const box = (await page.locator('iframe.reference-canvas').boundingBox())!;
   await page.mouse.move(box.x + box.width * 0.55, box.y + box.height * 0.45);
   await page.mouse.down();
   await page.mouse.move(box.x + box.width * 0.78, box.y + box.height * 0.55, {
@@ -202,9 +213,11 @@ test('seven poses render distinct screens and free rotation returns to the tour'
   });
   await page.mouse.up();
   await page.waitForTimeout(1200);
-  const after = await pixels(page);
+  const after = await frame.evaluate(() =>
+    (window as any).duoViewer.getCanvas().toDataURL()
+  );
   expect(after).not.toBe(before);
-  await page.getByTestId('reference-reopen').press('Escape');
+  await frame.locator('body').press('Escape');
   await expect(page.getByTestId('reference-showcase')).toHaveAttribute(
     'data-free',
     'false'
@@ -212,12 +225,19 @@ test('seven poses render distinct screens and free rotation returns to the tour'
   await expect(page.getByTestId('reference-view-0')).toBeVisible();
 });
 
-test('mobile can enter the working phone', async ({ page }, info) => {
+test('mobile uses the small scene and can enter the working phone', async ({
+  page,
+}, info) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/zh/experience');
-  await ready(page);
+  const frame = await ready(page);
+  expect(frame.url()).toContain('small=1');
   await page.getByTestId('reference-fold').fill('0');
-  await expect.poll(() => hinge(page)).toBeLessThan(0.01);
+  await expect
+    .poll(() =>
+      frame.evaluate(() => (window as any).duoViewer.getState().hinge)
+    )
+    .toBeLessThan(0.01);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth

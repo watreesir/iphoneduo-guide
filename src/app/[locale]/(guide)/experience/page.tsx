@@ -193,9 +193,9 @@ export default async function Page({ params }: Props) {
         )}
         <p>
           {zh
-            ? '3D 模型、壁纸、操作控件和创作工具都由本站制作。模型用来展示折叠方式，不是按实机测量的复制品。手机模拟器使用本站自己的应用界面，不能运行 iOS，也不能安装 App Store 应用。'
+            ? '3D 导览与影片使用 Apple 公开产品展示中的模型、材质、壁纸及动画资源，相关权利归原权利人所有。本站制作了导览控件与创作工具。另设的可操作手机模拟器使用本站重建的模型和应用界面，不能运行真实 iOS 或安装 App Store 应用。'
             : t(
-                'This site made the 3D model, wallpapers, controls and creative tools. The model shows how the phone folds; it is not a measured copy of the hardware. The phone simulator uses our own app screens and cannot run iOS or install App Store apps.'
+                'The 3D tour and films use model, material, wallpaper and animation assets from Apple’s public product presentation. Rights remain with their respective owners. The tour controls and creative tools are built by this site. The separate usable phone simulator uses our reconstructed model and app interfaces; it cannot run actual iOS or install App Store apps.'
               )}
         </p>
         {locale === 'en' && (

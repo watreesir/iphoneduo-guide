@@ -61,12 +61,13 @@ test('creation keeps the original phone usable and assigns local media to shots'
     '2'
   );
   // Sample the actual screen after its landscape transition. This catches
-  // upside-down CanvasTextures when personal media enters the 3D scene.
+  // upside-down CanvasTextures when personal media enters the vendor renderer.
   await page.waitForTimeout(1800);
-  const colors = await page.evaluate(() => {
-    const source = document.querySelector<HTMLCanvasElement>(
-      '.reference-canvas canvas'
-    )!;
+  const renderFrame = page
+    .frames()
+    .find((frame) => frame.url().includes('/viewer/index.html'))!;
+  const colors = await renderFrame.evaluate(() => {
+    const source = (window as any).duoViewer.getCanvas() as HTMLCanvasElement;
     const canvas = document.createElement('canvas');
     canvas.width = source.width;
     canvas.height = source.height;

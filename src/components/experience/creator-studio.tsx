@@ -1,5 +1,4 @@
 'use client';
-import { websiteApi } from './website-api';
 import { useText } from '@/lib/guide/locales/provider';
 
 import {
@@ -16,11 +15,7 @@ import {
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Language } from '@/lib/guide/site';
-import {
-  ReferenceCanvas,
-  type ReferenceViewerApi,
-  ROLLED_VIEWS,
-} from './reference-canvas';
+import { ReferenceCanvas, type ReferenceViewerApi } from './reference-canvas';
 import { ReferenceShowcase, poses } from './reference-showcase';
 import {
   drawFilmAsset,
@@ -34,8 +29,9 @@ import { rasterizeWebsite } from './website-preview';
 import '@/styles/creator-studio.css';
 
 const defaultCrop: FilmCrop = { fit: 'cover', zoom: 1, x: 0, y: 0 };
-// Viewer scene for each film shot.
+// Viewer scene for each film shot. Scene 2 holds the device a quarter turn over.
 const filmViews = [0, 0, 1, 2, 4, 0];
+const ROLLED_VIEW = 2;
 const MAX_ASSETS = 12;
 type Shot = FilmCrop & { assetId?: string };
 function cleanupAsset(asset: FilmAsset) {
@@ -240,7 +236,7 @@ export function CreatorStudio({
   const activeShot =
     integrated && running ? [3, 0, 1, 2, 4, 3][frame.shot] : frame.shot;
   const view = integrated && !running ? shot : filmViews[frame.shot];
-  const rolled = ROLLED_VIEWS.includes(view);
+  const rolled = view === ROLLED_VIEW;
   const selected = shots[shot];
   const mediaIds =
     template === 'reveal'
@@ -559,7 +555,7 @@ export function CreatorStudio({
     setMessage('');
     abort.current = new AbortController();
     try {
-      const response = await fetch(websiteApi('/api/experience/website'), {
+      const response = await fetch('/api/experience/website', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ url: websiteUrl }),
@@ -699,8 +695,8 @@ export function CreatorStudio({
                 ])}
                 screens={
                   assets.length ||
-                  title !== t('Hello, you.') ||
-                  subtitle !== t('A little surprise inside.') ||
+                  title !== 'Hello, you.' ||
+                  subtitle !== 'A little surprise inside.' ||
                   template === 'reveal'
                     ? canvases
                     : null
@@ -1113,8 +1109,8 @@ export function CreatorStudio({
             viewer,
             screens:
               shots[activeShot].assetId ||
-              title !== t('Hello, you.') ||
-              subtitle !== t('A little surprise inside.') ||
+              title !== 'Hello, you.' ||
+              subtitle !== 'A little surprise inside.' ||
               template === 'reveal'
                 ? canvases
                 : null,

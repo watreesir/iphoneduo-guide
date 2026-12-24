@@ -38,26 +38,26 @@ export const poses = [
   {
     en: 'Landscape',
     zh: '横屏',
-    text: 'Open it wide for a bigger screen, with room to read and explore.',
-    chinese: '展开就是一块大屏，阅读和浏览都更宽敞。',
+    text: 'Open it wide. See two apps side by side, with room to read and explore.',
+    chinese: '展开大屏，让两个应用并排显示，阅读和探索都更从容。',
   },
   {
     en: 'Portrait',
     zh: '竖屏',
-    text: 'Turn the phone for a tall screen that suits long pages.',
-    chinese: '把手机转过来，长页面一屏能看到更多。',
+    text: 'Turn the display. Keep a video above the conversation as you scroll and type.',
+    chinese: '转动屏幕，上方看视频，下方聊天，让内容随着姿态自然转换。',
   },
   {
     en: 'Closed',
     zh: '闭合',
-    text: 'Close it and use the outer display like a regular phone.',
-    chinese: '合上以后，用外屏就像用普通手机。',
+    text: 'Close the fold. Music fills the outer display, with controls along the side.',
+    chinese: '合上手机，音乐来到外屏，常用控件沿屏幕侧边排列。',
   },
   {
     en: 'Seated',
     zh: '坐姿',
-    text: 'Rest one half on the table and watch hands-free.',
-    chinese: '一半放在桌上，不用手扶也能看。',
+    text: 'Settle into a show. The upper display plays while the lower display holds the controls.',
+    chinese: '轻轻坐下。上半屏播放节目，下半屏呈现播放控件。',
   },
   {
     en: 'Standing',
@@ -199,10 +199,8 @@ export function ReferenceShowcase({
           onKeyDown={(event) => {
             if (creative?.playing) return;
             if ((event.target as HTMLElement).tagName === 'INPUT') return;
-            if (event.key === 'Escape') {
-              if (free) select(view);
-              else close();
-            } else if (
+            if (event.key === 'Escape') close();
+            else if (
               ['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'].includes(
                 event.key
               )
@@ -230,6 +228,7 @@ export function ReferenceShowcase({
                 screens={creative?.screens}
                 mediaVersion={creative?.mediaVersion}
                 playing={creative?.mediaPlaying}
+                small={small}
                 onReady={() => {
                   setReady(true);
                   creative?.onReady();
@@ -238,6 +237,18 @@ export function ReferenceShowcase({
                   setFailed(true);
                   setReady(false);
                   creative?.onFailure();
+                }}
+                onFold={setFold}
+                onKey={(key) => {
+                  if (creative?.playing) return;
+                  if (key === 'Escape') {
+                    if (free) select(view);
+                    else close();
+                  } else if (!free)
+                    select(
+                      view +
+                        (['ArrowDown', 'ArrowRight'].includes(key) ? 1 : -1)
+                    );
                 }}
               />
             )}
@@ -411,10 +422,15 @@ export function ReferenceShowcase({
       <footer className="reference-footer">
         <span>
           {zh
-            ? '独立体验。3D 模型由本站制作，并非苹果官方模型。'
-            : t(
-                'Independent experience. We made this 3D model; it is not Apple’s.'
-              )}
+            ? '独立体验 · 模型与展示素材来源于'
+            : t('Independent experience · Model and visual assets from')}{' '}
+          <a
+            href="https://www.apple.com/iphone-duo/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Apple
+          </a>
         </span>
         <button type="button" data-testid="reference-phone" onClick={onPhone}>
           <Smartphone size={15} />

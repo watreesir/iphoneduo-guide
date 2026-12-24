@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client';
-import { Experience } from '@/components/experience/experience';
+import { Experience } from './components/experience';
 import { LanguageProvider } from '@/lib/guide/locales/provider';
 import { isLanguage } from '@/lib/guide/locales/config';
 import type { Dictionary } from '@/lib/guide/locales/text';

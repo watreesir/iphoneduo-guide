@@ -17,7 +17,7 @@ const inlineImages = {
       path: path.join(root, 'public', args.path),
     }));
     b.onLoad(
-      { filter: /src\/components\/experience\/.*\.tsx?$/ },
+      { filter: /src\/experience-app\/components\/.*\.tsx?$/ },
       async (args) => {
         let code = await readFile(args.path, 'utf8');
         for (const [quoted, file] of code.matchAll(
