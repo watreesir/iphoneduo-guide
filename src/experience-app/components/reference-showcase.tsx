@@ -222,6 +222,7 @@ export function ReferenceShowcase({
           >
             {small !== null && !failed && (
               <ReferenceCanvas
+                locale={locale}
                 ref={creative?.viewer}
                 key={`${small}-${attempt}`}
                 view={creative?.playback?.view ?? view}

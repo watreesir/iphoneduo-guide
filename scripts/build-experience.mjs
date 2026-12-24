@@ -1,7 +1,7 @@
 // Builds /experience as plain files that any page can load.
 // Usage: node scripts/build-experience.mjs [output folder]
 import { build } from 'esbuild';
-import { readFile } from 'node:fs/promises';
+import { cp, readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -62,6 +62,9 @@ const result = await build({
     'process.env.VERCEL_ENV': '"production"',
   },
   plugins: [inlineImages],
+});
+await cp(path.join(app, 'media'), path.join(outdir, 'media'), {
+  recursive: true,
 });
 for (const [file, { bytes }] of Object.entries(result.metafile.outputs))
   console.log(path.basename(file), bytes);

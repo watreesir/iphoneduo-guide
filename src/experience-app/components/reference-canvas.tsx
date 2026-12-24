@@ -11,6 +11,7 @@ import {
 } from 'react';
 import { createDefaultScreens, drawDefaultScreens } from './default-screens';
 import { OwnScene } from './own-scene';
+import type { Language } from '@/lib/guide/site';
 import type { ScreenCanvases } from './use-screen-capture';
 
 export interface ReferenceViewerApi {
@@ -19,6 +20,7 @@ export interface ReferenceViewerApi {
 }
 
 interface Props {
+  locale: Language;
   view: number;
   fold: number;
   free?: boolean;
@@ -37,6 +39,7 @@ export const ReferenceCanvas = forwardRef<
   Props
 >(function ReferenceCanvas(
   {
+    locale,
     view,
     fold,
     free = false,
@@ -92,13 +95,15 @@ export const ReferenceCanvas = forwardRef<
   useEffect(() => {
     if (!own || screens) return;
     let current = true;
-    void drawDefaultScreens(own, rolled).then(() => {
-      if (current) setDrawn((value) => value + 1);
-    });
+    void drawDefaultScreens(own, view, rolled, locale, () => current).then(
+      () => {
+        if (current) setDrawn((value) => value + 1);
+      }
+    );
     return () => {
       current = false;
     };
-  }, [own, screens, rolled]);
+  }, [own, screens, view, rolled, locale]);
 
   const ready = useCallback((element: HTMLCanvasElement) => {
     canvas.current = element;

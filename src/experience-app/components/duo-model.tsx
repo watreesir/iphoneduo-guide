@@ -99,20 +99,26 @@ function plane(width: number, height: number, radius: number) {
   return geometry;
 }
 
-function solid(width: number, height: number, radius: number, depth: number) {
+function solid(
+  width: number,
+  height: number,
+  radius: number,
+  depth: number,
+  bevel = 0.01
+) {
   const geometry = new THREE.ExtrudeGeometry(
     roundedShape(width, height, radius),
     {
-      depth: depth - 0.02,
+      depth: depth - bevel * 2,
       bevelEnabled: true,
-      bevelThickness: 0.01,
-      bevelSize: 0.01,
-      bevelSegments: 3,
+      bevelThickness: bevel,
+      bevelSize: bevel,
+      bevelSegments: 8,
       curveSegments: 40,
       steps: 1,
     }
   );
-  geometry.translate(0, 0, -depth / 2 + 0.01);
+  geometry.translate(0, 0, -depth / 2 + bevel);
   return geometry;
 }
 
@@ -236,56 +242,73 @@ function appleMark() {
   return new THREE.ShapeGeometry([shape, leaf], 18);
 }
 
+const LENS_FRONT = 0.12;
+
 function CameraLens({ x, y, night }: { x: number; y: number; night: boolean }) {
+  const ring = night ? '#77828a' : '#e6e1d8';
   return (
-    <group position={[x, y, -0.342]} rotation={[0, Math.PI, 0]}>
+    <group position={[x, y, -0.33]} rotation={[0, Math.PI, 0]}>
       <mesh castShadow rotation={[Math.PI / 2, 0, 0]}>
-        <cylinderGeometry args={[0.405, 0.425, 0.056, 64]} />
-        <meshPhysicalMaterial
-          color={night ? '#667179' : '#e3e6e4'}
-          metalness={1}
-          roughness={0.17}
-        />
+        <cylinderGeometry args={[0.436, 0.446, LENS_FRONT * 2, 96]} />
+        <meshStandardMaterial color={ring} metalness={1} roughness={0.2} />
       </mesh>
-      <mesh position={[0, 0, 0.03]}>
-        <torusGeometry args={[0.382, 0.021, 8, 64]} />
-        <meshStandardMaterial color="#9babad" metalness={1} roughness={0.14} />
+      <mesh position={[0, 0, LENS_FRONT]}>
+        <torusGeometry args={[0.404, 0.034, 16, 96]} />
+        <meshStandardMaterial color={ring} metalness={1} roughness={0.12} />
       </mesh>
-      <mesh position={[0, 0, 0.029]}>
-        <circleGeometry args={[0.363, 64]} />
+      <mesh position={[0, 0, LENS_FRONT + 0.004]}>
+        <circleGeometry args={[0.375, 96]} />
         <meshPhysicalMaterial
-          color="#070d14"
-          metalness={0.5}
-          roughness={0.075}
+          color="#050607"
+          metalness={0.2}
+          roughness={0.05}
           clearcoat={1}
-          clearcoatRoughness={0.045}
+          clearcoatRoughness={0.02}
         />
       </mesh>
-      <mesh position={[0, 0, 0.032]}>
-        <ringGeometry args={[0.138, 0.166, 48]} />
-        <meshStandardMaterial
-          color="#243c59"
-          metalness={0.8}
-          roughness={0.14}
-        />
-      </mesh>
-      <mesh position={[0, 0, 0.034]}>
-        <circleGeometry args={[0.127, 48]} />
+      {/* Barrel rings under the glass, darker towards the middle. */}
+      {[
+        [0.3, 0.312, '#17181a', 0.4],
+        [0.225, 0.29, '#090a0c', 0.3],
+        [0.2, 0.21, '#22252a', 0.3],
+      ].map(([inner, outer, color, roughness], index) => (
+        <mesh
+          key={String(color)}
+          position={[0, 0, LENS_FRONT + 0.006 + index * 0.001]}
+        >
+          <ringGeometry args={[Number(inner), Number(outer), 72]} />
+          <meshStandardMaterial
+            color={String(color)}
+            metalness={0.8}
+            roughness={Number(roughness)}
+          />
+        </mesh>
+      ))}
+      <mesh position={[0, 0, LENS_FRONT + 0.01]}>
+        <circleGeometry args={[0.2, 64]} />
         <meshPhysicalMaterial
-          color="#080f19"
-          metalness={0.55}
-          roughness={0.03}
+          color="#0d1526"
+          metalness={0.6}
+          roughness={0.12}
           clearcoat={1}
         />
       </mesh>
-      <mesh position={[-0.074, 0.1, 0.036]} scale={[1, 0.5, 1]}>
-        <circleGeometry args={[0.057, 24]} />
-        <meshBasicMaterial
-          color="#6e9cc9"
-          transparent
-          opacity={0.21}
-          toneMapped={false}
-        />
+      <mesh position={[0, 0, LENS_FRONT + 0.011]}>
+        <circleGeometry args={[0.085, 48]} />
+        <meshBasicMaterial color="#020305" />
+      </mesh>
+      {/* Coating reflections of two softboxes. */}
+      <mesh
+        position={[-0.1, 0.13, LENS_FRONT + 0.012]}
+        rotation={[0, 0, 0.6]}
+        scale={[1, 0.45, 1]}
+      >
+        <circleGeometry args={[0.055, 32]} />
+        <meshBasicMaterial color="#a9c4ee" transparent opacity={0.34} />
+      </mesh>
+      <mesh position={[0.09, -0.12, LENS_FRONT + 0.012]}>
+        <circleGeometry args={[0.022, 24]} />
+        <meshBasicMaterial color="#c49be0" transparent opacity={0.3} />
       </mesh>
     </group>
   );
@@ -483,8 +506,8 @@ export function DuoModel({
   const currentAngle = useRef(angle);
   const lastAngle = useRef(Number.NaN);
   const night = color === 'night';
-  const metal = night ? '#535e67' : '#c9cecf';
-  const rear = night ? '#303a45' : '#e5e5df';
+  const metal = night ? '#535e67' : '#d2ccc1';
+  const rear = night ? '#303a45' : '#e6e2da';
   const geometries = useMemo(() => {
     const body = new THREE.ExtrudeGeometry(panelShape(0.035), {
       depth: DEPTH - 0.07,
@@ -501,7 +524,7 @@ export function DuoModel({
       blackGlass: new THREE.ShapeGeometry(panelShape(0.058), 24),
       rearGlass: new THREE.ShapeGeometry(panelShape(0.049), 24),
       outer: plane(PANEL_WIDTH - 0.21, HEIGHT - 0.21, 0.525),
-      bump: solid(3.17, 1.02, 0.48, 0.065),
+      bump: solid(3.1, 1.04, 0.5, 0.1, 0.045),
       sideButton: solid(0.085, 0.63, 0.04, 0.033),
       port: plane(0.44, 0.086, 0.04),
       mark: appleMark(),
@@ -625,10 +648,10 @@ export function DuoModel({
             >
               <meshPhysicalMaterial
                 color={metal}
-                metalness={0.96}
-                roughness={0.19}
-                clearcoat={0.65}
-                clearcoatRoughness={0.2}
+                metalness={1}
+                roughness={0.27}
+                clearcoat={0.25}
+                clearcoatRoughness={0.3}
               />
             </mesh>
             <mesh geometry={geometries.blackGlass} position={[0, 0, 0.009]}>
@@ -646,10 +669,10 @@ export function DuoModel({
               <meshPhysicalMaterial
                 color={side === 'left' ? '#080c0d' : rear}
                 side={THREE.DoubleSide}
-                metalness={0.15}
-                roughness={0.31}
-                clearcoat={1}
-                clearcoatRoughness={0.18}
+                metalness={0.05}
+                roughness={0.42}
+                clearcoat={side === 'left' ? 1 : 0.8}
+                clearcoatRoughness={side === 'left' ? 0.08 : 0.2}
               />
             </mesh>
             {[-1.94, 1.94].map((y) => (
@@ -670,11 +693,9 @@ export function DuoModel({
                 onClick={side === 'right' ? power : undefined}
               >
                 <meshPhysicalMaterial
-                  color={
-                    side === 'right' ? (night ? '#242e38' : '#a9aeac') : metal
-                  }
-                  metalness={0.85}
-                  roughness={0.24}
+                  color={metal}
+                  metalness={1}
+                  roughness={0.3}
                 />
               </mesh>
             ))}
@@ -779,16 +800,16 @@ export function DuoModel({
                 >
                   <meshPhysicalMaterial
                     color={rear}
-                    metalness={0.26}
-                    roughness={0.27}
-                    clearcoat={1}
-                    clearcoatRoughness={0.15}
+                    metalness={0.05}
+                    roughness={0.3}
+                    clearcoat={0.8}
+                    clearcoatRoughness={0.2}
                   />
                 </mesh>
                 <CameraLens x={PANEL_WIDTH - 0.71} y={1.98} night={night} />
                 <CameraLens x={PANEL_WIDTH - 1.7} y={1.98} night={night} />
                 <mesh
-                  position={[PANEL_WIDTH - 2.64, 1.78, -0.332]}
+                  position={[PANEL_WIDTH - 2.64, 1.78, -0.351]}
                   rotation={[0, Math.PI, 0]}
                 >
                   <circleGeometry args={[0.102, 32]} />
@@ -800,7 +821,7 @@ export function DuoModel({
                   />
                 </mesh>
                 <mesh
-                  position={[PANEL_WIDTH - 2.64, 2.21, -0.332]}
+                  position={[PANEL_WIDTH - 2.64, 2.21, -0.351]}
                   rotation={[0, Math.PI, 0]}
                   scale={[1.45, 0.65, 1]}
                 >
