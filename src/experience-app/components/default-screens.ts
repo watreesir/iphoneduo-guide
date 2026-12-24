@@ -358,6 +358,14 @@ function load(name: string) {
   return photo;
 }
 
+const photosFor = (view: number) =>
+  view === 1 ? [PHOTOS[1], PHOTOS[2]] : [PHOTOS[view] ?? PHOTOS[0]];
+
+/** Loads the photographs of these views, so a recording never waits for one. */
+export async function preloadDefaultScreens(views: readonly number[]) {
+  await Promise.all(views.flatMap(photosFor).map(load));
+}
+
 function onScreen(
   canvas: HTMLCanvasElement,
   rolled: boolean,
@@ -397,8 +405,10 @@ export async function drawDefaultScreens(
   let image: HTMLImageElement;
   let second: HTMLImageElement | undefined;
   try {
-    image = await load(PHOTOS[view] ?? PHOTOS[0]);
-    if (view === 1) second = await load('misty-forest');
+    [image, second] = (await Promise.all(photosFor(view).map(load))) as [
+      HTMLImageElement,
+      HTMLImageElement?,
+    ];
   } catch {
     return;
   }

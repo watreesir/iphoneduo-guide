@@ -21,6 +21,7 @@ import {
   type ReferenceViewerApi,
   ROLLED_VIEWS,
 } from './reference-canvas';
+import { preloadDefaultScreens } from './default-screens';
 import { ReferenceShowcase, poses } from './reference-showcase';
 import {
   drawFilmAsset,
@@ -484,6 +485,29 @@ export function CreatorStudio({
       );
       return;
     }
+    cancelExport.current = false;
+    setExporting(true);
+    setMessage('');
+    const defaultScreens =
+      template !== 'reveal' &&
+      title === t('Hello, you.') &&
+      subtitle === t('A little surprise inside.') &&
+      shots.some((item) => !item.assetId);
+    if (defaultScreens) {
+      try {
+        await preloadDefaultScreens(filmViews);
+      } catch {
+        cancelExport.current = true;
+        if (mounted.current)
+          setMessage(
+            zh ? '录制失败，请重试。' : t('Recording failed. Please try again.')
+          );
+      }
+      if (cancelExport.current || !mounted.current) {
+        if (mounted.current) setExporting(false);
+        return;
+      }
+    }
     try {
       const output = document.createElement('canvas');
       [output.width, output.height] =
@@ -500,7 +524,6 @@ export function CreatorStudio({
       });
       recorder.current = media;
       const chunks: BlobPart[] = [];
-      cancelExport.current = false;
       media.ondataavailable = (event) => {
         if (event.data.size) chunks.push(event.data);
       };
@@ -539,7 +562,6 @@ export function CreatorStudio({
           );
       };
       media.start(250);
-      setExporting(true);
       preview();
     } catch {
       stream.current?.getTracks().forEach((t) => {
@@ -650,7 +672,7 @@ export function CreatorStudio({
       setWebsiteResult(null);
     }
   };
-  const disabled = running || importing;
+  const disabled = running || importing || exporting;
   const poseList = integrated ? poses : filmPoses;
   const poseName = zh ? poseList[activeShot].zh : t(poseList[activeShot].en);
   const exportButton = (
@@ -739,7 +761,7 @@ export function CreatorStudio({
           <button
             type="button"
             data-testid="creator-preview"
-            disabled={!ready || importing}
+            disabled={!ready || importing || (exporting && !running)}
             onClick={() => {
               if (running) {
                 cancelExport.current = true;
